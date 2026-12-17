@@ -1,0 +1,7 @@
+plugins {
+  // Permet à Gradle de télécharger un JDK si un module en réclame un absent de la machine.
+  id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+}
+
+rootProject.name = 'tower-defense'
+include 'core', 'lwjgl3', 'tools'

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Plaque de fer rivetée à liseré d'or, fond des compteurs d'argent (neuf-carreaux, bords de 16)</title>
+  <!-- Idée : l'anneau des boutons du menu mis à plat ; bandes droites entre 16 et 48 pour l'étirement,
+       rivets, coins arrondis et éclats confinés aux carrés de coin 16x16. Centre uni fer-2 dès 14. -->
+  <defs>
+    <rect id="bord" x="1" y="1" width="62" height="62" rx="10" ry="10"/>
+    <clipPath id="c-bord"><use href="#bord"/></clipPath>
+  </defs>
+
+  <!-- Cadre de fer : ombre propre bas-droit (fer-2) puis base fer-3 décalée vers le haut-gauche -->
+  <g>
+    <use href="#bord" fill="#46423e"/>
+    <g clip-path="url(#c-bord)">
+      <rect x="-1" y="-1" width="60.5" height="60.5" rx="11" ry="11" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut et gauche (bandes droites, extrémités dans les coins) -->
+    <g fill="none" stroke="#958d82" stroke-width="2.5" stroke-linecap="round">
+      <line x1="12" y1="4.2" x2="54" y2="4.2"/>
+      <line x1="4.2" y1="12" x2="4.2" y2="54"/>
+    </g>
+    <!-- éclat dans le coin haut-gauche -->
+    <path d="M4.2,11 A7,7 0 0 1 11,4.2" fill="none" stroke="#c2baad" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- contour extérieur -->
+    <use href="#bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Liseré d'or entre le cadre et la cuvette -->
+  <g fill="none">
+    <rect x="9" y="9" width="46" height="46" rx="4.5" ry="4.5" stroke="#2b1f1a" stroke-width="1"/>
+    <rect x="10.5" y="10.5" width="43" height="43" rx="3.5" ry="3.5" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette : ombre du rebord en haut et à gauche (fer-1), fond uni fer-2 dès 14 -->
+  <g>
+    <rect x="12" y="12" width="40" height="40" rx="2.5" ry="2.5" fill="#2e2b29"/>
+    <rect x="14" y="14" width="38" height="38" fill="#46423e"/>
+    <rect x="12" y="12" width="40" height="40" rx="2.5" ry="2.5" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+
+  <!-- Rivets, un par coin -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="6.6" cy="6.6" r="2"/>
+    <circle cx="57.4" cy="6.6" r="2"/>
+    <circle cx="6.6" cy="57.4" r="2"/>
+    <circle cx="57.4" cy="57.4" r="2"/>
+  </g>
+  <circle cx="13" cy="3.6" r="1.1" fill="#f6f1e4"/>
+</svg>

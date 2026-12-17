@@ -1,0 +1,119 @@
+# Palette unique du jeu. Toute couleur d'un SVG doit être ici : l'outil refuse les autres.
+# Couleurs chaudes et franches, façon dessin animé peint. Chaque matière a une rampe
+# sombre -> claire : ombrer = descendre d'un cran, éclairer = monter d'un cran.
+# Ne jamais changer de rampe pour ombrer une matière.
+# Format : nom  #rrggbb  (le reste de la ligne est un commentaire)
+
+# Contour, ombres portées
+encre            #2b1f1a   contour de silhouette et traits intérieurs (brun très sombre, jamais noir)
+ombre            #000000   UNIQUEMENT pour l'ombre portée au sol, avec opacity 0.25
+
+# Fer : interface (plaques, cadres, rivets), métal des armes et cerclages
+fer-1            #2e2b29   fond des plaques
+fer-2            #46423e
+fer-3            #6b655e
+fer-4            #958d82
+fer-5            #c2baad   reflets du métal
+texte            #f6f1e4   texte et éclats les plus clairs
+
+# Pierre : tours, murs, rochers (gris chaud)
+pierre-1         #5d5a5e
+pierre-2         #85827f
+pierre-3         #aba7a0
+pierre-4         #d3cec4
+
+# Bois : charpentes, panneaux, tonneaux, manches
+bois-1           #5a3420
+bois-2           #8a5530
+bois-3           #b5783f
+bois-4           #d9a25f
+
+# Herbe : prairies, buissons
+herbe-1          #3e6b1f
+herbe-2          #5e9a2a
+herbe-3          #86c23a
+herbe-4          #b5e05a
+
+# Forêt : feuillage sombre, sapins, sous-bois
+foret-1          #1f3d1a
+foret-2          #2f5a24
+foret-3          #457a2e
+
+# Terre : chemin des monstres, sable, emplacements de construction
+terre-1          #9b7a4a
+terre-2          #c4a46b
+terre-3          #e0c48a
+terre-4          #f2e0b0
+
+# Parchemin : carte du monde, rouleaux, livres
+parchemin-1      #6e5233
+parchemin-2      #a07d4f
+parchemin-3      #cfae78
+parchemin-4      #ecd7a6
+
+# Eau
+eau-1            #2a6f8f
+eau-2            #3f98b8
+eau-3            #6cc3dc
+eau-4            #b2e6f0
+
+# Neige, glace
+neige-1          #8fb3c7
+neige-2          #c3dce8
+neige-3          #eef7fb
+
+# Or : monnaie, garnitures des alliés
+or-1             #8c5a14
+or-2             #c98a1c
+or-3             #f2c037
+or-4             #ffe58a
+
+# Gemme : monnaie premium
+gemme-1          #1f7f9e
+gemme-2          #4fcbe6
+gemme-3          #b4f1fb
+
+# Allié : couleur du joueur (bannières, boucliers, capes)
+allie-1          #1f3f7a
+allie-2          #2f5fb3
+allie-3          #5b8ee0
+allie-4          #9cc0f2
+
+# Rouge : ennemis, danger, sang (sans gore), boutons dangereux
+rouge-1          #6e1a1a
+rouge-2          #a8262a
+rouge-3          #d9443a
+rouge-4          #f2806a
+
+# Violet : magie, ennemis magiques, jauge de mana
+violet-1         #3f1f5c
+violet-2         #6a2f99
+violet-3         #9a4fd0
+violet-4         #c890f0
+
+# Feu
+feu-1            #a8381a
+feu-2            #e8641e
+feu-3            #f8a530
+feu-4            #ffd76a
+
+# Poison : gobelins, créatures des marais, potions toxiques
+poison-1         #3f5a16
+poison-2         #6f8f22
+poison-3         #9cbc30
+poison-4         #cfe86a
+
+# Peau claire
+peau-claire-1    #9c6449
+peau-claire-2    #d69a72
+peau-claire-3    #f2c7a2
+
+# Peau foncée
+peau-foncee-1    #5c3626
+peau-foncee-2    #8a5638
+peau-foncee-3    #b57a52
+
+# Os, tissu écru, fleurs blanches
+os-1             #a89f88
+os-2             #d9d0b8
+os-3             #f5efdc

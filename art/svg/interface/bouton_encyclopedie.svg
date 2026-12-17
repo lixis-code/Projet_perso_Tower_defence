@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bouton du menu : encyclopédie, gros livre relié de bleu aux coins d'or, frappé du soleil du royaume</title>
+  <!-- ===== Anneau commun aux boutons du menu (identique dans les 8 fichiers) ===== -->
+  <defs>
+    <circle id="anneau-bord" cx="48" cy="48" r="44"/>
+    <circle id="disque" cx="48" cy="48" r="34"/>
+    <clipPath id="c-anneau"><use href="#anneau-bord"/></clipPath>
+    <clipPath id="c-disque"><use href="#disque"/></clipPath>
+  </defs>
+
+  <!-- Anneau de fer : ombre propre (bas-droit) puis base décalée vers le haut-gauche -->
+  <g>
+    <use href="#anneau-bord" fill="#46423e"/>
+    <g clip-path="url(#c-anneau)">
+      <circle cx="46.5" cy="46.5" r="43.5" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut-gauche et éclat -->
+    <path d="M10.4,57.5 A39,39 0 0 1 38.5,10.2" fill="none" stroke="#958d82" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17.5,26.5 A38,38 0 0 1 27,16.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22.5" cy="20.5" r="1.4" fill="#f6f1e4"/>
+    <!-- contour extérieur -->
+    <use href="#anneau-bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="84.96" cy="63.31" r="2"/>
+    <circle cx="63.31" cy="84.96" r="2"/>
+    <circle cx="32.69" cy="84.96" r="2"/>
+    <circle cx="11.04" cy="63.31" r="2"/>
+    <circle cx="11.04" cy="32.69" r="2"/>
+    <circle cx="32.69" cy="11.04" r="2"/>
+    <circle cx="63.31" cy="11.04" r="2"/>
+    <circle cx="84.96" cy="32.69" r="2"/>
+  </g>
+
+  <!-- Liseré d'or entre l'anneau et la cuvette -->
+  <g fill="none">
+    <circle cx="48" cy="48" r="36.2" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="48" cy="48" r="35" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette sombre : ombre du rebord en haut à gauche (creux), fond fer-2 -->
+  <g>
+    <use href="#disque" fill="#2e2b29"/>
+    <g clip-path="url(#c-disque)">
+      <circle cx="50.5" cy="50.5" r="33" fill="#46423e"/>
+    </g>
+    <use href="#disque" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- ===== Fin de l'anneau commun ===== -->
+
+  <!-- Idée : grimoire épais du royaume posé de face, tranche de pages crème bien visible, coins d'or et soleil à huit rayons ; forme de livre générique, emblème propre au jeu. -->
+  <defs>
+    <!-- bloc des pages vu en épaisseur, à droite et en bas -->
+    <path id="pages" d="M34,28 L66,24 Q68,24 68,26 L68,68 Q68,71 65,71.5 L37,74 Q34,74 34,71 Z"/>
+    <path id="couverture" d="M28,25 Q28,22 31,22 L61,22 Q64,22 64,25 L64,66 Q64,69 61,69 L31,69 Q28,69 28,66 Z"/>
+    <clipPath id="c-couverture"><use href="#couverture"/></clipPath>
+    <clipPath id="c-pages"><use href="#pages"/></clipPath>
+  </defs>
+
+  <!-- Dos de reliure arrière et pages -->
+  <g>
+    <use href="#pages" fill="#ecd7a6"/>
+    <g clip-path="url(#c-pages)">
+      <rect x="58" y="20" width="12" height="56" fill="#cfae78"/>
+      <path d="M34,71 L66,68 L66,76 L34,76 Z" fill="#cfae78"/>
+    </g>
+    <g fill="none" stroke="#a07d4f" stroke-width="1" stroke-linecap="round">
+      <path d="M65.5,29 L65.5,66"/>
+      <path d="M67,30 L67,66"/>
+      <path d="M38,71.5 L62,69.6"/>
+    </g>
+    <use href="#pages" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Couverture bleue -->
+  <g>
+    <use href="#couverture" fill="#2f5fb3"/>
+    <g clip-path="url(#c-couverture)">
+      <!-- ombre propre bas-droit -->
+      <path d="M26,66 L60,66 L60,20 L66,20 L66,72 L26,72 Z" fill="#1f3f7a"/>
+      <!-- dos de reliure à gauche -->
+      <rect x="26" y="20" width="8" height="52" fill="#1f3f7a"/>
+      <rect x="28" y="20" width="3" height="52" fill="#2f5fb3"/>
+      <!-- lumière du plat, haut-gauche -->
+      <path d="M36,25 L60,25 L60,27 L38,27 L38,60 L36,60 Z" fill="#5b8ee0"/>
+    </g>
+    <!-- nervures du dos -->
+    <g fill="none" stroke="#c98a1c" stroke-width="2">
+      <path d="M29,31 L34,31"/>
+      <path d="M29,45.5 L34,45.5"/>
+      <path d="M29,60 L34,60"/>
+    </g>
+    <path d="M34,22.5 L34,68.5" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+    <use href="#couverture" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Coins d'or -->
+  <g stroke="#2b1f1a" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M55,22 L61,22 Q64,22 64,25 L64,31 Z" fill="#f2c037"/>
+    <path d="M64,60 L64,66 Q64,69 61,69 L55,69 Z" fill="#c98a1c"/>
+  </g>
+
+  <!-- Soleil du royaume au centre du plat -->
+  <g stroke="#2b1f1a" stroke-width="1.5" stroke-linejoin="round">
+    <polygon fill="#f2c037" points="49,33 51.3,38.4 56.8,36.2 54.6,41.7 60,44 54.6,46.3 56.8,51.8 51.3,49.6 49,55 46.7,49.6 41.2,51.8 43.4,46.3 38,44 43.4,41.7 41.2,36.2 46.7,38.4"/>
+    <circle cx="49" cy="44" r="4.2" fill="#ffe58a"/>
+  </g>
+  <path d="M51.5,46 A3,3 0 0 1 47.5,47.5" fill="none" stroke="#c98a1c" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Éclats -->
+  <g fill="#f6f1e4">
+    <circle cx="38" cy="25" r="1.2"/>
+  </g>
+</svg>

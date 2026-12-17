@@ -1,0 +1,37 @@
+# Gradle / Java
+.gradle/
+build/
+*.class
+hs_err_pid*
+
+# Configuration locale (chemin du SDK Android, clés de signature)
+local.properties
+*.jks
+*.keystore
+
+# Liste des ressources, régénérée à chaque build
+/assets/assets.txt
+
+# IDE et système
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+Thumbs.db
+.DS_Store
+
+# Outils de l'assistant, sans rapport avec le jeu : restent sur ce poste, hors du dépôt
+/.claude/
+/CLAUDE.md
+/art/METHODE.md
+/.graphifyignore
+graphify-out/
+
+# Réglages d'éditeur
+/.editorconfig
+
+# Planches d'aperçu des textures, refaites par .\gradlew.bat tools:art
+/art/apercu/

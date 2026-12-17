@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>Fond du menu principal : prairie vallonnée, chemin de terre menant à un château lointain aux fanions bleus, forêts sur les côtés, ciel clair</title>
+  <!-- Idée : le royaume au printemps, vu depuis l'orée d'un bois ; un chemin sable serpente
+       jusqu'à un petit château de pierre aux toits de bois, sous des montagnes enneigées.
+       Composition propre au jeu : coins calmes et sombres pour l'interface, centre dégagé. -->
+  <defs>
+    <path id="chemin" d="M455,725 C490,655 622,640 622,592 C622,540 568,515 573,470 C578,422 652,410 668,382 C684,352 724,332 740,318 L756,318 C744,338 714,358 712,382 C708,424 640,432 645,470 C650,520 742,540 742,592 C742,652 690,690 665,725 Z"/>
+    <clipPath id="c-chemin"><use href="#chemin"/></clipPath>
+    <!-- masses de forêt -->
+    <g id="foret-g">
+      <circle cx="20" cy="292" r="62"/>
+      <circle cx="112" cy="276" r="56"/>
+      <circle cx="205" cy="318" r="56"/>
+      <circle cx="282" cy="372" r="50"/>
+      <circle cx="312" cy="448" r="46"/>
+      <circle cx="268" cy="512" r="60"/>
+      <circle cx="60" cy="390" r="85"/>
+      <circle cx="160" cy="425" r="85"/>
+      <circle cx="80" cy="525" r="95"/>
+      <circle cx="220" cy="590" r="75"/>
+      <polygon points="0,330 110,300 205,330 270,380 300,450 260,520 240,560 180,590 0,600"/>
+    </g>
+    <g id="foret-d">
+      <circle cx="1262" cy="285" r="62"/>
+      <circle cx="1172" cy="296" r="56"/>
+      <circle cx="1084" cy="334" r="56"/>
+      <circle cx="1010" cy="390" r="50"/>
+      <circle cx="975" cy="462" r="46"/>
+      <circle cx="1022" cy="522" r="60"/>
+      <circle cx="1215" cy="390" r="85"/>
+      <circle cx="1120" cy="430" r="85"/>
+      <circle cx="1195" cy="530" r="95"/>
+      <circle cx="1060" cy="590" r="75"/>
+      <polygon points="1280,600 1100,590 1040,560 1022,522 975,462 1010,395 1084,345 1172,310 1280,330"/>
+    </g>
+    <clipPath id="c-foret-g">
+      <circle cx="20" cy="292" r="62"/>
+      <circle cx="112" cy="276" r="56"/>
+      <circle cx="205" cy="318" r="56"/>
+      <circle cx="282" cy="372" r="50"/>
+      <circle cx="312" cy="448" r="46"/>
+      <circle cx="268" cy="512" r="60"/>
+      <circle cx="60" cy="390" r="85"/>
+      <circle cx="160" cy="425" r="85"/>
+      <circle cx="80" cy="525" r="95"/>
+      <circle cx="220" cy="590" r="75"/>
+      <polygon points="0,330 110,300 205,330 270,380 300,450 260,520 240,560 180,590 0,600"/>
+    </clipPath>
+    <clipPath id="c-foret-d">
+      <circle cx="1262" cy="285" r="62"/>
+      <circle cx="1172" cy="296" r="56"/>
+      <circle cx="1084" cy="334" r="56"/>
+      <circle cx="1010" cy="390" r="50"/>
+      <circle cx="975" cy="462" r="46"/>
+      <circle cx="1022" cy="522" r="60"/>
+      <circle cx="1215" cy="390" r="85"/>
+      <circle cx="1120" cy="430" r="85"/>
+      <circle cx="1195" cy="530" r="95"/>
+      <circle cx="1060" cy="590" r="75"/>
+      <polygon points="1280,600 1100,590 1040,560 1022,522 975,462 1010,395 1084,345 1172,310 1280,330"/>
+    </clipPath>
+    <!-- buissons du premier plan -->
+    <g id="buissons">
+      <circle cx="30" cy="650" r="75"/>
+      <circle cx="150" cy="680" r="62"/>
+      <circle cx="265" cy="700" r="56"/>
+      <circle cx="355" cy="722" r="44"/>
+      <circle cx="1255" cy="645" r="75"/>
+      <circle cx="1140" cy="672" r="64"/>
+      <circle cx="1020" cy="692" r="58"/>
+      <circle cx="905" cy="708" r="52"/>
+      <circle cx="805" cy="728" r="42"/>
+      <polygon points="0,660 150,690 265,705 330,725 0,725"/>
+      <polygon points="1280,725 820,725 905,715 1020,700 1140,680 1280,655"/>
+    </g>
+    <clipPath id="c-buissons">
+      <circle cx="30" cy="650" r="75"/>
+      <circle cx="150" cy="680" r="62"/>
+      <circle cx="265" cy="700" r="56"/>
+      <circle cx="355" cy="722" r="44"/>
+      <circle cx="1255" cy="645" r="75"/>
+      <circle cx="1140" cy="672" r="64"/>
+      <circle cx="1020" cy="692" r="58"/>
+      <circle cx="905" cy="708" r="52"/>
+      <circle cx="805" cy="728" r="42"/>
+      <polygon points="0,660 150,690 265,705 330,725 0,725"/>
+      <polygon points="1280,725 820,725 905,715 1020,700 1140,680 1280,655"/>
+    </clipPath>
+  </defs>
+
+  <!-- ===== Ciel ===== -->
+  <g>
+    <rect x="0" y="0" width="1280" height="330" fill="#6cc3dc"/>
+    <path d="M0,150 C160,140 300,165 460,150 C640,134 820,160 1000,146 C1120,138 1200,150 1280,145 L1280,330 L0,330 Z" fill="#b2e6f0"/>
+    <path d="M0,232 C200,224 420,240 640,230 C860,220 1060,238 1280,228 L1280,330 L0,330 Z" fill="#eef7fb"/>
+  </g>
+
+  <!-- Soleil -->
+  <g fill="#ffe58a">
+    <circle cx="380" cy="168" r="56" opacity="0.35"/>
+    <circle cx="380" cy="168" r="36"/>
+  </g>
+
+  <!-- Nuages : masses rondes, ombre neige-2 en bas -->
+  <g>
+    <g fill="#c3dce8">
+      <path d="M520,128 C505,128 500,108 520,102 C522,80 556,74 568,90 C580,68 622,70 628,94 C648,86 672,98 666,116 C684,118 684,132 668,132 Z"/>
+      <path transform="translate(-170,-80)" d="M960,240 C944,240 942,222 960,218 C964,198 996,194 1006,208 C1020,188 1060,192 1064,214 C1084,208 1104,222 1094,236 C1104,240 1100,246 1090,246 Z"/>
+    </g>
+    <g fill="#f5efdc">
+      <path d="M522,120 C510,118 510,104 524,101 C528,82 556,78 566,94 C580,72 618,76 624,98 C642,92 662,102 656,116 Z"/>
+      <path transform="translate(-170,-80)" d="M962,233 C950,231 952,220 964,217 C968,200 994,198 1004,212 C1018,193 1054,197 1058,218 C1076,213 1092,224 1084,236 Z"/>
+    </g>
+  </g>
+
+  <!-- ===== Montagnes lointaines (sans contour, voilées par la distance) ===== -->
+  <g>
+    <path d="M380,300 L470,232 L540,178 L612,226 L660,208 L705,240 L760,262 L840,236 L940,168 L1032,216 L1092,194 L1180,152 L1280,204 L1280,300 Z" fill="#8fb3c7"/>
+    <!-- versants éclairés (gauche) -->
+    <g fill="#c3dce8">
+      <path d="M540,178 L470,232 L420,268 L520,262 L530,220 Z"/>
+      <path d="M940,168 L840,236 L800,262 L905,258 L925,212 Z"/>
+      <path d="M1180,152 L1092,194 L1060,232 L1150,236 L1168,190 Z"/>
+    </g>
+    <!-- neiges des sommets -->
+    <g fill="#eef7fb">
+      <path d="M540,178 L516,197 L528,200 L538,193 L548,203 L566,196 Z"/>
+      <path d="M940,168 L914,186 L926,190 L938,183 L950,194 L968,186 Z"/>
+      <path d="M1180,152 L1150,168 L1162,174 L1176,166 L1190,178 L1210,168 Z"/>
+    </g>
+  </g>
+
+  <!-- ===== Collines lointaines ===== -->
+  <path d="M0,300 C200,280 380,302 520,306 C620,309 690,296 748,296 C830,296 900,306 1000,300 C1120,292 1200,290 1280,296 L1280,720 L0,720 Z" fill="#86c23a"/>
+  <!-- bosquets lointains, sans contour -->
+  <g>
+    <g fill="#2f5a24">
+      <path d="M420,318 C410,300 430,288 444,296 C452,282 476,286 478,300 C494,298 500,316 488,322 Z"/>
+      <path d="M868,316 C858,300 876,288 890,296 C898,282 924,284 926,300 C944,296 952,314 940,320 Z"/>
+      <path d="M590,322 C584,310 598,302 608,308 C616,298 634,302 634,314 C644,314 646,324 638,326 Z"/>
+    </g>
+    <g fill="#457a2e">
+      <path d="M418,314 C410,300 428,290 442,298 C450,286 472,290 472,304 Z"/>
+      <path d="M866,312 C858,300 874,290 888,298 C896,286 918,288 920,302 Z"/>
+      <path d="M590,318 C586,308 598,302 607,309 C614,300 630,304 630,314 Z"/>
+    </g>
+  </g>
+
+  <!-- ===== Château lointain ===== -->
+  <g stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- mâts et fanions -->
+    <g>
+      <line x1="704" y1="216" x2="704" y2="196" fill="none"/>
+      <line x1="794" y1="216" x2="794" y2="196" fill="none"/>
+      <line x1="749" y1="200" x2="749" y2="176" fill="none"/>
+      <path d="M704,197 L720,201 L704,206 Z" fill="#2f5fb3" stroke-width="1.5"/>
+      <path d="M794,197 L810,201 L794,206 Z" fill="#2f5fb3" stroke-width="1.5"/>
+      <path d="M749,177 L770,183 L749,189 Z" fill="#2f5fb3" stroke-width="1.5"/>
+    </g>
+    <!-- courtine crénelée -->
+    <path d="M706,318 L706,272 L714,272 L714,278 L722,278 L722,272 L776,272 L776,278 L784,278 L784,272 L792,272 L792,318 Z" fill="#aba7a0"/>
+    <!-- donjon -->
+    <path d="M728,318 L728,232 L770,232 L770,318 Z" fill="#aba7a0"/>
+    <path d="M722,234 L749,200 L776,234 Z" fill="#8a5530"/>
+    <!-- tours latérales -->
+    <path d="M692,318 L692,246 L716,246 L716,318 Z" fill="#aba7a0"/>
+    <path d="M688,248 L704,215 L720,248 Z" fill="#8a5530"/>
+    <path d="M782,318 L782,246 L806,246 L806,318 Z" fill="#aba7a0"/>
+    <path d="M778,248 L794,215 L810,248 Z" fill="#8a5530"/>
+  </g>
+  <!-- ombres et lumières du château -->
+  <g>
+    <g fill="#85827f">
+      <rect x="709" y="249" width="6" height="68"/>
+      <rect x="763" y="235" width="6" height="82"/>
+      <rect x="799" y="249" width="6" height="68"/>
+    </g>
+    <g fill="#d3cec4">
+      <rect x="693" y="249" width="4" height="68"/>
+      <rect x="729" y="235" width="4" height="82"/>
+      <rect x="783" y="249" width="4" height="68"/>
+    </g>
+    <g fill="#5a3420">
+      <path d="M749,203 L773,233 L762,233 Z"/>
+      <path d="M704,218 L718,247 L710,247 Z"/>
+      <path d="M794,218 L808,247 L800,247 Z"/>
+    </g>
+    <g fill="#b5783f">
+      <path d="M749,203 L725,233 L734,233 Z"/>
+      <path d="M704,218 L690,247 L696,247 Z"/>
+      <path d="M794,218 L780,247 L786,247 Z"/>
+    </g>
+    <!-- fenêtres et soleil du royaume sur le donjon -->
+    <g fill="#2b1f1a">
+      <rect x="701" y="262" width="4" height="7" rx="2"/>
+      <rect x="791" y="262" width="4" height="7" rx="2"/>
+    </g>
+    <circle cx="749" cy="252" r="6" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="1.5"/>
+    <circle cx="749" cy="252" r="2.5" fill="#f2c037"/>
+    <!-- porte -->
+    <path d="M740,318 L740,300 C740,290 758,290 758,300 L758,318 Z" fill="#5a3420" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- butte devant la base du château -->
+  <path d="M672,322 C700,312 730,316 748,318 C770,316 800,312 826,322 C800,328 700,328 672,322 Z" fill="#86c23a"/>
+
+  <!-- ===== Prairie du milieu ===== -->
+  <path d="M0,410 C140,388 300,402 430,414 C520,422 560,398 640,400 C760,402 840,420 960,410 C1080,400 1180,392 1280,404 L1280,720 L0,720 Z" fill="#5e9a2a"/>
+  <path d="M0,410 C140,388 300,402 430,414 C520,422 560,398 640,400 C760,402 840,420 960,410 C1080,400 1180,392 1280,404 L1280,414 C1180,402 1080,410 960,420 C840,430 760,412 640,410 C560,408 520,432 430,424 C300,412 140,398 0,420 Z" fill="#86c23a"/>
+
+  <!-- Premier plan sombre -->
+  <path d="M0,600 C180,584 360,606 470,626 C560,640 700,640 800,624 C940,600 1120,590 1280,600 L1280,720 L0,720 Z" fill="#3e6b1f"/>
+
+  <!-- ===== Chemin ===== -->
+  <!-- bordure ondulée herbe-1 -->
+  <use href="#chemin" fill="#3e6b1f" stroke="#3e6b1f" stroke-width="9" stroke-linejoin="round"/>
+  <use href="#chemin" fill="#c4a46b"/>
+  <g clip-path="url(#c-chemin)">
+    <!-- milieu plus clair, éclairé -->
+    <g fill="#e0c48a">
+      <path d="M500,725 C530,660 640,648 642,594 C644,544 590,518 594,470 C598,428 668,414 682,386 C694,362 728,340 744,322 L748,322 C736,342 704,362 694,384 C680,416 616,430 616,470 C614,516 682,546 680,594 C678,646 600,670 580,725 Z"/>
+    </g>
+    <!-- ornières et ombres -->
+    <g fill="none" stroke="#9b7a4a" stroke-width="3" stroke-linecap="round">
+      <path d="M520,712 C548,676 612,660 640,630"/>
+      <path d="M610,716 C640,686 700,660 714,632"/>
+      <path d="M612,520 C628,500 604,486 612,466"/>
+    </g>
+    <!-- cailloux -->
+    <g stroke="#9b7a4a" stroke-width="1.5">
+      <ellipse cx="560" cy="688" rx="7" ry="4.5" fill="#f2e0b0"/>
+      <ellipse cx="690" cy="600" rx="6" ry="4" fill="#f2e0b0"/>
+      <ellipse cx="604" cy="488" rx="4.5" ry="3" fill="#f2e0b0"/>
+      <ellipse cx="676" cy="394" rx="3.5" ry="2.5" fill="#f2e0b0"/>
+      <ellipse cx="636" cy="566" rx="4" ry="3" fill="#f2e0b0"/>
+    </g>
+  </g>
+
+  <!-- ===== Forêts en lisière ===== -->
+  <g fill="#2b1f1a">
+    <use href="#foret-g" stroke="#2b1f1a" stroke-width="6"/>
+    <use href="#foret-d" stroke="#2b1f1a" stroke-width="6"/>
+  </g>
+  <g fill="#2f5a24">
+    <use href="#foret-g"/>
+    <use href="#foret-d"/>
+  </g>
+  <g clip-path="url(#c-foret-g)" fill="#457a2e">
+    <circle cx="10" cy="280" r="54"/>
+    <circle cx="102" cy="264" r="48"/>
+    <circle cx="195" cy="306" r="48"/>
+    <circle cx="272" cy="360" r="42"/>
+    <circle cx="302" cy="436" r="38"/>
+    <circle cx="256" cy="498" r="48"/>
+    <circle cx="50" cy="376" r="58"/>
+    <circle cx="150" cy="410" r="56"/>
+  </g>
+  <g clip-path="url(#c-foret-d)" fill="#457a2e">
+    <circle cx="1252" cy="273" r="54"/>
+    <circle cx="1162" cy="284" r="48"/>
+    <circle cx="1074" cy="322" r="48"/>
+    <circle cx="1000" cy="378" r="42"/>
+    <circle cx="965" cy="450" r="38"/>
+    <circle cx="1010" cy="508" r="48"/>
+    <circle cx="1205" cy="376" r="58"/>
+    <circle cx="1110" cy="416" r="56"/>
+  </g>
+  <!-- cimes éclairées -->
+  <g fill="#86c23a">
+    <path d="M60,248 C80,232 112,228 130,236 C110,238 86,244 70,256 Z"/>
+    <path d="M168,286 C186,272 214,270 230,278 C210,280 190,286 176,296 Z"/>
+    <path d="M250,342 C264,330 286,328 300,334 C284,336 268,342 258,350 Z"/>
+    <path d="M1126,262 C1144,248 1174,246 1190,254 C1170,256 1148,262 1134,272 Z"/>
+    <path d="M1040,302 C1058,290 1084,288 1100,296 C1080,298 1062,304 1048,312 Z"/>
+    <path d="M972,360 C984,348 1006,346 1020,352 C1004,354 988,360 978,368 Z"/>
+  </g>
+
+  <!-- ===== Détails de la prairie ===== -->
+  <!-- touffes -->
+  <g fill="none" stroke="#3e6b1f" stroke-width="2" stroke-linecap="round">
+    <path d="M400,470 L404,460 M408,470 L408,456 M412,470 L416,462"/>
+    <path d="M500,540 L504,530 M508,540 L508,526 M512,540 L516,532"/>
+    <path d="M800,470 L804,460 M808,470 L808,456 M812,470 L816,462"/>
+    <path d="M860,540 L864,530 M868,540 L868,526 M872,540 L876,532"/>
+    <path d="M360,560 L364,550 M368,560 L368,546 M372,560 L376,552"/>
+    <path d="M900,440 L904,432 M908,440 L908,428 M912,440 L916,434"/>
+    <path d="M520,360 L523,354 M526,360 L526,351 M529,360 L532,355"/>
+    <path d="M880,356 L883,350 M886,356 L886,347 M889,356 L892,351"/>
+  </g>
+  <!-- fleurs blanches à cœur d'or -->
+  <g>
+    <g fill="#f5efdc">
+      <circle cx="440" cy="500" r="4"/>
+      <circle cx="456" cy="520" r="3.5"/>
+      <circle cx="790" cy="510" r="4"/>
+      <circle cx="820" cy="560" r="3.5"/>
+      <circle cx="380" cy="440" r="3"/>
+      <circle cx="930" cy="480" r="3.5"/>
+      <circle cx="560" cy="380" r="2.5"/>
+      <circle cx="840" cy="390" r="2.5"/>
+    </g>
+    <g fill="#f2c037">
+      <circle cx="440" cy="500" r="1.5"/>
+      <circle cx="456" cy="520" r="1.3"/>
+      <circle cx="790" cy="510" r="1.5"/>
+      <circle cx="820" cy="560" r="1.3"/>
+      <circle cx="380" cy="440" r="1.2"/>
+      <circle cx="930" cy="480" r="1.3"/>
+      <circle cx="560" cy="380" r="1"/>
+      <circle cx="840" cy="390" r="1"/>
+    </g>
+  </g>
+
+  <!-- ===== Buissons du premier plan (coins du bas) ===== -->
+  <use href="#buissons" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="6"/>
+  <use href="#buissons" fill="#1f3d1a"/>
+  <g clip-path="url(#c-buissons)" fill="#2f5a24">
+    <circle cx="20" cy="638" r="66"/>
+    <circle cx="140" cy="668" r="52"/>
+    <circle cx="255" cy="690" r="46"/>
+    <circle cx="1245" cy="633" r="66"/>
+    <circle cx="1130" cy="660" r="54"/>
+    <circle cx="1010" cy="682" r="48"/>
+    <circle cx="895" cy="698" r="42"/>
+  </g>
+
+  <!-- Voile sombre du bas, pour la lisibilité des noms des boutons -->
+  <path d="M0,600 C180,584 360,606 470,626 C560,640 700,640 800,624 C940,600 1120,590 1280,600 L1280,720 L0,720 Z" fill="#000000" opacity="0.3"/>
+</svg>

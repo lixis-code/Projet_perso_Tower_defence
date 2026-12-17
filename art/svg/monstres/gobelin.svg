@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Gobelin chapardeur, ennemi de base rapide, croc d'os à la main</title>
+  <desc>Petit gobelin maigre tourné vers la droite : longues oreilles pointues, nez crochu,
+    bandeau rouge aux pans flottants, tunique de cuir et couteau taillé dans un croc.
+    Sprite de référence pour les monstres.</desc>
+
+  <defs>
+    <clipPath id="clip-tete">
+      <ellipse cx="16" cy="11.5" rx="6.5" ry="5.5"/>
+    </clipPath>
+    <clipPath id="clip-torse">
+      <path d="M11.2,16 Q9.4,21 10.8,24.6 L21.2,24.6 Q22.6,21 20.8,16 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Ombre portée -->
+  <g id="ombre-portee">
+    <ellipse cx="17.5" cy="28.6" rx="8.5" ry="2" fill="#000000" opacity="0.25"/>
+  </g>
+
+  <!-- Jambes et pieds bandés de cuir : contour de la silhouette d'abord (trait de 4,
+       dont 2 restent visibles), puis aplats sans trait, pour ne pas séparer jambe et pied -->
+  <g id="jambes-contour" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+    <rect x="12.2" y="22" width="3" height="5" rx="1"/>
+    <rect x="17" y="22" width="3" height="5" rx="1"/>
+    <ellipse cx="13.6" cy="27" rx="2.6" ry="1.3"/>
+    <ellipse cx="19.4" cy="27" rx="2.9" ry="1.3"/>
+  </g>
+  <g id="jambes">
+    <rect x="12.2" y="22" width="3" height="5" rx="1" fill="#6f8f22"/>
+    <rect x="17" y="22" width="3" height="5" rx="1" fill="#9cbc30"/>
+    <ellipse cx="13.6" cy="27" rx="2.6" ry="1.3" fill="#8a5530"/>
+    <ellipse cx="19.4" cy="27" rx="2.9" ry="1.3" fill="#b5783f"/>
+    <path d="M17.4,26.4 L20.4,26.4" fill="none" stroke="#8a5530" stroke-width="1"
+          stroke-linecap="round"/>
+  </g>
+
+  <!-- Torse : tunique de cuir -->
+  <g id="torse">
+    <path d="M11.2,16 Q9.4,21 10.8,24.6 L21.2,24.6 Q22.6,21 20.8,16 Z" fill="#b5783f"/>
+    <g clip-path="url(#clip-torse)">
+      <!-- ombre propre côté bas-droit -->
+      <path d="M18.4,16 Q20.2,20 18.8,24.6 L23,24.6 L23,16 Z" fill="#8a5530"/>
+      <!-- lumière côté haut-gauche -->
+      <path d="M11.8,16.4 Q10.6,19.5 11.4,21 L13.2,21 Q12.6,19 13.8,16.4 Z" fill="#d9a25f"/>
+      <!-- ceinture rouge -->
+      <rect x="9" y="21" width="15" height="2.2" fill="#a8262a"/>
+      <rect x="9" y="21" width="5" height="1" fill="#d9443a"/>
+    </g>
+    <!-- couture de la tunique et attache d'os de la ceinture -->
+    <path d="M15.4,17.2 L15,20" fill="none" stroke="#8a5530" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="16.2" cy="22.1" r="1.2" fill="#d9d0b8" stroke="#2b1f1a" stroke-width="1"/>
+    <path d="M11.2,16 Q9.4,21 10.8,24.6 L21.2,24.6 Q22.6,21 20.8,16 Z" fill="none"
+          stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Oreilles (derrière la tête) -->
+  <g id="oreilles" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M19.5,7.6 L27.4,3.6 Q26.4,9.6 21.6,11.6 Z" fill="#9cbc30" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M21.2,8.6 L25.6,6 Q24.8,9 22,10.4 Z" fill="#6f8f22"/>
+    <path d="M11.6,8.4 L3,5.4 Q4.2,12 10.6,14.6 Z" fill="#9cbc30" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M10.4,10 L5.4,8 Q6.6,11.6 10.2,13 Z" fill="#6f8f22"/>
+  </g>
+
+  <!-- Pans du bandeau qui flottent derrière -->
+  <g id="pans-bandeau" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round">
+    <path d="M10.6,10.2 L4.6,13.8 L6.8,16.8 L11.6,12.8 Z" fill="#a8262a"/>
+  </g>
+
+  <!-- Tête -->
+  <g id="tete">
+    <ellipse cx="16" cy="11.5" rx="6.5" ry="5.5" fill="#6f8f22"/>
+    <g clip-path="url(#clip-tete)">
+      <!-- volume : base décalée vers le haut-gauche, l'ombre reste en bas-droit -->
+      <ellipse cx="15.2" cy="10.7" rx="6.2" ry="5" fill="#9cbc30"/>
+      <!-- lumière -->
+      <ellipse cx="12.6" cy="10.4" rx="2.2" ry="1.4" fill="#cfe86a"/>
+      <!-- bandeau rouge -->
+      <path d="M9,8.6 Q16,5.4 23,7 L23,8.8 Q16,7.2 9,10.4 Z" fill="#a8262a"/>
+      <path d="M9,8.6 Q12.5,6.8 15,6.4 L15,7.4 Q12.5,8 9,9.6 Z" fill="#d9443a"/>
+    </g>
+    <ellipse cx="16" cy="11.5" rx="6.5" ry="5.5" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Visage : yeux brillants, sourcil, nez crochu, bouche et croc -->
+  <g id="visage" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="18.2" cy="10.9" rx="1.5" ry="1.3" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1"/>
+    <ellipse cx="21.4" cy="10.6" rx="1.1" ry="1.1" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1"/>
+    <path d="M16.6,9.2 L19.6,10" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+    <!-- nez -->
+    <path d="M20.8,11.6 Q25.6,12 24.8,13.8 Q22.8,15 20.6,14 Z" fill="#9cbc30"/>
+    <path d="M21.4,13.6 Q23.4,14.2 24.6,13.6 Q23.2,14.8 21.4,14.4 Z" fill="#6f8f22"/>
+    <path d="M20.8,11.6 Q25.6,12 24.8,13.8 Q22.8,15 20.6,14" fill="none"
+          stroke="#2b1f1a" stroke-width="2"/>
+    <!-- bouche -->
+    <path d="M17.6,14.6 Q19.4,15.4 21,14.8" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+    <polygon points="18.6,14.8 20.2,15.1 19.3,16.8" fill="#f5efdc" stroke="#2b1f1a" stroke-width="0.8"/>
+  </g>
+
+  <!-- Couteau-croc en os -->
+  <g id="croc" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M22.4,18.8 Q24.4,13.6 29,11.6 Q29,16.8 24.8,20.8 Z" fill="#d9d0b8"/>
+    <path d="M23.8,17.6 Q25.4,14.6 27.8,13 Q26.4,15.6 25.4,18.2 Z" fill="#f5efdc"/>
+    <path d="M22.4,18.8 Q24.4,13.6 29,11.6 Q29,16.8 24.8,20.8 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Poing qui serre le croc -->
+  <g id="poing">
+    <circle cx="22.4" cy="20.2" r="2.4" fill="#9cbc30" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M23.4,21.6 Q24.2,20.8 24.2,19.6" fill="none" stroke="#6f8f22" stroke-width="1"
+          stroke-linecap="round"/>
+  </g>
+</svg>

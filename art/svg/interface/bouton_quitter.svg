@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bouton du menu : quitter le jeu, symbole marche/arrêt rouge dans un anneau de fer riveté</title>
+  <!-- ===== Anneau commun aux boutons du menu (identique dans les 8 fichiers) ===== -->
+  <defs>
+    <circle id="anneau-bord" cx="48" cy="48" r="44"/>
+    <circle id="disque" cx="48" cy="48" r="34"/>
+    <clipPath id="c-anneau"><use href="#anneau-bord"/></clipPath>
+    <clipPath id="c-disque"><use href="#disque"/></clipPath>
+  </defs>
+
+  <!-- Anneau de fer : ombre propre (bas-droit) puis base décalée vers le haut-gauche -->
+  <g>
+    <use href="#anneau-bord" fill="#46423e"/>
+    <g clip-path="url(#c-anneau)">
+      <circle cx="46.5" cy="46.5" r="43.5" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut-gauche et éclat -->
+    <path d="M10.4,57.5 A39,39 0 0 1 38.5,10.2" fill="none" stroke="#958d82" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17.5,26.5 A38,38 0 0 1 27,16.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22.5" cy="20.5" r="1.4" fill="#f6f1e4"/>
+    <!-- contour extérieur -->
+    <use href="#anneau-bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="84.96" cy="63.31" r="2"/>
+    <circle cx="63.31" cy="84.96" r="2"/>
+    <circle cx="32.69" cy="84.96" r="2"/>
+    <circle cx="11.04" cy="63.31" r="2"/>
+    <circle cx="11.04" cy="32.69" r="2"/>
+    <circle cx="32.69" cy="11.04" r="2"/>
+    <circle cx="63.31" cy="11.04" r="2"/>
+    <circle cx="84.96" cy="32.69" r="2"/>
+  </g>
+
+  <!-- Liseré d'or entre l'anneau et la cuvette -->
+  <g fill="none">
+    <circle cx="48" cy="48" r="36.2" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="48" cy="48" r="35" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette sombre : ombre du rebord en haut à gauche (creux), fond fer-2 -->
+  <g>
+    <use href="#disque" fill="#2e2b29"/>
+    <g clip-path="url(#c-disque)">
+      <circle cx="50.5" cy="50.5" r="33" fill="#46423e"/>
+    </g>
+    <use href="#disque" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- ===== Fin de l'anneau commun ===== -->
+
+  <!-- Idée : le signe universel marche/arrêt (norme des appareils, pas une icône de jeu), en tube rouge épais : seule touche rouge du menu, pour l'action qui ferme le jeu. -->
+  <defs>
+    <path id="arc-arret" d="M58.3,35.7 A16.5,16.5 0 1 1 37.7,35.7"/>
+    <path id="barre-arret" d="M48,25 L48,47"/>
+  </defs>
+
+  <!-- Contour : le même tracé, plus large, en encre -->
+  <g fill="none" stroke="#2b1f1a" stroke-width="12" stroke-linecap="round">
+    <use href="#arc-arret"/>
+    <use href="#barre-arret"/>
+  </g>
+  <!-- Ombre propre : rouge-2 sur toute la largeur -->
+  <g fill="none" stroke="#a8262a" stroke-width="8" stroke-linecap="round">
+    <use href="#arc-arret"/>
+    <use href="#barre-arret"/>
+  </g>
+  <!-- Base rouge-3 décalée vers le haut-gauche : l'ombre reste en bas à droite -->
+  <g fill="none" stroke="#d9443a" stroke-width="6" stroke-linecap="round" transform="translate(-0.9 -0.9)">
+    <use href="#arc-arret"/>
+    <use href="#barre-arret"/>
+  </g>
+  <!-- Lumière : liseré clair sur le haut-gauche de l'arc et le flanc gauche de la barre -->
+  <g fill="none" stroke="#f2806a" stroke-width="2" stroke-linecap="round">
+    <path d="M34.2,40.5 A15.5,15.5 0 0 0 33.5,51"/>
+    <path d="M46.4,26 L46.4,37"/>
+  </g>
+  <g fill="#f6f1e4">
+    <circle cx="36.3" cy="37.4" r="1.2"/>
+  </g>
+</svg>

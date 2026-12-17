@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bouton du menu : paramètres, engrenage de fer clair à huit dents trapues dans un anneau de fer riveté</title>
+  <!-- ===== Anneau commun aux boutons du menu (identique dans les 8 fichiers) ===== -->
+  <defs>
+    <circle id="anneau-bord" cx="48" cy="48" r="44"/>
+    <circle id="disque" cx="48" cy="48" r="34"/>
+    <clipPath id="c-anneau"><use href="#anneau-bord"/></clipPath>
+    <clipPath id="c-disque"><use href="#disque"/></clipPath>
+  </defs>
+
+  <!-- Anneau de fer : ombre propre (bas-droit) puis base décalée vers le haut-gauche -->
+  <g>
+    <use href="#anneau-bord" fill="#46423e"/>
+    <g clip-path="url(#c-anneau)">
+      <circle cx="46.5" cy="46.5" r="43.5" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut-gauche et éclat -->
+    <path d="M10.4,57.5 A39,39 0 0 1 38.5,10.2" fill="none" stroke="#958d82" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17.5,26.5 A38,38 0 0 1 27,16.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22.5" cy="20.5" r="1.4" fill="#f6f1e4"/>
+    <!-- contour extérieur -->
+    <use href="#anneau-bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="84.96" cy="63.31" r="2"/>
+    <circle cx="63.31" cy="84.96" r="2"/>
+    <circle cx="32.69" cy="84.96" r="2"/>
+    <circle cx="11.04" cy="63.31" r="2"/>
+    <circle cx="11.04" cy="32.69" r="2"/>
+    <circle cx="32.69" cy="11.04" r="2"/>
+    <circle cx="63.31" cy="11.04" r="2"/>
+    <circle cx="84.96" cy="32.69" r="2"/>
+  </g>
+
+  <!-- Liseré d'or entre l'anneau et la cuvette -->
+  <g fill="none">
+    <circle cx="48" cy="48" r="36.2" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="48" cy="48" r="35" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette sombre : ombre du rebord en haut à gauche (creux), fond fer-2 -->
+  <g>
+    <use href="#disque" fill="#2e2b29"/>
+    <g clip-path="url(#c-disque)">
+      <circle cx="50.5" cy="50.5" r="33" fill="#46423e"/>
+    </g>
+    <use href="#disque" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- ===== Fin de l'anneau commun ===== -->
+
+  <!-- Idée : engrenage générique de mécanicien, dents courtes et larges, moyeu percé ; aucun dessin propre à un jeu. -->
+  <defs>
+    <path id="roue" d="M43.1,29.6 L43.9,22.3 L52.1,22.3 L52.9,29.6 L57.5,31.5 L63.3,27.0 L69.0,32.7 L64.5,38.5 L66.4,43.1 L73.7,43.9 L73.7,52.1 L66.4,52.9 L64.5,57.5 L69.0,63.3 L63.3,69.0 L57.5,64.5 L52.9,66.4 L52.1,73.7 L43.9,73.7 L43.1,66.4 L38.5,64.5 L32.7,69.0 L27.0,63.3 L31.5,57.5 L29.6,52.9 L22.3,52.1 L22.3,43.9 L29.6,43.1 L31.5,38.5 L27.0,32.7 L32.7,27.0 L38.5,31.5 Z"/>
+    <clipPath id="c-roue"><use href="#roue"/></clipPath>
+  </defs>
+
+  <!-- Corps de l'engrenage : ombre fer-3, base fer-4 décalée vers le haut-gauche -->
+  <g>
+    <use href="#roue" fill="#6b655e"/>
+    <g clip-path="url(#c-roue)">
+      <use href="#roue" fill="#958d82" transform="translate(-2 -2)"/>
+      <!-- lumière sur la jante haut-gauche -->
+      <path d="M27.5,52 A20.5,20.5 0 0 1 52,27.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <use href="#roue" fill="none" stroke="#2b1f1a" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <!-- Gorge entre la jante et le moyeu -->
+  <circle cx="48" cy="48" r="12.5" fill="none" stroke="#6b655e" stroke-width="2"/>
+  <circle cx="48" cy="48" r="13.5" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+  <!-- Moyeu bombé -->
+  <g stroke="#2b1f1a" stroke-linejoin="round">
+    <circle cx="48" cy="48" r="9" fill="#958d82" stroke-width="2"/>
+    <path d="M42,46 A6.5,6.5 0 0 1 46,42" fill="none" stroke="#c2baad" stroke-width="2" stroke-linecap="round"/>
+    <path d="M55.5,49 A7.5,7.5 0 0 1 49,55.5" fill="none" stroke="#6b655e" stroke-width="2" stroke-linecap="round"/>
+    <!-- trou de l'axe -->
+    <circle cx="48" cy="48" r="3.6" fill="#2e2b29" stroke-width="1.5"/>
+  </g>
+  <!-- Éclat -->
+  <circle cx="33" cy="37" r="1.3" fill="#f6f1e4"/>
+</svg>

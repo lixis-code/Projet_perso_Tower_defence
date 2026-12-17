@@ -1,0 +1,12 @@
+# Tailles autorisées par catégorie, en unités du jeu (largeur x hauteur du viewBox).
+# L'écran de référence fait 1280x720 unités ; 1 case de placement = 64 unités.
+# L'outil produit le PNG au double (2 pixels par unité).
+# Format : dossier  taille [taille ...]   (le dossier est celui sous art/svg/)
+
+tours        64x96  32x32
+monstres     32x32  48x48  64x64  128x128
+heros        64x64  128x128
+cartes       64x64  128x128  192x128  1280x720
+projectiles  16x16  32x32
+effets       32x32  64x64
+interface    48x48  64x64  96x96  128x128

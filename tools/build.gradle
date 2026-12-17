@@ -1,0 +1,34 @@
+// Outils de développement, jamais embarqués dans le jeu.
+eclipse.project.name = appName + '-tools'
+
+dependencies {
+  // Rendu SVG en Java pur, pour transformer les dessins de art/svg en PNG.
+  implementation "com.github.weisj:jsvg:$jsvgVersion"
+
+  testImplementation platform("org.junit:junit-bom:$junitVersion")
+  testImplementation 'org.junit.jupiter:junit-jupiter'
+  testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+  useJUnitPlatform()
+  testLogging {
+    quiet {
+      events 'failed'
+      exceptionFormat = 'full'
+    }
+  }
+}
+
+// .\gradlew.bat tools:art                     vérifie et rend toutes les catégories
+// .\gradlew.bat tools:art --args="monstres"   une seule catégorie (agents en parallèle)
+// .\gradlew.bat tools:art --args="--verifier" vérifie sans rien écrire
+tasks.register('art', JavaExec) {
+  group = 'art'
+  description = 'Vérifie les SVG de art/svg et les rend en PNG dans assets/textures.'
+  mainClass = 'io.github.lixiscode.towerdefense.tools.ArtBuilder'
+  classpath = sourceSets.main.runtimeClasspath
+  workingDir = rootDir
+  // Java2D sans fenêtre : l'outil peut tourner sans écran.
+  jvmArgs '-Djava.awt.headless=true', '-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8'
+}

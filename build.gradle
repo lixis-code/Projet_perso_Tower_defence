@@ -1,0 +1,46 @@
+allprojects {
+  apply plugin: 'eclipse'
+  apply plugin: 'idea'
+
+  // Permet l'option "Build and run using IntelliJ IDEA".
+  idea {
+    module {
+      outputDir = file('build/classes/java/main')
+      testOutputDir = file('build/classes/java/test')
+    }
+  }
+}
+
+subprojects {
+  apply plugin: 'java-library'
+
+  version = "$projectVersion"
+  ext.appName = 'tower-defense'
+
+  repositories {
+    mavenCentral()
+  }
+
+  // Java 17 : niveau accepté par Android, même si le JDK qui compile est plus récent.
+  java.sourceCompatibility = 17
+  java.targetCompatibility = 17
+  tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+  }
+
+  // Liste les ressources dans assets/assets.txt, utile quand on ne peut pas parcourir
+  // un dossier (dans un jar par exemple).
+  tasks.register('generateAssetList') {
+    inputs.dir("${project.rootDir}/assets/")
+    File assetsFolder = new File("${project.rootDir}/assets/")
+    File assetsFile = new File(assetsFolder, "assets.txt")
+    assetsFile.delete()
+    fileTree(assetsFolder).collect { assetsFolder.relativePath(it) }.sort().each {
+      assetsFile.append(it + "\n")
+    }
+  }
+  processResources.dependsOn 'generateAssetList'
+}
+
+eclipse.project.name = 'tower-defense-parent'

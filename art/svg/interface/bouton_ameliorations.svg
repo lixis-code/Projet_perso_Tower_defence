@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bouton du menu : améliorations, masse de forge à tête de fer et bague d'or, en diagonale, avec une étincelle</title>
+  <!-- ===== Anneau commun aux boutons du menu (identique dans les 8 fichiers) ===== -->
+  <defs>
+    <circle id="anneau-bord" cx="48" cy="48" r="44"/>
+    <circle id="disque" cx="48" cy="48" r="34"/>
+    <clipPath id="c-anneau"><use href="#anneau-bord"/></clipPath>
+    <clipPath id="c-disque"><use href="#disque"/></clipPath>
+  </defs>
+
+  <!-- Anneau de fer : ombre propre (bas-droit) puis base décalée vers le haut-gauche -->
+  <g>
+    <use href="#anneau-bord" fill="#46423e"/>
+    <g clip-path="url(#c-anneau)">
+      <circle cx="46.5" cy="46.5" r="43.5" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut-gauche et éclat -->
+    <path d="M10.4,57.5 A39,39 0 0 1 38.5,10.2" fill="none" stroke="#958d82" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17.5,26.5 A38,38 0 0 1 27,16.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22.5" cy="20.5" r="1.4" fill="#f6f1e4"/>
+    <!-- contour extérieur -->
+    <use href="#anneau-bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="84.96" cy="63.31" r="2"/>
+    <circle cx="63.31" cy="84.96" r="2"/>
+    <circle cx="32.69" cy="84.96" r="2"/>
+    <circle cx="11.04" cy="63.31" r="2"/>
+    <circle cx="11.04" cy="32.69" r="2"/>
+    <circle cx="32.69" cy="11.04" r="2"/>
+    <circle cx="63.31" cy="11.04" r="2"/>
+    <circle cx="84.96" cy="32.69" r="2"/>
+  </g>
+
+  <!-- Liseré d'or entre l'anneau et la cuvette -->
+  <g fill="none">
+    <circle cx="48" cy="48" r="36.2" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="48" cy="48" r="35" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette sombre : ombre du rebord en haut à gauche (creux), fond fer-2 -->
+  <g>
+    <use href="#disque" fill="#2e2b29"/>
+    <g clip-path="url(#c-disque)">
+      <circle cx="50.5" cy="50.5" r="33" fill="#46423e"/>
+    </g>
+    <use href="#disque" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- ===== Fin de l'anneau commun ===== -->
+
+  <!-- Idée : masse d'atelier du royaume, tête de fer trapue à deux faces, manche de bois gainé de cuir et cerclé d'une bague d'or, posée en diagonale avec une étincelle de frappe ; outil générique, sans enclume ni outils croisés. -->
+  <defs>
+    <path id="manche" d="M44,38 L52,38 L52.5,71 Q52.5,75 48,75 Q43.5,75 43.5,71 Z"/>
+    <path id="tete" d="M33,23 L63,23 Q65,23 65,25 L65,38 Q65,40 63,40 L33,40 Q31,40 31,38 L31,25 Q31,23 33,23 Z"/>
+    <clipPath id="c-manche"><use href="#manche"/></clipPath>
+    <clipPath id="c-tete"><use href="#tete"/></clipPath>
+  </defs>
+
+  <g transform="rotate(38 48 48)">
+    <!-- Manche de bois -->
+    <use href="#manche" fill="#b5783f"/>
+    <g clip-path="url(#c-manche)">
+      <rect x="49" y="34" width="6" height="44" fill="#8a5530"/>
+      <rect x="45" y="42" width="2" height="20" fill="#d9a25f"/>
+      <!-- poignée gainée de cuir -->
+      <rect x="42" y="61" width="12" height="16" fill="#8a5530"/>
+      <rect x="49" y="61" width="6" height="16" fill="#5a3420"/>
+      <path d="M42,64.5 L54,62.5 M42,68.5 L54,66.5 M42,72.5 L54,70.5" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+    </g>
+    <use href="#manche" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Tête de fer -->
+    <use href="#tete" fill="#958d82"/>
+    <g clip-path="url(#c-tete)">
+      <!-- ombre propre en bas -->
+      <rect x="28" y="35" width="40" height="7" fill="#6b655e"/>
+      <!-- lumière en haut -->
+      <rect x="28" y="22" width="40" height="3.5" fill="#c2baad"/>
+      <!-- faces de frappe, cerclées d'un ton plus sombre -->
+      <rect x="29" y="21" width="5" height="21" fill="#6b655e"/>
+      <rect x="62" y="21" width="5" height="21" fill="#6b655e"/>
+      <rect x="29" y="21" width="5" height="4.5" fill="#958d82"/>
+      <rect x="62" y="21" width="5" height="4.5" fill="#958d82"/>
+    </g>
+    <path d="M34,24 L34,39 M62,24 L62,39" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+    <use href="#tete" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    <!-- coin de serrage sur le dessus -->
+    <rect x="45" y="26.5" width="6" height="3" rx="1" fill="#8a5530" stroke="#2b1f1a" stroke-width="1"/>
+
+    <!-- Bague d'or sous la tête -->
+    <path d="M43.5,40 L52.5,40 L52.5,44.5 Q48,45.5 43.5,44.5 Z" fill="#f2c037" stroke="#2b1f1a" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M45,42 L47.5,42" fill="none" stroke="#ffe58a" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Éclat sur la tête -->
+  <circle cx="44.5" cy="25.5" r="1.3" fill="#f6f1e4"/>
+
+  <!-- Étincelle de frappe, sous la face droite -->
+  <g stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round">
+    <polygon fill="#f8a530" points="73,50 75.2,55.3 80.5,57.5 75.2,59.7 73,65 70.8,59.7 65.5,57.5 70.8,55.3"/>
+  </g>
+  <circle cx="73" cy="57.5" r="1.6" fill="#ffd76a"/>
+  <circle cx="65" cy="67" r="1.6" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1"/>
+</svg>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bouton du menu : hall des héros, grande porte cintrée à double battant de bois sous une arche de pierre claire, soleil sur la clé de voûte</title>
+  <!-- ===== Anneau commun aux boutons du menu (identique dans les 8 fichiers) ===== -->
+  <defs>
+    <circle id="anneau-bord" cx="48" cy="48" r="44"/>
+    <circle id="disque" cx="48" cy="48" r="34"/>
+    <clipPath id="c-anneau"><use href="#anneau-bord"/></clipPath>
+    <clipPath id="c-disque"><use href="#disque"/></clipPath>
+  </defs>
+
+  <!-- Anneau de fer : ombre propre (bas-droit) puis base décalée vers le haut-gauche -->
+  <g>
+    <use href="#anneau-bord" fill="#46423e"/>
+    <g clip-path="url(#c-anneau)">
+      <circle cx="46.5" cy="46.5" r="43.5" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut-gauche et éclat -->
+    <path d="M10.4,57.5 A39,39 0 0 1 38.5,10.2" fill="none" stroke="#958d82" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17.5,26.5 A38,38 0 0 1 27,16.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22.5" cy="20.5" r="1.4" fill="#f6f1e4"/>
+    <!-- contour extérieur -->
+    <use href="#anneau-bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="84.96" cy="63.31" r="2"/>
+    <circle cx="63.31" cy="84.96" r="2"/>
+    <circle cx="32.69" cy="84.96" r="2"/>
+    <circle cx="11.04" cy="63.31" r="2"/>
+    <circle cx="11.04" cy="32.69" r="2"/>
+    <circle cx="32.69" cy="11.04" r="2"/>
+    <circle cx="63.31" cy="11.04" r="2"/>
+    <circle cx="84.96" cy="32.69" r="2"/>
+  </g>
+
+  <!-- Liseré d'or entre l'anneau et la cuvette -->
+  <g fill="none">
+    <circle cx="48" cy="48" r="36.2" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="48" cy="48" r="35" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette sombre : ombre du rebord en haut à gauche (creux), fond fer-2 -->
+  <g>
+    <use href="#disque" fill="#2e2b29"/>
+    <g clip-path="url(#c-disque)">
+      <circle cx="50.5" cy="50.5" r="33" fill="#46423e"/>
+    </g>
+    <use href="#disque" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- ===== Fin de l'anneau commun ===== -->
+
+  <!-- Idée : portail de caserne du royaume, arche de moellons clairs aux joints marqués, battants de planches cerclés de fer et anneaux d'or ; le soleil à huit rayons sur la clé de voûte signe le royaume. -->
+  <defs>
+    <path id="arche" d="M25,72 L25,47 A23,23 0 0 1 71,47 L71,72 Z"/>
+    <path id="porte" d="M33,72 L33,48 A15,15 0 0 1 63,48 L63,72 Z"/>
+    <clipPath id="c-arche"><use href="#arche"/></clipPath>
+    <clipPath id="c-porte"><use href="#porte"/></clipPath>
+  </defs>
+
+  <!-- Arche de pierre -->
+  <g>
+    <use href="#arche" fill="#aba7a0"/>
+    <g clip-path="url(#c-arche)">
+      <!-- ombre propre côté droit -->
+      <path d="M62,20 L74,20 L74,76 L64,76 Z" fill="#85827f"/>
+      <!-- lumière haut-gauche -->
+      <path d="M27,72 L27,47 A21,21 0 0 1 42,26.5" fill="none" stroke="#d3cec4" stroke-width="3"/>
+    </g>
+    <!-- joints des voussoirs et des piédroits -->
+    <g fill="none" stroke="#5d5a5e" stroke-width="1" stroke-linecap="round">
+      <path d="M26,49 L33,49"/>
+      <path d="M26,60 L33,60"/>
+      <path d="M63,49 L70,49"/>
+      <path d="M63,60 L70,60"/>
+      <path d="M27.5,38 L34.5,41.5"/>
+      <path d="M35,29 L39.5,35.5"/>
+      <path d="M68.5,38 L61.5,41.5"/>
+      <path d="M61,29 L56.5,35.5"/>
+      <path d="M29.5,66 L29.5,71" />
+      <path d="M66.5,54 L66.5,59"/>
+    </g>
+    <use href="#arche" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Battants de bois -->
+  <g>
+    <use href="#porte" fill="#b5783f"/>
+    <g clip-path="url(#c-porte)">
+      <!-- creux sous l'arc, ombre de l'embrasure (haut-gauche) -->
+      <path d="M33,48 A15,15 0 0 1 63,48 L63,51 A15,15 0 0 0 33,51 Z" fill="#5a3420"/>
+      <!-- battant droit plus sombre -->
+      <rect x="48" y="30" width="16" height="44" fill="#8a5530"/>
+      <!-- lumière du battant gauche -->
+      <rect x="35" y="50" width="2" height="22" fill="#d9a25f"/>
+      <!-- planches -->
+      <g fill="none" stroke="#5a3420" stroke-width="1">
+        <path d="M40.5,36 L40.5,72"/>
+        <path d="M55.5,36 L55.5,72"/>
+      </g>
+      <!-- pentures de fer -->
+      <rect x="32" y="52" width="32" height="3" fill="#6b655e"/>
+      <rect x="32" y="64" width="32" height="3" fill="#6b655e"/>
+      <path d="M32,52 L64,52 M32,64 L64,64" fill="none" stroke="#958d82" stroke-width="1"/>
+    </g>
+    <!-- joint central des battants -->
+    <path d="M48,33 L48,72" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+    <use href="#porte" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <!-- Clous des pentures -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="0.8">
+    <circle cx="37.5" cy="53.5" r="1.1"/>
+    <circle cx="58.5" cy="53.5" r="1.1"/>
+    <circle cx="37.5" cy="65.5" r="1.1"/>
+    <circle cx="58.5" cy="65.5" r="1.1"/>
+  </g>
+  <!-- Serrure d'or à cheval sur les deux battants -->
+  <g stroke="#2b1f1a" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="44" y="56.5" width="8" height="8.5" rx="1.5" fill="#f2c037"/>
+  </g>
+  <path d="M50.5,58 L50.5,64" fill="none" stroke="#c98a1c" stroke-width="1.5"/>
+  <path d="M48,58.5 A1.4,1.4 0 0 1 48,61.3 L48.8,63.5 L47.2,63.5 L48,61.3 A1.4,1.4 0 0 1 48,58.5 Z" fill="#2b1f1a"/>
+
+  <!-- Seuil de pierre -->
+  <g stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round">
+    <path d="M23,71 L73,71 Q74,71 74,72.5 L73,75 Q72.5,76 71,76 L25,76 Q23.5,76 23,75 L22,72.5 Q22,71 23,71 Z" fill="#aba7a0"/>
+  </g>
+  <path d="M23.5,72.8 L60,72.8" fill="none" stroke="#d3cec4" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Clé de voûte frappée du soleil -->
+  <g stroke="#2b1f1a" stroke-linejoin="round">
+    <path d="M42,22.5 L54,22.5 L52,34 L44,34 Z" fill="#d3cec4" stroke-width="2"/>
+    <polygon fill="#f2c037" stroke-width="1" points="48,23.6 49.2,26.1 51.8,25.2 50.9,27.8 53.4,29 50.9,30.2 51.8,32.8 49.2,31.9 48,34.4 46.8,31.9 44.2,32.8 45.1,30.2 42.6,29 45.1,27.8 44.2,25.2 46.8,26.1"/>
+  </g>
+</svg>
