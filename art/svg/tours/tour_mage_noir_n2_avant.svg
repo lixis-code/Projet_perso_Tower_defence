@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+  <title>Tour de mage noir, niveau 2 : parapet avant seul, à poser devant le mage</title>
+  <!-- Parapet avant à pointes -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c2"><path d="M10 35 L16.9 40 L20.5 38 L26.8 43.5 L32 40 L37.2 43.5 L43.5 38 L47.1 40 L54 35 L47 50 L39.5 54 L24.5 54 L17 50 Z"/></clipPath>
+    <g clip-path="url(#c2)">
+      <path d="M10 35 L16.9 40 L20.5 38 L26.8 43.5 L32 40 L37.2 43.5 L43.5 38 L47.1 40 L54 35 L47 50 L39.5 54 L24.5 54 L17 50 Z" fill="#8a5530"/>
+      <path d="M7.5 28 L21.2 34 L21.2 43 L24.5 54 L14 50 Z" fill="#b5783f"/>
+      <path d="M42.8 34 L56.5 28 L50 50 L39.5 54 L42.8 43 Z" fill="#5a3420"/>
+      <path d="M14.2 38.8 L19.2 50.9 M49.8 38.8 L44.8 50.9 M18.4 41.2 L22.2 52.1 M45.6 41.2 L41.8 52.1 M27 43 L28 54 M37 43 L36 54" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+      <path d="M21.2 43 L24.5 54 M42.8 43 L39.5 54" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+      <path d="M12 41.5 L22.5 47 L41.5 47 L52 41.5" fill="none" stroke="#2b1f1a" stroke-width="4.6"/>
+      <path d="M12 41.5 L22.5 47 L41.5 47 L52 41.5" fill="none" stroke="#6b655e" stroke-width="2.8"/>
+      <path d="M12 41 L22.5 46.5 L32 46.5" fill="none" stroke="#958d82" stroke-width="1"/>
+    </g>
+    <path d="M10 35 L16.9 40 L20.5 38 L26.8 43.5 L32 40 L37.2 43.5 L43.5 38 L47.1 40 L54 35 L47 50 L39.5 54 L24.5 54 L17 50 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+  <!-- Symbole : losange de cristal violet -->
+  <g transform="translate(32 49.5)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 -6.5 L5 0 L0 6.5 L-5 0 Z" fill="#9a4fd0"/>
+    <path d="M0 -6.5 L-5 0 L0 0 Z" fill="#c890f0"/>
+    <path d="M0 6.5 L5 0 L0 0 Z" fill="#6a2f99"/>
+    <path d="M-2.4 -1.6 L-1 -3.4" fill="none" stroke="#f6f1e4" stroke-width="1.4"/>
+    <path d="M0 -6.5 L5 0 L0 6.5 L-5 0 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+</svg>

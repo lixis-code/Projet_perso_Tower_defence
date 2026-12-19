@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bannière d'un niveau à jouer : gonfalon rouge aux deux flèches d'or croisées</title>
+  <!-- Idée : gonfalon de campagne du royaume, tissu à queue d'aronde pendu à une traverse en bois
+       sur un mât central planté dans une motte de terre. Version à jouer : tissu rouge, deux flèches d'or croisées pointées vers le haut (l'assaut à mener). -->
+  <defs>
+    <path id="tissu" d="M24,18 L72,18 Q73.5,45 72,73 L48,61 L24,73 Q22.5,45 24,18 Z"/>
+    <clipPath id="c-tissu"><use href="#tissu"/></clipPath>
+  </defs>
+
+  <!-- Ombre portée -->
+  <ellipse cx="51" cy="87.5" rx="21" ry="5" fill="#000000" opacity="0.25"/>
+
+  <!-- Mât -->
+  <g stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round">
+    <rect x="45" y="7" width="6" height="78" rx="2" fill="#8a5530"/>
+  </g>
+  <rect x="49" y="8" width="1.5" height="76" fill="#5a3420"/>
+  <rect x="46" y="8" width="1.5" height="76" fill="#b5783f"/>
+
+  <!-- Motte de terre -->
+  <g stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round">
+    <path d="M29,86 Q31,77 48,76.5 Q65,77 67,86 Q48,91 29,86 Z" fill="#c4a46b"/>
+  </g>
+  <path d="M33,81 Q38,78.5 46,78.3" fill="none" stroke="#e0c48a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55,84 Q61,83.5 64,82" fill="none" stroke="#9b7a4a" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="38" cy="85" r="1.2" fill="#9b7a4a"/>
+  <circle cx="58" cy="80" r="1.1" fill="#f2e0b0"/>
+
+  <!-- Tissu -->
+  <use href="#tissu" fill="#d9443a"/>
+  <g clip-path="url(#c-tissu)">
+    <!-- ombre propre : côté droit et pli sous la traverse -->
+    <rect x="64" y="18" width="12" height="60" fill="#a8262a"/>
+    <rect x="20" y="18" width="56" height="4" fill="#a8262a"/>
+    <path d="M48,61 L72,73 L72,66 L48,54 Z" fill="#a8262a"/>
+    <!-- lumière côté gauche -->
+    <rect x="24" y="22" width="4" height="50" fill="#f2806a"/>
+    <!-- plis -->
+    <path d="M36,25 Q35,45 36.5,64" fill="none" stroke="#a8262a" stroke-width="1"/>
+    <path d="M60,25 Q61,42 60,56" fill="none" stroke="#a8262a" stroke-width="1"/>
+  </g>
+  <use href="#tissu" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Emblème : deux flèches d'or croisées -->
+  <defs>
+    <g id="fleche">
+      <rect x="-1.5" y="-12" width="3" height="29"/>
+      <polygon points="0,-21 6,-10 -6,-10"/>
+      <polygon points="-1.5,10 -5,13 -5,18 -1.5,15.5"/>
+      <polygon points="1.5,10 5,13 5,18 1.5,15.5"/>
+    </g>
+  </defs>
+  <g stroke="#2b1f1a" stroke-width="3" stroke-linejoin="round" fill="#2b1f1a">
+    <use href="#fleche" transform="translate(48,38) rotate(-42)"/>
+    <use href="#fleche" transform="translate(48,38) rotate(42)"/>
+  </g>
+  <g fill="#f2c037">
+    <use href="#fleche" transform="translate(48,38) rotate(-42)"/>
+    <use href="#fleche" transform="translate(48,38) rotate(42)"/>
+  </g>
+  <!-- reflets des pointes -->
+  <circle cx="36.5" cy="25.8" r="1.4" fill="#ffe58a"/>
+  <circle cx="58.2" cy="25.8" r="1.4" fill="#ffe58a"/>
+  <!-- rivets d'or de l'ourlet -->
+  <circle cx="30" cy="23.5" r="1.4" fill="#f2c037" stroke="#8c5a14" stroke-width="0.8"/>
+  <circle cx="66" cy="23.5" r="1.4" fill="#f2c037" stroke="#8c5a14" stroke-width="0.8"/>
+
+  <!-- Traverse en bois et embouts d'or -->
+  <g stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round">
+    <rect x="19" y="13.5" width="58" height="6" rx="3" fill="#b5783f"/>
+  </g>
+  <rect x="21" y="17" width="54" height="1.6" fill="#8a5530"/>
+  <line x1="23" y1="15.3" x2="44" y2="15.3" stroke="#d9a25f" stroke-width="1.2" stroke-linecap="round"/>
+  <g stroke="#2b1f1a" stroke-width="2">
+    <circle cx="18.5" cy="16.5" r="3.6" fill="#f2c037"/>
+    <circle cx="77.5" cy="16.5" r="3.6" fill="#f2c037"/>
+    <!-- pommeau du mât -->
+    <circle cx="48" cy="7" r="4" fill="#f2c037"/>
+  </g>
+  <circle cx="17.3" cy="15.3" r="1.1" fill="#ffe58a"/>
+  <circle cx="76.3" cy="15.3" r="1.1" fill="#ffe58a"/>
+  <circle cx="46.6" cy="5.6" r="1.3" fill="#f6f1e4"/>
+</svg>

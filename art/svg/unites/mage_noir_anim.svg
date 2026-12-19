@@ -1,0 +1,469 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="96" viewBox="0 0 288 96">
+  <title>Mage noir du royaume, mage de combat : attente et incantation violente</title>
+  <desc>Chapeau bleu à pointe cassée, col en cornes, barbe noire en croc, robe violette ourlée d’or ; il lance la foudre violette à mains nues. Cases de 48x48, pieds en (24, 42).</desc>
+
+  <defs>
+    <!-- Ombre portée -->
+    <g id="ombre-portee">
+      <ellipse cx="1" cy="0.6" rx="8" ry="2" fill="#000000" opacity="0.25"/>
+    </g>
+    <!-- Robe sombre : origine au sol -->
+    <g id="robe-contour">
+      <path d="M-3.8,-11.4 Q-5,-6 -7.4,-0.6 Q-3.6,0.8 0,0.2 Q4,0.9 7.6,-0.6 Q5.2,-6 3.8,-11.4 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-robe"><path d="M-3.8,-11.4 Q-5,-6 -7.4,-0.6 Q-3.6,0.8 0,0.2 Q4,0.9 7.6,-0.6 Q5.2,-6 3.8,-11.4 Z"/></clipPath>
+    <g id="robe">
+      <path d="M-3.8,-11.4 Q-5,-6 -7.4,-0.6 Q-3.6,0.8 0,0.2 Q4,0.9 7.6,-0.6 Q5.2,-6 3.8,-11.4 Z" fill="#3f1f5c"/>
+      <g clip-path="url(#clip-robe)">
+      <path d="M-5,-12 L-1.6,-12 Q-3,-5 -3.4,1 L-9,1 Z" fill="#6a2f99"/>
+      <path d="M0.2,-11 L0.2,1 M4,-6 L5,0" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+      <path d="M-9,-2.2 Q0,0 9,-2.2 L9,2 L-9,2 Z" fill="#c98a1c"/>
+      <path d="M-9,-2.2 Q-4,-1 0,-0.9 L0,2 L-9,2 Z" fill="#f2c037"/>
+      <path d="M-6,-6.4 L6,-6.4 L6,-4.4 L-6,-4.4 Z" fill="#2f5fb3"/>
+      </g>
+      <path d="M-3.8,-11.4 Q-5,-6 -7.4,-0.6 Q-3.6,0.8 0,0.2 Q4,0.9 7.6,-0.6 Q5.2,-6 3.8,-11.4 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Mantelet à col en cornes -->
+    <g id="mantelet-contour">
+      <path d="M-3.6,-12.4 L-8,-17.4 Q-8.2,-11.6 -5.8,-8.2 L-2.6,-9.2 L0.4,-7.2 L3.2,-9.2 L6,-8.2 Q8.4,-11.6 8,-17.4 L3.8,-12.4 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-mantelet"><path d="M-3.6,-12.4 L-8,-17.4 Q-8.2,-11.6 -5.8,-8.2 L-2.6,-9.2 L0.4,-7.2 L3.2,-9.2 L6,-8.2 Q8.4,-11.6 8,-17.4 L3.8,-12.4 Z"/></clipPath>
+    <g id="mantelet">
+      <path d="M-3.6,-12.4 L-8,-17.4 Q-8.2,-11.6 -5.8,-8.2 L-2.6,-9.2 L0.4,-7.2 L3.2,-9.2 L6,-8.2 Q8.4,-11.6 8,-17.4 L3.8,-12.4 Z" fill="#2f5fb3"/>
+      <g clip-path="url(#clip-mantelet)">
+      <path d="M3.8,-12.4 L9,-18 L9,-7 L2.6,-7 Z" fill="#1f3f7a"/>
+      <path d="M-7.4,-16 L-3.6,-12 L-4.6,-11.4 Q-6.6,-13 -7.2,-14.6 Z" fill="#9cc0f2"/>
+      </g>
+      <path d="M-3.6,-12.4 L-8,-17.4 Q-8.2,-11.6 -5.8,-8.2 L-2.6,-9.2 L0.4,-7.2 L3.2,-9.2 L6,-8.2 Q8.4,-11.6 8,-17.4 L3.8,-12.4 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <circle cx="0.4" cy="-9.8" r="1.5" fill="#f2c037" stroke="#2b1f1a" stroke-width="1"/>
+    </g>
+    <!-- Visage aux sourcils froncés : origine au menton -->
+    <g id="visage-contour">
+      <path d="M-4.4,-3.6 Q-4.6,-7 0.4,-7 Q5.2,-7 5.2,-3.4 Q5,0 0.6,0.2 Q-4,0 -4.4,-3.6 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-visage"><path d="M-4.4,-3.6 Q-4.6,-7 0.4,-7 Q5.2,-7 5.2,-3.4 Q5,0 0.6,0.2 Q-4,0 -4.4,-3.6 Z"/></clipPath>
+    <g id="visage">
+      <path d="M-4.4,-3.6 Q-4.6,-7 0.4,-7 Q5.2,-7 5.2,-3.4 Q5,0 0.6,0.2 Q-4,0 -4.4,-3.6 Z" fill="#f2c7a2"/>
+      <g clip-path="url(#clip-visage)">
+      <path d="M-5,-8 L-1.6,-8 L-1.4,1 L-5,1 Z" fill="#46423e"/>
+      <path d="M-5,-8 L6,-8 L6,-5.4 L-5,-5.4 Z" fill="#d69a72"/>
+      </g>
+      <path d="M-4.4,-3.6 Q-4.6,-7 0.4,-7 Q5.2,-7 5.2,-3.4 Q5,0 0.6,0.2 Q-4,0 -4.4,-3.6 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      
+      <path d="M4.6,-3.4 Q7.6,-2.4 6.2,-1 L4.4,-1.2 Z" fill="#d69a72"/>
+      <ellipse cx="1.4" cy="-3.2" rx="0.8" ry="1.1" fill="#2b1f1a"/><ellipse cx="4" cy="-3.2" rx="0.7" ry="1.1" fill="#2b1f1a"/>
+      <path d="M0,-4.9 L2.2,-4.2 M5.2,-4.9 L3.6,-4.2" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <!-- Barbe en croc -->
+    <g id="barbe-contour">
+      <path d="M-2.6,-2.2 Q0,-0.2 2.4,-1.4 Q4.6,-1.6 5.4,-0.4 Q5.6,3 7,5.4 Q1.4,5 -1,2 Q-2.4,0.4 -2.6,-2.2 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-barbe"><path d="M-2.6,-2.2 Q0,-0.2 2.4,-1.4 Q4.6,-1.6 5.4,-0.4 Q5.6,3 7,5.4 Q1.4,5 -1,2 Q-2.4,0.4 -2.6,-2.2 Z"/></clipPath>
+    <g id="barbe">
+      <path d="M-2.6,-2.2 Q0,-0.2 2.4,-1.4 Q4.6,-1.6 5.4,-0.4 Q5.6,3 7,5.4 Q1.4,5 -1,2 Q-2.4,0.4 -2.6,-2.2 Z" fill="#46423e"/>
+      <g clip-path="url(#clip-barbe)">
+      <path d="M-2.6,-2.6 Q0,0 3,-1 Q1.6,1 3,3.4 Q-1,2.4 -2.6,-2.6 Z" fill="#6b655e"/>
+      </g>
+      <path d="M-2.6,-2.2 Q0,-0.2 2.4,-1.4 Q4.6,-1.6 5.4,-0.4 Q5.6,3 7,5.4 Q1.4,5 -1,2 Q-2.4,0.4 -2.6,-2.2 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Chapeau à pointe cassée vers l’arrière : origine au bord -->
+    <g id="chapeau-contour">
+      <path d="M-8,-0.4 Q-6.6,-2 -4.4,-2 Q-4.4,-4.6 -5.4,-5.8 Q-7.2,-7 -10.4,-5.4 Q-8.4,-9.6 -3.6,-9 Q1.8,-8 4.8,-2 Q7.2,-1.8 8.6,-0.2 Q4.6,1.6 0.4,1.4 Q-5,1.4 -8,-0.4 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-chapeau"><path d="M-8,-0.4 Q-6.6,-2 -4.4,-2 Q-4.4,-4.6 -5.4,-5.8 Q-7.2,-7 -10.4,-5.4 Q-8.4,-9.6 -3.6,-9 Q1.8,-8 4.8,-2 Q7.2,-1.8 8.6,-0.2 Q4.6,1.6 0.4,1.4 Q-5,1.4 -8,-0.4 Z"/></clipPath>
+    <g id="chapeau">
+      <path d="M-8,-0.4 Q-6.6,-2 -4.4,-2 Q-4.4,-4.6 -5.4,-5.8 Q-7.2,-7 -10.4,-5.4 Q-8.4,-9.6 -3.6,-9 Q1.8,-8 4.8,-2 Q7.2,-1.8 8.6,-0.2 Q4.6,1.6 0.4,1.4 Q-5,1.4 -8,-0.4 Z" fill="#2f5fb3"/>
+      <g clip-path="url(#clip-chapeau)">
+      <path d="M-2,-10 Q0,-6 0.4,-3 L6,-3 L3,-10 Z" fill="#1f3f7a"/>
+      <path d="M-8.6,-6.8 Q-6,-8.6 -3.8,-7.4 Q-3.2,-6 -3,-4.4 L-4.2,-4 Q-4.4,-7 -8.6,-6.8 Z" fill="#5b8ee0"/>
+      <path d="M-6,-3.8 Q0,-2 6,-3.8 L6,-1.4 Q0,0 -6,-1.4 Z" fill="#f2c037"/>
+      <path d="M1.6,-3.2 L6,-4 L6,-1 L1.6,-0.6 Z" fill="#c98a1c"/>
+      <path d="M-9,-0.9 Q0,1.4 9,-0.9 L9,2.4 L-9,2.4 Z" fill="#1f3f7a"/>
+      <path d="M-7.6,-0.8 Q-4,0.4 -1,0.3" fill="none" stroke="#5b8ee0" stroke-width="1"/>
+      </g>
+      <path d="M-8,-0.4 Q-6.6,-2 -4.4,-2 Q-4.4,-4.6 -5.4,-5.8 Q-7.2,-7 -10.4,-5.4 Q-8.4,-9.6 -3.6,-9 Q1.8,-8 4.8,-2 Q7.2,-1.8 8.6,-0.2 Q4.6,1.6 0.4,1.4 Q-5,1.4 -8,-0.4 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Manche évasée et main : origine à l’épaule -->
+    <g id="manche-contour">
+      <path d="M0,-1.8 Q3.6,-2 6.4,-3.6 Q7.4,0 6.4,3.8 Q3.4,2.2 0,1.8 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-manche"><path d="M0,-1.8 Q3.6,-2 6.4,-3.6 Q7.4,0 6.4,3.8 Q3.4,2.2 0,1.8 Z"/></clipPath>
+    <g id="manche">
+      <path d="M0,-1.8 Q3.6,-2 6.4,-3.6 Q7.4,0 6.4,3.8 Q3.4,2.2 0,1.8 Z" fill="#6a2f99"/>
+      <g clip-path="url(#clip-manche)">
+      <path d="M0,0.6 L8,1.4 L8,5 L0,3 Z" fill="#3f1f5c"/>
+      <path d="M5,-4 L8,-4 L8,5 L5,5 Z" fill="#f2c037"/>
+      </g>
+      <path d="M0,-1.8 Q3.6,-2 6.4,-3.6 Q7.4,0 6.4,3.8 Q3.4,2.2 0,1.8 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <circle cx="8" cy="0" r="1.8" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="1"/>
+    </g>
+    <g id="main-contour">
+      <circle cx="8" cy="0" r="2.8" fill="#2b1f1a"/>
+    </g>
+    <!-- Orbe violet, trois tailles -->
+    <g id="orbe-petit">
+      <circle cx="0" cy="0" r="3.6" fill="#9a4fd0" opacity="0.55"/>
+      <circle cx="0" cy="0" r="1.8" fill="#9a4fd0"/>
+      <circle cx="-0.18" cy="-0.18" r="1.12" fill="#c890f0"/>
+      <circle cx="-0.36" cy="-0.36" r="1" fill="#f6f1e4"/>
+    </g>
+    <g id="orbe-moyen">
+      <circle cx="0" cy="0" r="4.6" fill="#9a4fd0" opacity="0.55"/>
+      <circle cx="0" cy="0" r="2.8" fill="#9a4fd0"/>
+      <circle cx="-0.28" cy="-0.28" r="1.74" fill="#c890f0"/>
+      <circle cx="-0.56" cy="-0.56" r="1" fill="#f6f1e4"/>
+    </g>
+    <g id="orbe-grand">
+      <circle cx="0" cy="0" r="6" fill="#9a4fd0" opacity="0.55"/>
+      <circle cx="0" cy="0" r="4.2" fill="#9a4fd0"/>
+      <circle cx="-0.42" cy="-0.42" r="2.6" fill="#c890f0"/>
+      <circle cx="-0.84" cy="-0.84" r="1.26" fill="#f6f1e4"/>
+    </g>
+    <!-- Arcs de foudre autour de l’orbe -->
+    <g id="eclairs">
+      <path d="M-5.6,-1 L-7.4,-3.4 L-5.4,-3.4 L-7,-6 M4.6,-3.4 L7,-4 L6,-6 L8,-6.6" fill="none" stroke="#3f1f5c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-5.6,-1 L-7.4,-3.4 L-5.4,-3.4 L-7,-6 M4.6,-3.4 L7,-4 L6,-6 L8,-6.6" fill="none" stroke="#c890f0" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <!-- Décharge à l’instant du tir -->
+    <g id="decharge">
+      <path d="M7.6,0 L3,1.8 L4.6,6 L0.8,3.4 L-1.6,7.4 L-2,3 L-6,3.2 L-3.2,0 L-6,-3.2 L-2,-3 L-1.6,-7.4 L0.8,-3.4 L4.6,-6 L3,-1.8 Z" fill="#9a4fd0" stroke="#6a2f99" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M5,0 L1.8,1.2 L2.4,3.4 L0,2 L-1.4,4 L-1.6,1.6 L-3.4,0 L-1.6,-1.6 L-1.4,-4 L0,-2 L2.4,-3.4 L1.8,-1.2 Z" fill="#c890f0"/>
+      <circle cx="0" cy="0" r="1.7" fill="#f6f1e4"/>
+    </g>
+    <!-- Étincelles qui retombent -->
+    <g id="etincelles">
+      <circle cx="-1" cy="-3" r="1.2" fill="#c890f0"/>
+      <circle cx="3" cy="-1" r="1.4" fill="#9a4fd0"/>
+      <circle cx="1" cy="3" r="1" fill="#c890f0"/>
+    </g>
+  </defs>
+
+  <!-- Ligne 1 : attente -->
+  <!-- 1.1 repos -->
+  <g transform="translate(24 42) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche-contour" transform="translate(3.6 -11) rotate(-12)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -12) rotate(0)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -10.6) rotate(80)"/>
+    </g>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche" transform="translate(3.6 -11) rotate(-12)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -12) rotate(0)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0)"/>
+        <use href="#chapeau" transform="translate(0.2 -6)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -10.6) rotate(80)"/>
+      <use href="#orbe-petit" transform="translate(12.03 -17.26)"/>
+    </g>
+  </g>
+  <!-- 1.2 inspire -->
+  <g transform="translate(72 42) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche-contour" transform="translate(3.6 -11.7) rotate(-16)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 -0.7)"/>
+      <g transform="translate(0.2 -12.7) rotate(-2)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(-3)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -11.3) rotate(84)"/>
+    </g>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche" transform="translate(3.6 -11.7) rotate(-16)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 -0.7)"/>
+      <g transform="translate(0.2 -12.7) rotate(-2)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(-3)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -11.3) rotate(84)"/>
+      <use href="#orbe-moyen" transform="translate(11.89 -18.51)"/>
+    </g>
+  </g>
+  <!-- 1.3 l’orbe monte -->
+  <g transform="translate(120 42) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche-contour" transform="translate(3.6 -12.5) rotate(-20)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 -1.5)"/>
+      <g transform="translate(0.2 -13.5) rotate(-4)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0) rotate(3)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(-5)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -12.1) rotate(90)"/>
+    </g>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche" transform="translate(3.6 -12.5) rotate(-20)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 -1.5)"/>
+      <g transform="translate(0.2 -13.5) rotate(-4)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0) rotate(3)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(-5)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -12.1) rotate(90)"/>
+      <use href="#orbe-moyen" transform="translate(11.72 -21.24)"/>
+    </g>
+  </g>
+  <!-- 1.4 buste haut -->
+  <g transform="translate(168 42) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche-contour" transform="translate(3.6 -12.8) rotate(-20)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 -1.8)"/>
+      <g transform="translate(0.7 -13.8) rotate(3)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0) rotate(5)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(-2)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -12.4) rotate(96)"/>
+    </g>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche" transform="translate(3.6 -12.8) rotate(-20)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 -1.8)"/>
+      <g transform="translate(0.7 -13.8) rotate(3)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0) rotate(5)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(-2)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -12.4) rotate(96)"/>
+      <use href="#orbe-petit" transform="translate(11.72 -21.94)"/>
+    </g>
+  </g>
+  <!-- 1.5 se penche -->
+  <g transform="translate(216 42) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche-contour" transform="translate(3.6 -12) rotate(-14)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 -1)"/>
+      <g transform="translate(1 -13) rotate(6)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0) rotate(2)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(2)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -11.6) rotate(90)"/>
+    </g>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche" transform="translate(3.6 -12) rotate(-14)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 -1)"/>
+      <g transform="translate(1 -13) rotate(6)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0) rotate(2)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(2)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -11.6) rotate(90)"/>
+      <use href="#orbe-moyen" transform="translate(11.96 -19.34)"/>
+    </g>
+  </g>
+  <!-- 1.6 expire -->
+  <g transform="translate(264 42) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche-contour" transform="translate(3.6 -11.2) rotate(-10)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 -0.2)"/>
+      <g transform="translate(0.6 -12.2) rotate(3)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(3)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -10.8) rotate(84)"/>
+    </g>
+    <g transform="translate(0 0) rotate(0)">
+      <use href="#manche" transform="translate(3.6 -11.2) rotate(-10)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 -0.2)"/>
+      <g transform="translate(0.6 -12.2) rotate(3)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(3)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -10.8) rotate(84)"/>
+      <use href="#orbe-petit" transform="translate(12.08 -17.39)"/>
+    </g>
+  </g>
+
+  <!-- Ligne 2 : incantation -->
+  <!-- 2.1 mains jointes sur l’orbe -->
+  <g transform="translate(24 90) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(2)">
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 0.6)"/>
+      <g transform="translate(0.2 -11.4) rotate(5)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(3.6 -10.4) rotate(14)"/>
+      <use href="#manche-contour" transform="translate(-4 -10) rotate(24)"/>
+    </g>
+    <g transform="translate(0 0) rotate(2)">
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 0.6)"/>
+      <g transform="translate(0.2 -11.4) rotate(5)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0)"/>
+        <use href="#chapeau" transform="translate(0.2 -6)"/>
+      </g>
+      <use href="#manche" transform="translate(3.6 -10.4) rotate(14)"/>
+      <use href="#manche" transform="translate(-4 -10) rotate(24)"/>
+      <use href="#orbe-moyen" transform="translate(8.4 -9)"/>
+    </g>
+  </g>
+  <!-- 2.2 lève l’orbe -->
+  <g transform="translate(72 90) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(-5)">
+      <use href="#manche-contour" transform="translate(3.6 -11.8) rotate(-70)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 -0.8)"/>
+      <g transform="translate(0.2 -12.8) rotate(-4)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(-4)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -11.4) rotate(-120)"/>
+    </g>
+    <g transform="translate(0 0) rotate(-5)">
+      <use href="#manche" transform="translate(3.6 -11.8) rotate(-70)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 -0.8)"/>
+      <g transform="translate(0.2 -12.8) rotate(-4)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(-4)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -11.4) rotate(-120)"/>
+      <use href="#orbe-moyen" transform="translate(-1.4 -28.5)"/>
+    </g>
+  </g>
+  <!-- 2.3 orbe chargé, corps en arrière -->
+  <g transform="translate(120 90) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(-1.5 0) rotate(-10)">
+      <use href="#manche-contour" transform="translate(3.6 -12.4) rotate(-84)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 -1.4)"/>
+      <g transform="translate(0.2 -13.4) rotate(-6)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0) rotate(10)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(-8)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -12) rotate(-128)"/>
+    </g>
+    <g transform="translate(-1.5 0) rotate(-10)">
+      <use href="#manche" transform="translate(3.6 -12.4) rotate(-84)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 -1.4)"/>
+      <g transform="translate(0.2 -13.4) rotate(-6)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0) rotate(10)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(-8)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -12) rotate(-128)"/>
+      <use href="#eclairs" transform="translate(-1.6 -30.5)"/>
+      <use href="#orbe-grand" transform="translate(-1.6 -30.5)"/>
+    </g>
+  </g>
+  <!-- 2.4 décharge -->
+  <g transform="translate(168 90) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(-1 0) rotate(13)">
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 0.4)"/>
+      <g transform="translate(0.2 -11.6) rotate(-6)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0) rotate(-14)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(9)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(3.6 -10.6) rotate(-14)"/>
+      <use href="#manche-contour" transform="translate(-4 -10.2) rotate(12)"/>
+    </g>
+    <g transform="translate(-1 0) rotate(13)">
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 0.4)"/>
+      <g transform="translate(0.2 -11.6) rotate(-6)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0) rotate(-14)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(9)"/>
+      </g>
+      <use href="#manche" transform="translate(3.6 -10.6) rotate(-14)"/>
+      <use href="#manche" transform="translate(-4 -10.2) rotate(12)"/>
+      <use href="#decharge" transform="translate(12 -11.6) rotate(-13)"/>
+    </g>
+  </g>
+  <!-- 2.5 recul -->
+  <g transform="translate(216 90) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0.8 0) rotate(8)">
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 0.9)"/>
+      <g transform="translate(0.2 -11.1) rotate(2)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0) rotate(-6)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(5)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(3.6 -10.1) rotate(16)"/>
+      <use href="#manche-contour" transform="translate(-4 -9.7) rotate(34)"/>
+    </g>
+    <g transform="translate(0.8 0) rotate(8)">
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 0.9)"/>
+      <g transform="translate(0.2 -11.1) rotate(2)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0) rotate(-6)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(5)"/>
+      </g>
+      <use href="#manche" transform="translate(3.6 -10.1) rotate(16)"/>
+      <use href="#manche" transform="translate(-4 -9.7) rotate(34)"/>
+      <use href="#etincelles" transform="translate(13.4 -11)"/>
+    </g>
+  </g>
+  <!-- 2.6 retour au repos -->
+  <g transform="translate(264 90) scale(0.93)">
+    <use href="#ombre-portee"/>
+    <g transform="translate(0 0) rotate(2)">
+      <use href="#manche-contour" transform="translate(3.6 -10.8) rotate(2)"/>
+      <use href="#robe-contour" transform="translate(0 0)"/>
+      <use href="#mantelet-contour" transform="translate(0 0.2)"/>
+      <g transform="translate(0.2 -11.8) rotate(2)">
+        <use href="#visage-contour" transform="translate(0 0)"/>
+        <use href="#barbe-contour" transform="translate(0 0)"/>
+        <use href="#chapeau-contour" transform="translate(0.2 -6) rotate(2)"/>
+      </g>
+      <use href="#manche-contour" transform="translate(-4 -10.4) rotate(70)"/>
+    </g>
+    <g transform="translate(0 0) rotate(2)">
+      <use href="#manche" transform="translate(3.6 -10.8) rotate(2)"/>
+      <use href="#robe" transform="translate(0 0)"/>
+      <use href="#mantelet" transform="translate(0 0.2)"/>
+      <g transform="translate(0.2 -11.8) rotate(2)">
+        <use href="#visage" transform="translate(0 0)"/>
+        <use href="#barbe" transform="translate(0 0)"/>
+        <use href="#chapeau" transform="translate(0.2 -6) rotate(2)"/>
+      </g>
+      <use href="#manche" transform="translate(-4 -10.4) rotate(70)"/>
+      <use href="#orbe-petit" transform="translate(12.2 -14.52)"/>
+    </g>
+  </g>
+</svg>

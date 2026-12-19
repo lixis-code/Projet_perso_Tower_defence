@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+  <title>Tour de mage blanc, niveau 3 : corolle avant seule, à poser devant le mage</title>
+  <!-- Corolle avant : cinq pétales -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c4"><path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5 Q53 44 46 47 Q32 53 18 47 Q11 44 9.5 30.5 Z"/></clipPath>
+    <g clip-path="url(#c4)">
+      <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5 Q53 44 46 47 Q32 53 18 47 Q11 44 9.5 30.5 Z" fill="#c3dce8"/>
+      <path d="M0 0 L16.5 0 L16.5 96 L0 96 Z" fill="#eef7fb"/>
+      <path d="M45 0 L64 0 L64 96 L45 96 Z" fill="#8fb3c7"/>
+      <path d="M17.5 37.7 Q18.7 43.2 21 48.1 M27 39.3 Q27.2 43.2 27.5 49.7 M37 39.3 Q36.8 43.2 36.5 49.7 M46.5 37.7 Q45.3 43.2 43 48.1" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+      <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5" fill="none" stroke="#2b1f1a" stroke-width="7"/>
+      <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5" fill="none" stroke="#f2c037" stroke-width="5"/>
+    </g>
+    <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5 Q53 44 46 47 Q32 53 18 47 Q11 44 9.5 30.5 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M17 46 Q32 52 47 46" fill="none" stroke="#2b1f1a" stroke-width="5"/>
+    <path d="M17 46 Q32 52 47 46" fill="none" stroke="#f2c037" stroke-width="3"/>
+  </g>
+  <!-- Symbole : perle dans un croissant de lune -->
+  <g transform="translate(32 43.5)" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="0" cy="0" r="8" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="0" cy="0" r="5.9" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="1"/>
+    <path d="M2.5 -5 A5 5 0 1 0 4.8 2.2 A4.1 4.1 0 0 1 2.5 -5 Z" fill="#f2c037"/>
+    <circle cx="2.4" cy="-1.2" r="2.1" fill="#b2e6f0"/>
+    <circle cx="2" cy="-1.7" r="1" fill="#f6f1e4"/>
+  </g>
+</svg>

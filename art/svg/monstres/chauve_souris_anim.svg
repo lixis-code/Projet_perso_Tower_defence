@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="96" viewBox="0 0 288 96">
+  <title>Chauve-souris animée, monstre volant : vol (ligne 1), piqué et morsure (ligne 2)</title>
+  <desc>Signe distinctif : oreilles démesurées, membranes rouges et queue terminée par un hameçon d'os. Image 4 de la ligne 2 : la morsure.</desc>
+
+  <defs>
+    <!-- aile en deux pièces : épaule puis poignet en (0,0), ouverte vers la droite ; l'autre aile est son miroir -->
+    <path id="aile-bras" d="M0,-1.15 L5.74,-1.31 Q6.89,-0.33 6.23,0.82 L5.74,5.41 Q3.12,3.61 0,5.74 Z"/><path id="aile-main" d="M-0.33,-1.31 Q4.1,-2.13 8.53,1.15 Q6.23,2.13 6.07,4.92 Q3.77,3.28 2.3,6.07 Q1.31,4.43 -0.49,5.41 Z"/>
+    <g id="aile-bras-av"><use href="#aile-bras" fill="#a8262a"/><path d="M0,-0.16 L5.74,-0.33" fill="none" stroke="#9a4fd0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="aile-main-av"><use href="#aile-main" fill="#a8262a"/><path d="M0.33,1.64 L2.3,4.59 M0.82,0.82 L5.74,3.61" fill="none" stroke="#6e1a1a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,-0.33 Q3.94,-1.15 7.38,0.82" fill="none" stroke="#9a4fd0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="aile-bras-ar"><use href="#aile-bras" fill="#d9443a"/><path d="M0,-0.16 L5.74,-0.33" fill="none" stroke="#9a4fd0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="aile-main-ar"><use href="#aile-main" fill="#d9443a"/><path d="M0.33,1.64 L2.3,4.59 M0.82,0.82 L5.74,3.61" fill="none" stroke="#a8262a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,-0.33 Q3.94,-1.15 7.38,0.82" fill="none" stroke="#9a4fd0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <!-- oreille démesurée : attache en (0,0) -->
+    <path id="oreille-forme" d="M-1.97,0.82 Q-4.1,-4.92 -2.13,-9.51 Q2.46,-6.23 2.3,0.49 Z"/>
+    <clipPath id="clip-oreille"><path d="M-1.97,0.82 Q-4.1,-4.92 -2.13,-9.51 Q2.46,-6.23 2.3,0.49 Z"/></clipPath>
+    <g id="oreille">
+      <use href="#oreille-forme" fill="#6a2f99"/>
+      <g clip-path="url(#clip-oreille)">
+        <path d="M-0.82,0.82 Q-2.3,-4.1 -1.48,-7.05 Q1.31,-4.43 1.15,0.82 Z" fill="#f2806a"/>
+      </g>
+      <use href="#oreille-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <!-- queue et hameçon d'os : attache en (0,0) -->
+    <g id="queue"><path d="M0,0 Q-0.82,4.1 -3.61,5.41" fill="none" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,0 Q-0.82,4.1 -3.61,5.41" fill="none" stroke="#6a2f99" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-2.62,4.1 Q-3.28,8.53 -6.4,7.87 Q-8.36,6.89 -7.71,3.77 L-6.23,5.41 Q-5.74,6.23 -4.76,3.77 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <!-- corps : centre en (0,0) ; gueule fermée, puis grande ouverte pour la morsure -->
+    <path id="corps-forme" d="M-5.25,0 Q-5.58,-5.58 0,-5.74 Q5.58,-5.58 5.41,0 Q5.25,2.79 3.44,4.1 L2.13,6.07 L0.66,4.92 L-1.15,6.4 L-2.13,4.76 L-4.1,5.08 Q-5.25,2.79 -5.25,0 Z"/>
+    <clipPath id="clip-corps"><path d="M-5.25,0 Q-5.58,-5.58 0,-5.74 Q5.58,-5.58 5.41,0 Q5.25,2.79 3.44,4.1 L2.13,6.07 L0.66,4.92 L-1.15,6.4 L-2.13,4.76 L-4.1,5.08 Q-5.25,2.79 -5.25,0 Z"/></clipPath>
+    <g id="corps">
+      <use href="#corps-forme" fill="#6a2f99"/>
+      <g clip-path="url(#clip-corps)">
+        <path d="M2.79,-5.74 Q3.94,0.82 -2.46,6.56 L6.56,7.38 L6.56,-5.74 Z" fill="#3f1f5c"/>
+        <path d="M-4.1,-0.82 Q-3.94,-4.59 -0.49,-4.76 Q-2.79,-2.95 -2.62,0.33 Z" fill="#9a4fd0"/>
+      </g>
+      <use href="#corps-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M2.62,-2.62 Q7.71,-2.46 7.22,0 Q6.07,1.48 2.13,1.15 Z" fill="#9a4fd0" stroke="#2b1f1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M6.07,-2.13 L7.22,-0.98" fill="none" stroke="#2b1f1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="-0.49" cy="-2.3" rx="1.64" ry="1.64" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="3.61" cy="-3.28" rx="1.15" ry="1.23" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-0.16,-2.13 L-0.08,-2.05 M3.77,-3.12 L3.85,-3.03" fill="none" stroke="#2b1f1a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-2.3,-4.1 L0.98,-3.2" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1.31,1.48 Q3.61,2.46 6.07,0.98" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.46,1.64 L4.26,1.64 L3.44,3.77 Z M4.92,1.31 L6.4,0.82 L6.07,2.79 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <path id="corps-mord-forme" d="M-5.25,0 Q-5.58,-5.58 0,-5.74 Q5.58,-5.58 5.41,0 Q5.25,2.79 3.44,4.1 L2.13,6.07 L0.66,4.92 L-1.15,6.4 L-2.13,4.76 L-4.1,5.08 Q-5.25,2.79 -5.25,0 Z"/>
+    <clipPath id="clip-corps-mord"><path d="M-5.25,0 Q-5.58,-5.58 0,-5.74 Q5.58,-5.58 5.41,0 Q5.25,2.79 3.44,4.1 L2.13,6.07 L0.66,4.92 L-1.15,6.4 L-2.13,4.76 L-4.1,5.08 Q-5.25,2.79 -5.25,0 Z"/></clipPath>
+    <g id="corps-mord">
+      <use href="#corps-mord-forme" fill="#6a2f99"/>
+      <g clip-path="url(#clip-corps-mord)">
+        <path d="M2.79,-5.74 Q3.94,0.82 -2.46,6.56 L6.56,7.38 L6.56,-5.74 Z" fill="#3f1f5c"/>
+        <path d="M-4.1,-0.82 Q-3.94,-4.59 -0.49,-4.76 Q-2.79,-2.95 -2.62,0.33 Z" fill="#9a4fd0"/>
+      </g>
+      <use href="#corps-mord-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M1.15,0 L7.38,0 Q7.87,5.41 3.61,5.74 Q0.49,4.92 1.15,0 Z" fill="#6e1a1a" stroke="#2b1f1a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M2.79,4.43 Q4.43,2.95 6.23,3.94 Q5.25,5.25 3.77,5.08 Z" fill="#f2806a"/><path d="M2.62,-2.62 Q7.71,-2.46 7.22,0 Q6.07,1.48 2.13,1.15 Z" fill="#9a4fd0" stroke="#2b1f1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M6.07,-2.13 L7.22,-0.98" fill="none" stroke="#2b1f1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="-0.49" cy="-2.3" rx="1.64" ry="1.64" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="3.61" cy="-3.28" rx="1.15" ry="1.23" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-0.16,-2.13 L-0.08,-2.05 M3.77,-3.12 L3.85,-3.03" fill="none" stroke="#2b1f1a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-2.3,-4.1 L0.98,-3.2" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1.8,0.98 L3.94,0.98 L2.95,3.77 Z M5.41,0.82 L7.22,0.33 L6.72,3.12 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+
+    <!-- Ombre portée, fixe dans toutes les cases -->
+    <ellipse id="ombre" cx="24.5" cy="42.4" rx="6.5" ry="1.8" fill="#000000" opacity="0.25"/>
+  </defs>
+
+  <!-- Ligne 1 : vol -->
+  <g id="vol-1" transform="translate(0 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(27.9 23.3) rotate(-48)"/>
+      <use href="#aile-main" transform="translate(31.4 19.2) rotate(-74)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(27.9 23.3) rotate(-48)"/>
+    <use href="#aile-main-ar" transform="translate(31.4 19.2) rotate(-74)"/>
+    <use href="#queue" transform="translate(22.4 29.2) rotate(10)"/>
+    <use href="#oreille" transform="translate(27.5 20.7) rotate(12)"/>
+    <use href="#oreille" transform="translate(22 20.9) rotate(-14)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21.1 23.3) rotate(48) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(17.6 19.2) rotate(74) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21.1 23.3) rotate(48) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(17.6 19.2) rotate(74) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(24.5 25.1)"/>
+  </g>
+  <g id="vol-2" transform="translate(48 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(28 21.5) rotate(-22)"/>
+      <use href="#aile-main" transform="translate(32.9 19.2) rotate(-40)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(28 21.5) rotate(-22)"/>
+    <use href="#aile-main-ar" transform="translate(32.9 19.2) rotate(-40)"/>
+    <use href="#queue" transform="translate(22.2 27.2) rotate(6)"/>
+    <use href="#oreille" transform="translate(27.6 18.8) rotate(18)"/>
+    <use href="#oreille" transform="translate(22.2 18.8) rotate(-16)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21.1 21.3) rotate(26) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(16.4 18.7) rotate(44) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21.1 21.3) rotate(26) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(16.4 18.7) rotate(44) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(24.5 23.2) rotate(2)"/>
+  </g>
+  <g id="vol-3" transform="translate(96 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(28 19.6) rotate(7)"/>
+      <use href="#aile-main" transform="translate(33.4 20) rotate(-7)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(28 19.6) rotate(7)"/>
+    <use href="#aile-main-ar" transform="translate(33.4 20) rotate(-7)"/>
+    <use href="#queue" transform="translate(22.1 25.2) rotate(-1)"/>
+    <use href="#oreille" transform="translate(27.7 16.9) rotate(25)"/>
+    <use href="#oreille" transform="translate(22.3 16.9) rotate(-21)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21.1 19.2) rotate(-1) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(15.7 19.1) rotate(13) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21.1 19.2) rotate(-1) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(15.7 19.1) rotate(13) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(24.5 21.2) rotate(3)"/>
+  </g>
+  <g id="vol-4" transform="translate(144 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(28 17) rotate(36)"/>
+      <use href="#aile-main" transform="translate(32.5 20.1) rotate(56)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(28 17) rotate(36)"/>
+    <use href="#aile-main-ar" transform="translate(32.5 20.1) rotate(56)"/>
+    <use href="#queue" transform="translate(22.2 22.8) rotate(-8)"/>
+    <use href="#oreille" transform="translate(27.6 14.4) rotate(28)"/>
+    <use href="#oreille" transform="translate(22.2 14.4) rotate(-26)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21.1 16.9) rotate(-32) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(16.4 19.5) rotate(-52) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21.1 16.9) rotate(-32) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(16.4 19.5) rotate(-52) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(24.5 18.8) rotate(2)"/>
+  </g>
+  <g id="vol-5" transform="translate(192 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(27.9 18.1) rotate(16)"/>
+      <use href="#aile-main" transform="translate(33.2 19.3) rotate(74)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(27.9 18.1) rotate(16)"/>
+    <use href="#aile-main-ar" transform="translate(33.2 19.3) rotate(74)"/>
+    <use href="#queue" transform="translate(22.4 24) rotate(4)"/>
+    <use href="#oreille" transform="translate(27.5 15.5) rotate(14)"/>
+    <use href="#oreille" transform="translate(22 15.6) rotate(-16)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21.1 18.1) rotate(-16) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(15.8 19.3) rotate(-74) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21.1 18.1) rotate(-16) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(15.8 19.3) rotate(-74) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(24.5 19.9)"/>
+  </g>
+  <g id="vol-6" transform="translate(240 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(27.9 21.1) rotate(-28)"/>
+      <use href="#aile-main" transform="translate(32.5 18.3) rotate(20)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(27.9 21.1) rotate(-28)"/>
+    <use href="#aile-main-ar" transform="translate(32.5 18.3) rotate(20)"/>
+    <use href="#queue" transform="translate(22.5 27.2) rotate(12)"/>
+    <use href="#oreille" transform="translate(27.3 18.5) rotate(6)"/>
+    <use href="#oreille" transform="translate(21.9 18.8) rotate(-12)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21 21.3) rotate(24) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(16.1 18.9) rotate(-24) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21 21.3) rotate(24) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(16.1 18.9) rotate(-24) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(24.5 23) rotate(-2)"/>
+  </g>
+
+  <!-- Ligne 2 : morsure -->
+  <g id="morsure-1" transform="translate(0 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(27.9 20.6) rotate(-20)"/>
+      <use href="#aile-main" transform="translate(32.9 18.5) rotate(-34)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(27.9 20.6) rotate(-20)"/>
+    <use href="#aile-main-ar" transform="translate(32.9 18.5) rotate(-34)"/>
+    <use href="#queue" transform="translate(22.4 26.5)"/>
+    <use href="#oreille" transform="translate(27.5 17.9) rotate(16)"/>
+    <use href="#oreille" transform="translate(22 18.1) rotate(-18)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21.1 20.6) rotate(20) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(16.1 18.5) rotate(34) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21.1 20.6) rotate(20) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(16.1 18.5) rotate(34) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(24.5 22.4)"/>
+  </g>
+  <g id="morsure-2" transform="translate(48 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(25.9 16.9) rotate(-58)"/>
+      <use href="#aile-main" transform="translate(28.5 12.2) rotate(-90)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(25.9 16.9) rotate(-58)"/>
+    <use href="#aile-main-ar" transform="translate(28.5 12.2) rotate(-90)"/>
+    <use href="#queue" transform="translate(21.6 23.8) rotate(2)"/>
+    <use href="#oreille" transform="translate(24.8 14.5) rotate(8)"/>
+    <use href="#oreille" transform="translate(19.6 15.7) rotate(-34)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(19.1 18.3) rotate(34) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(14.7 15.1) rotate(66) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(19.1 18.3) rotate(34) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(14.7 15.1) rotate(66) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(22.9 19.4) rotate(-12)"/>
+  </g>
+  <g id="morsure-3" transform="translate(96 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(24.9 17.8) rotate(-56)"/>
+      <use href="#aile-main" transform="translate(27.7 13.2) rotate(-96)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(24.9 17.8) rotate(-56)"/>
+    <use href="#aile-main-ar" transform="translate(27.7 13.2) rotate(-96)"/>
+    <use href="#queue" transform="translate(18.5 22.9) rotate(32)"/>
+    <use href="#oreille" transform="translate(24.7 15.1) rotate(36)"/>
+    <use href="#oreille" transform="translate(19.4 14.5) rotate(-22)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(18 16.8) rotate(72) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(16.6 11.6) rotate(112) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(18 16.8) rotate(72) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(16.6 11.6) rotate(112) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(21.2 19.1) rotate(8)"/>
+  </g>
+  <g id="morsure-4" transform="translate(144 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(32.5 32.1) rotate(-36)"/>
+      <use href="#aile-main" transform="translate(36.7 28.7) rotate(-14)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(32.5 32.1) rotate(-36)"/>
+    <use href="#aile-main-ar" transform="translate(36.7 28.7) rotate(-14)"/>
+    <use href="#queue" transform="translate(24.9 35) rotate(66)"/>
+    <use href="#oreille" transform="translate(33.2 29.5) rotate(64)"/>
+    <use href="#oreille" transform="translate(28.3 27.3) rotate(-14)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(26.3 29.1) rotate(62) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(24 24.2) rotate(34) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(26.3 29.1) rotate(62) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(24 24.2) rotate(34) scale(-1.00 1.00)"/>
+    <use href="#corps-mord" transform="translate(28.6 32.2) rotate(26)"/>
+  </g>
+  <g id="morsure-5" transform="translate(192 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(31.1 25.9) rotate(36)"/>
+      <use href="#aile-main" transform="translate(35.6 28.8) rotate(62)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(31.1 25.9) rotate(36)"/>
+    <use href="#aile-main-ar" transform="translate(35.6 28.8) rotate(62)"/>
+    <use href="#queue" transform="translate(24.9 31.1) rotate(16)"/>
+    <use href="#oreille" transform="translate(30.8 23.2) rotate(28)"/>
+    <use href="#oreille" transform="translate(25.5 22.8) rotate(-18)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(24.3 25.1) rotate(-24) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(19.2 27.1) rotate(-50) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(24.3 25.1) rotate(-24) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(19.2 27.1) rotate(-50) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(27.5 27.3) rotate(6)"/>
+  </g>
+  <g id="morsure-6" transform="translate(240 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(28.6 21.9) rotate(-14)"/>
+      <use href="#aile-main" transform="translate(33.8 20.4) rotate(12)"/>
+    </g>
+    <use href="#aile-bras-ar" transform="translate(28.6 21.9) rotate(-14)"/>
+    <use href="#aile-main-ar" transform="translate(33.8 20.4) rotate(12)"/>
+    <use href="#queue" transform="translate(23.5 28.3) rotate(-10)"/>
+    <use href="#oreille" transform="translate(27.9 19.4) rotate(8)"/>
+    <use href="#oreille" transform="translate(22.5 19.9) rotate(-18)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="3.6" stroke-linejoin="round">
+      <use href="#aile-bras" transform="translate(21.8 22.4) rotate(6) scale(-1.00 1.00)"/>
+      <use href="#aile-main" transform="translate(16.4 21.6) rotate(-20) scale(-1.00 1.00)"/>
+    </g>
+    <use href="#aile-bras-av" transform="translate(21.8 22.4) rotate(6) scale(-1.00 1.00)"/>
+    <use href="#aile-main-av" transform="translate(16.4 21.6) rotate(-20) scale(-1.00 1.00)"/>
+    <use href="#corps" transform="translate(25.3 24) rotate(-4)"/>
+  </g>
+</svg>

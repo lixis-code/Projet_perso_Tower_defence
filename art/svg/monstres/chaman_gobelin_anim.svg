@@ -1,0 +1,454 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="96" viewBox="0 0 288 96">
+  <title>Chaman gobelin animé : marche (ligne 1) et soin (ligne 2)</title>
+  <desc>Signe distinctif : vieux gobelin coiffé d'une coquille d'escargot géante, bâton en crosse où pend une calebasse luisante. Image 4 de la ligne 2 : le soin part.</desc>
+
+  <defs>
+    <!-- pieds : cheville en (0,0) -->
+    <path id="jambe" d="M-1.4,-0.93 L1.4,-0.93 L1.4,3.35 L-1.4,3.35 Z"/>
+    <g id="jambe-av"><use href="#jambe" fill="#9cbc30"/></g>
+    <g id="jambe-ar"><use href="#jambe" fill="#6f8f22"/></g>
+    <path id="pied" d="M-2.23,0 Q-1.86,-1.4 0.56,-1.3 Q2.98,-0.93 2.98,0.19 Q2.79,1.21 0,1.21 Q-2.23,1.21 -2.23,0 Z"/>
+    <g id="pied-av"><use href="#pied" fill="#b5783f"/></g>
+    <g id="pied-ar"><use href="#pied" fill="#8a5530"/></g>
+    <!-- robe violette au col de feuilles : bassin en (0,0) -->
+    <path id="robe-forme" d="M-4.09,-8.93 Q-6.88,-2.79 -7.07,1.49 L-4.28,0.74 L-1.86,2.23 L0.56,0.84 L3.16,2.23 L6.14,0.93 Q6.14,-4.09 4.09,-8.93 Z"/>
+    <clipPath id="clip-robe"><path d="M-4.09,-8.93 Q-6.88,-2.79 -7.07,1.49 L-4.28,0.74 L-1.86,2.23 L0.56,0.84 L3.16,2.23 L6.14,0.93 Q6.14,-4.09 4.09,-8.93 Z"/></clipPath>
+    <g id="robe">
+      <use href="#robe-forme" fill="#6a2f99"/>
+      <g clip-path="url(#clip-robe)">
+        <path d="M1.49,-9.3 Q4.09,-3.72 2.42,2.79 L7.44,2.79 L7.44,-9.3 Z" fill="#3f1f5c"/>
+        <path d="M-4.28,-7.44 Q-6.14,-2.79 -6.32,0.56 L-4.46,0.19 Q-4.09,-3.72 -2.6,-7.44 Z" fill="#9a4fd0"/>
+      </g>
+      <use href="#robe-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-5.58,-7.63 L-4.28,-10.23 L4.09,-10.23 L5.77,-7.44 L3.35,-5.21 L1.49,-6.88 L-0.56,-4.65 L-2.42,-6.7 L-4.09,-5.21 Z" fill="#5e9a2a" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-4.46,-7.63 L-3.53,-9.11 L-0.93,-9.11" fill="none" stroke="#86c23a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="-0.74" cy="-1.86" r="1.12" fill="#d9d0b8"/>
+    </g>
+    <!-- tête de vieux gobelin, oreilles tombantes, barbiche : cou en (0,0) -->
+    <path id="crane-forme" d="M-5.39,-4.28 Q-5.21,-9.11 0.56,-9.11 Q6.32,-8.93 6.32,-4.28 Q6.14,0.56 0.56,0.65 Q-5.21,0.56 -5.39,-4.28 Z"/>
+    <clipPath id="clip-crane"><path d="M-5.39,-4.28 Q-5.21,-9.11 0.56,-9.11 Q6.32,-8.93 6.32,-4.28 Q6.14,0.56 0.56,0.65 Q-5.21,0.56 -5.39,-4.28 Z"/></clipPath>
+    <g id="crane">
+      <use href="#crane-forme" fill="#6f8f22"/>
+      <g clip-path="url(#clip-crane)">
+        <ellipse cx="-0.19" cy="-5.02" rx="5.77" ry="4.65" fill="#9cbc30"/>
+        <ellipse cx="-2.79" cy="-4.46" rx="1.67" ry="1.49" fill="#cfe86a"/>
+      </g>
+      <use href="#crane-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <ellipse cx="2.6" cy="-4.65" rx="1.49" ry="1.3" fill="#cfe86a" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="5.58" cy="-4.84" rx="1.12" ry="1.12" fill="#cfe86a" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M4.65,-3.91 Q11.16,-3.35 10.23,-0.74 Q7.81,0.56 4.46,-1.12 Z" fill="#9cbc30" stroke="#2b1f1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <!-- barbiche d'os : menton en (0,0) -->
+    <g id="barbe"><path d="M-3.16,-0.56 Q0,0.56 3.35,-0.74 Q3.16,3.72 0.74,6.51 Q-2.23,3.72 -3.16,-0.56 Z" fill="#d9d0b8" stroke="#2b1f1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M-1.3,1.12 L0.19,3.53" fill="none" stroke="#f5efdc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <!-- oreille proche, tombante : attache en (0,0) -->
+    <path id="oreille-forme" d="M0.74,-2.23 L-8.37,0.93 Q-6.14,5.02 0.37,2.42 Z"/>
+    <clipPath id="clip-oreille"><path d="M0.74,-2.23 L-8.37,0.93 Q-6.14,5.02 0.37,2.42 Z"/></clipPath>
+    <g id="oreille">
+      <use href="#oreille-forme" fill="#9cbc30"/>
+      <g clip-path="url(#clip-oreille)">
+        <path d="M-0.56,0 L-6.88,1.49 Q-4.65,4.09 0.37,2.23 Z" fill="#6f8f22"/>
+      </g>
+      <use href="#oreille-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <!-- coiffe : coquille d'escargot géante, posée sur le crâne en (0,0) -->
+    <path id="coquille-forme" d="M-5.76,0.32 Q-7.68,-6.88 -0.96,-7.68 Q5.28,-7.68 5.91,-1.92 L8.16,0.16 Q1.28,2.56 -5.76,0.32 Z"/>
+    <clipPath id="clip-coquille"><path d="M-5.76,0.32 Q-7.68,-6.88 -0.96,-7.68 Q5.28,-7.68 5.91,-1.92 L8.16,0.16 Q1.28,2.56 -5.76,0.32 Z"/></clipPath>
+    <g id="coquille">
+      <use href="#coquille-forme" fill="#d9d0b8"/>
+      <g clip-path="url(#clip-coquille)">
+        <path d="M2.08,-8 Q5.6,-3.2 0.8,2.4 L9.6,2.4 L9.6,-8 Z" fill="#a89f88"/>
+        <path d="M-5.44,-2.4 Q-4.8,-6.24 -1.28,-6.4" fill="none" stroke="#f5efdc" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <use href="#coquille-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M5.12,-0.32 Q4.8,-5.28 -0.48,-5.44 Q-4.16,-4.96 -3.92,-2.24 Q-3.2,-0.16 -0.8,-0.96 Q1.12,-2.08 -0.48,-3.36" fill="none" stroke="#6a2f99" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- bras : épaule, coude, poignet en (0,0) ; manche violette -->
+    <path id="bras" d="M-1.86,-0.56 Q0,-1.86 1.86,-0.56 L1.77,5.21 L-1.77,5.21 Z"/>
+    <g id="bras-av"><use href="#bras" fill="#9a4fd0"/></g>
+    <path id="avant-bras" d="M-1.77,-0.74 L1.77,-0.74 L2.05,3.72 L-2.05,3.72 Z"/>
+    <g id="avant-bras-av"><use href="#avant-bras" fill="#9a4fd0"/></g>
+    <g id="main"><circle cx="0" cy="0" r="2.05" fill="#9cbc30" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M0.56,0.93 Q1.12,0.37 1.12,-0.56" fill="none" stroke="#6f8f22" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <!-- bâton en crosse et calebasse luisante : prise en (0,0) -->
+    <path id="baton-forme" d="M-1.12,9.67 L-1.12,-8.93 Q-0.93,-13.58 3.16,-13.58 Q6.88,-13.39 6.7,-9.86 L4.46,-10.04 Q4.46,-11.35 3.16,-11.35 Q1.3,-11.16 1.21,-8.74 L1.21,9.67 Z"/>
+    <clipPath id="clip-baton"><path d="M-1.12,9.67 L-1.12,-8.93 Q-0.93,-13.58 3.16,-13.58 Q6.88,-13.39 6.7,-9.86 L4.46,-10.04 Q4.46,-11.35 3.16,-11.35 Q1.3,-11.16 1.21,-8.74 L1.21,9.67 Z"/></clipPath>
+    <g id="baton">
+      <use href="#baton-forme" fill="#b5783f"/>
+      <g clip-path="url(#clip-baton)">
+        <path d="M0.28,10.23 L0.28,-8.37 L1.86,-8.37 L1.86,10.23 Z" fill="#8a5530"/>
+      </g>
+      <use href="#baton-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <g id="calebasse"><path d="M-0.84,-2.42 L0.84,-2.42 Q0.93,-0.93 2.23,0 Q3.16,3.53 0,3.72 Q-3.16,3.53 -2.23,0 Q-0.93,-0.93 -0.84,-2.42 Z" fill="#cfe86a" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-0.93,0.93 L-0.74,1.3" fill="none" stroke="#f6f1e4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <!-- soin : halo, rayons et croix de lumière, centre en (0,0) -->
+    <g id="halo"><circle cx="0" cy="0" r="5.58" fill="#cfe86a" opacity="0.35"/><circle cx="0" cy="0" r="3.91" fill="#cfe86a" opacity="0.5"/></g>
+    <path id="rayons" d="M0,-9.3 L1.49,-3.72 L5.95,-5.95 L3.72,-1.49 L9.3,0 L3.72,1.49 L5.95,5.95 L1.49,3.72 L0,9.3 L-1.49,3.72 L-5.95,5.95 L-3.72,1.49 L-9.3,0 L-3.72,-1.49 L-5.95,-5.95 L-1.49,-3.72 Z" fill="#cfe86a"/>
+    <g id="croix"><path d="M-0.93,-2.79 L0.93,-2.79 L0.93,-0.93 L2.79,-0.93 L2.79,0.93 L0.93,0.93 L0.93,2.79 L-0.93,2.79 L-0.93,0.93 L-2.79,0.93 L-2.79,-0.93 L-0.93,-0.93 Z" fill="#cfe86a" stroke="#3f5a16" stroke-width="1" stroke-linejoin="round"/></g>
+    <ellipse id="onde" cx="0" cy="0" rx="13.02" ry="2.79" fill="none" stroke="#cfe86a" stroke-width="1.8"/>
+
+    <!-- Ombre portée, fixe dans toutes les cases -->
+    <ellipse id="ombre" cx="25.5" cy="42.6" rx="9" ry="2" fill="#000000" opacity="0.25"/>
+  </defs>
+
+  <!-- Ligne 1 : marche -->
+  <g id="marche-1" transform="translate(0 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(21.3 37.8) rotate(58.8) scale(1.00 0.55)"/>
+      <use href="#pied" transform="translate(19.5 38.8) rotate(35)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(21.3 37.8) rotate(58.8) scale(1.00 0.55)"/>
+    <use href="#pied-ar" transform="translate(19.5 38.8) rotate(35)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(25 38) rotate(-40) scale(1.00 1.06)"/>
+      <use href="#pied" transform="translate(27.5 41.1) rotate(-6)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(25 38) rotate(-40) scale(1.00 1.06)"/>
+    <use href="#pied-av" transform="translate(27.5 41.1) rotate(-6)"/>
+    <use href="#robe" transform="translate(23.1 38.8) rotate(4)"/>
+    <use href="#crane" transform="translate(24.6 30.6) rotate(2)"/>
+    <use href="#oreille" transform="translate(20.7 26.7) rotate(2)"/>
+    <use href="#coquille" transform="translate(24.5 22.6) rotate(2)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(25.6 35.5) rotate(-90.2)"/>
+      <use href="#avant-bras" transform="translate(30.6 35.5) rotate(-101.2)"/>
+    </g>
+    <use href="#bras-av" transform="translate(25.6 35.5) rotate(-90.2)"/>
+    <use href="#avant-bras-av" transform="translate(30.6 35.5) rotate(-101.2)"/>
+    <use href="#barbe" transform="translate(28.5 31.2) rotate(1)"/>
+    <use href="#baton" transform="translate(35.5 34.5) rotate(2)"/>
+    <use href="#calebasse" transform="translate(41.4 26.7)"/>
+    <use href="#main" transform="translate(35.5 34.5)"/>
+  </g>
+  <g id="marche-2" transform="translate(48 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(21.7 36.4) rotate(-43.4) scale(1.00 0.76)"/>
+      <use href="#pied" transform="translate(23.6 38.5) rotate(12)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(21.7 36.4) rotate(-43.4) scale(1.00 0.76)"/>
+    <use href="#pied-ar" transform="translate(23.6 38.5) rotate(12)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(25.4 36.8) rotate(18) scale(1.00 1.21)"/>
+      <use href="#pied" transform="translate(24 41.1)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(25.4 36.8) rotate(18) scale(1.00 1.21)"/>
+    <use href="#pied-av" transform="translate(24 41.1)"/>
+    <use href="#robe" transform="translate(23.4 37.5) rotate(6)"/>
+    <use href="#crane" transform="translate(25.2 29.4)"/>
+    <use href="#oreille" transform="translate(21.1 25.6) rotate(-10)"/>
+    <use href="#coquille" transform="translate(24.8 21.4) rotate(3)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(26 34.3) rotate(-83.9)"/>
+      <use href="#avant-bras" transform="translate(31.1 34.7) rotate(-94.9)"/>
+    </g>
+    <use href="#bras-av" transform="translate(26 34.3) rotate(-83.9)"/>
+    <use href="#avant-bras-av" transform="translate(31.1 34.7) rotate(-94.9)"/>
+    <use href="#barbe" transform="translate(29.1 29.9)"/>
+    <use href="#baton" transform="translate(36 34.4) rotate(-4)"/>
+    <use href="#calebasse" transform="translate(41 26) rotate(10)"/>
+    <use href="#main" transform="translate(36 34.4)"/>
+  </g>
+  <g id="marche-3" transform="translate(96 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(22.1 37.8) rotate(-70.8) scale(1.00 1.59)"/>
+      <use href="#pied" transform="translate(27.7 39.8) rotate(-12)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(22.1 37.8) rotate(-70.8) scale(1.00 1.59)"/>
+    <use href="#pied-ar" transform="translate(27.7 39.8) rotate(-12)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(25.8 38.4) rotate(65.7) scale(1.00 1.63)"/>
+      <use href="#pied" transform="translate(20.3 40.9) rotate(16)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(25.8 38.4) rotate(65.7) scale(1.00 1.63)"/>
+    <use href="#pied-av" transform="translate(20.3 40.9) rotate(16)"/>
+    <use href="#robe" transform="translate(23.8 39) rotate(9)"/>
+    <use href="#crane" transform="translate(26 30.9) rotate(2.5)"/>
+    <use href="#oreille" transform="translate(22.1 27) rotate(10.5)"/>
+    <use href="#coquille" transform="translate(26 22.9) rotate(7.5)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(26.6 35.9) rotate(-94.2)"/>
+      <use href="#avant-bras" transform="translate(31.6 35.5) rotate(-105.2)"/>
+    </g>
+    <use href="#bras-av" transform="translate(26.6 35.9) rotate(-94.2)"/>
+    <use href="#avant-bras-av" transform="translate(31.6 35.5) rotate(-105.2)"/>
+    <use href="#barbe" transform="translate(30 31.6) rotate(1.2)"/>
+    <use href="#baton" transform="translate(36.5 34.2) rotate(-9)"/>
+    <use href="#calebasse" transform="translate(40.6 25.4) rotate(16)"/>
+    <use href="#main" transform="translate(36.5 34.2)"/>
+  </g>
+  <g id="marche-4" transform="translate(144 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(21.3 37.7) rotate(-62) scale(1.00 1.90)"/>
+      <use href="#pied" transform="translate(27.5 41.1) rotate(-6)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(21.3 37.7) rotate(-62) scale(1.00 1.90)"/>
+    <use href="#pied-ar" transform="translate(27.5 41.1) rotate(-6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(25 38.1) rotate(82) scale(1.00 1.48)"/>
+      <use href="#pied" transform="translate(19.5 38.8) rotate(35)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(25 38.1) rotate(82) scale(1.00 1.48)"/>
+    <use href="#pied-av" transform="translate(19.5 38.8) rotate(35)"/>
+    <use href="#robe" transform="translate(23.1 38.8) rotate(5)"/>
+    <use href="#crane" transform="translate(24.7 30.6) rotate(4.5)"/>
+    <use href="#oreille" transform="translate(20.9 26.6) rotate(18.5)"/>
+    <use href="#coquille" transform="translate(25 22.6) rotate(4.5)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(25.6 35.5) rotate(-101.1)"/>
+      <use href="#avant-bras" transform="translate(30.5 34.6) rotate(-112.1)"/>
+    </g>
+    <use href="#bras-av" transform="translate(25.6 35.5) rotate(-101.1)"/>
+    <use href="#avant-bras-av" transform="translate(30.5 34.6) rotate(-112.1)"/>
+    <use href="#barbe" transform="translate(28.6 31.4) rotate(2.2)"/>
+    <use href="#baton" transform="translate(35.2 32.7) rotate(-6)"/>
+    <use href="#calebasse" transform="translate(39.9 24.1) rotate(4)"/>
+    <use href="#main" transform="translate(35.2 32.7)"/>
+  </g>
+  <g id="marche-5" transform="translate(192 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(21.6 36.5) rotate(-27.8) scale(1.00 1.38)"/>
+      <use href="#pied" transform="translate(24 41.1)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(21.6 36.5) rotate(-27.8) scale(1.00 1.38)"/>
+    <use href="#pied-ar" transform="translate(24 41.1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(25.3 36.7) rotate(43.5) scale(1.00 0.67)"/>
+      <use href="#pied" transform="translate(23.6 38.5) rotate(12)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(25.3 36.7) rotate(43.5) scale(1.00 0.67)"/>
+    <use href="#pied-av" transform="translate(23.6 38.5) rotate(12)"/>
+    <use href="#robe" transform="translate(23.4 37.5) rotate(2)"/>
+    <use href="#crane" transform="translate(24.7 29.2) rotate(5)"/>
+    <use href="#oreille" transform="translate(20.9 25.2) rotate(-1)"/>
+    <use href="#coquille" transform="translate(25 21.2) rotate(1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(25.8 34.1) rotate(-97.5)"/>
+      <use href="#avant-bras" transform="translate(30.8 33.4) rotate(-108.5)"/>
+    </g>
+    <use href="#bras-av" transform="translate(25.8 34.1) rotate(-97.5)"/>
+    <use href="#avant-bras-av" transform="translate(30.8 33.4) rotate(-108.5)"/>
+    <use href="#barbe" transform="translate(28.5 30.1) rotate(2.5)"/>
+    <use href="#baton" transform="translate(35.5 31.9) rotate(3)"/>
+    <use href="#calebasse" transform="translate(41.5 24.1) rotate(-14)"/>
+    <use href="#main" transform="translate(35.5 31.9)"/>
+  </g>
+  <g id="marche-6" transform="translate(240 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(22 38.1) rotate(31) scale(1.00 0.87)"/>
+      <use href="#pied" transform="translate(20.3 40.9) rotate(16)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(22 38.1) rotate(31) scale(1.00 0.87)"/>
+    <use href="#pied-ar" transform="translate(20.3 40.9) rotate(16)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(25.7 38.1) rotate(-50.7) scale(1.00 0.71)"/>
+      <use href="#pied" transform="translate(27.7 39.8) rotate(-12)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(25.7 38.1) rotate(-50.7) scale(1.00 0.71)"/>
+    <use href="#pied-av" transform="translate(27.7 39.8) rotate(-12)"/>
+    <use href="#robe" transform="translate(23.8 39)"/>
+    <use href="#crane" transform="translate(24.7 30.7) rotate(2)"/>
+    <use href="#oreille" transform="translate(20.7 26.7) rotate(-10)"/>
+    <use href="#coquille" transform="translate(24.7 22.7) rotate(-1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(26 35.5) rotate(-97.1)"/>
+      <use href="#avant-bras" transform="translate(31.1 34.8) rotate(-108.1)"/>
+    </g>
+    <use href="#bras-av" transform="translate(26 35.5) rotate(-97.1)"/>
+    <use href="#avant-bras-av" transform="translate(31.1 34.8) rotate(-108.1)"/>
+    <use href="#barbe" transform="translate(28.6 31.3) rotate(1)"/>
+    <use href="#baton" transform="translate(35.8 33.4) rotate(9)"/>
+    <use href="#calebasse" transform="translate(42.6 26.3) rotate(-18)"/>
+    <use href="#main" transform="translate(35.8 33.4)"/>
+  </g>
+
+  <!-- Ligne 2 : soin -->
+  <g id="soin-1" transform="translate(0 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(21.2 37.9) scale(1.00 0.85)"/>
+      <use href="#pied" transform="translate(21.2 41.1)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(21.2 37.9) scale(1.00 0.85)"/>
+    <use href="#pied-ar" transform="translate(21.2 41.1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(24.9 37.9) rotate(-25.2) scale(1.00 0.94)"/>
+      <use href="#pied" transform="translate(26.4 41.1)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(24.9 37.9) rotate(-25.2) scale(1.00 0.94)"/>
+    <use href="#pied-av" transform="translate(26.4 41.1)"/>
+    <use href="#robe" transform="translate(23.1 38.8)"/>
+    <use href="#crane" transform="translate(24 30.5)"/>
+    <use href="#oreille" transform="translate(19.9 26.7)"/>
+    <use href="#coquille" transform="translate(23.6 22.5)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(25.3 35.3) rotate(-89.8)"/>
+      <use href="#avant-bras" transform="translate(30.3 35.3) rotate(-100.8)"/>
+    </g>
+    <use href="#bras-av" transform="translate(25.3 35.3) rotate(-89.8)"/>
+    <use href="#avant-bras-av" transform="translate(30.3 35.3) rotate(-100.8)"/>
+    <use href="#barbe" transform="translate(27.9 31)"/>
+    <use href="#baton" transform="translate(35.3 34.4) rotate(4)"/>
+    <use href="#calebasse" transform="translate(41.4 26.8)"/>
+    <use href="#main" transform="translate(35.3 34.4)"/>
+  </g>
+  <g id="soin-2" transform="translate(48 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(20.8 38.6) rotate(-8.2) scale(1.00 0.69)"/>
+      <use href="#pied" transform="translate(21.2 41.1)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(20.8 38.6) rotate(-8.2) scale(1.00 0.69)"/>
+    <use href="#pied-ar" transform="translate(21.2 41.1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(24.5 39.2) rotate(-45.3) scale(1.00 0.72)"/>
+      <use href="#pied" transform="translate(26.4 41.1)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(24.5 39.2) rotate(-45.3) scale(1.00 0.72)"/>
+    <use href="#pied-av" transform="translate(26.4 41.1)"/>
+    <use href="#robe" transform="translate(22.5 39.8) rotate(10) scale(1.10 0.90)"/>
+    <use href="#crane" transform="translate(24.7 32.5) rotate(13)"/>
+    <use href="#oreille" transform="translate(21.6 28) rotate(27)"/>
+    <use href="#coquille" transform="translate(26.1 24.6) rotate(17)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(25.3 37) rotate(-93)"/>
+      <use href="#avant-bras" transform="translate(30.3 36.8) rotate(-104)"/>
+    </g>
+    <use href="#bras-av" transform="translate(25.3 37) rotate(-93)"/>
+    <use href="#avant-bras-av" transform="translate(30.3 36.8) rotate(-104)"/>
+    <use href="#barbe" transform="translate(28.4 33.9) rotate(6.5)"/>
+    <use href="#baton" transform="translate(35.2 35.6) rotate(22)"/>
+    <use href="#calebasse" transform="translate(43.3 30.2) rotate(-22)"/>
+    <use href="#main" transform="translate(35.2 35.6)"/>
+  </g>
+  <g id="soin-3" transform="translate(96 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(20.2 38.7) rotate(-24.5) scale(1.00 0.69)"/>
+      <use href="#pied" transform="translate(21.2 41.1)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(20.2 38.7) rotate(-24.5) scale(1.00 0.69)"/>
+    <use href="#pied-ar" transform="translate(21.2 41.1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(23.7 39.8) rotate(-64.1) scale(1.00 0.81)"/>
+      <use href="#pied" transform="translate(26.4 41.1)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(23.7 39.8) rotate(-64.1) scale(1.00 0.81)"/>
+    <use href="#pied-av" transform="translate(26.4 41.1)"/>
+    <use href="#robe" transform="translate(21.7 40.1) rotate(16) scale(1.18 0.82)"/>
+    <use href="#crane" transform="translate(24.5 33.8) rotate(20)"/>
+    <use href="#oreille" transform="translate(21.9 28.9) rotate(42)"/>
+    <use href="#coquille" transform="translate(26.9 26.2) rotate(28)"/>
+    <use href="#halo" transform="translate(41.1 29.3)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(24.7 38) rotate(-93.6)"/>
+      <use href="#avant-bras" transform="translate(29.7 37.6) rotate(-104.6)"/>
+    </g>
+    <use href="#bras-av" transform="translate(24.7 38) rotate(-93.6)"/>
+    <use href="#avant-bras-av" transform="translate(29.7 37.6) rotate(-104.6)"/>
+    <use href="#barbe" transform="translate(27.9 35.7) rotate(10)"/>
+    <use href="#baton" transform="translate(34.5 36.4) rotate(8)"/>
+    <use href="#calebasse" transform="translate(41.1 29.3) rotate(10)"/>
+    <use href="#main" transform="translate(34.5 36.4)"/>
+  </g>
+  <g id="soin-4" transform="translate(144 48)">
+    <use href="#ombre"/>
+    <use href="#onde" transform="translate(24.9 41.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(18.3 36.7) rotate(-33.5) scale(1.00 1.41)"/>
+      <use href="#pied" transform="translate(21.2 41.1)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(18.3 36.7) rotate(-33.5) scale(1.00 1.41)"/>
+    <use href="#pied-ar" transform="translate(21.2 41.1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(22 36.1) rotate(-42.1) scale(1.00 1.77)"/>
+      <use href="#pied" transform="translate(26.4 41.1)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(22 36.1) rotate(-42.1) scale(1.00 1.77)"/>
+    <use href="#pied-av" transform="translate(26.4 41.1)"/>
+    <use href="#robe" transform="translate(20.3 37.4) rotate(-8) scale(0.90 1.10)"/>
+    <use href="#crane" transform="translate(19.9 28.1) rotate(-12)"/>
+    <use href="#oreille" transform="translate(15.2 25.4) rotate(-42)"/>
+    <use href="#coquille" transform="translate(17.9 20.3) rotate(-20)"/>
+    <use href="#rayons" transform="translate(36.4 20.5) rotate(11) scale(1.10 1.10)"/>
+    <use href="#halo" transform="translate(36.4 20.5) scale(1.25 1.25)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(22 33.2) rotate(-112.6)"/>
+      <use href="#avant-bras" transform="translate(26.6 31.2) rotate(-123.7)"/>
+    </g>
+    <use href="#bras-av" transform="translate(22 33.2) rotate(-112.6)"/>
+    <use href="#avant-bras-av" transform="translate(26.6 31.2) rotate(-123.7)"/>
+    <use href="#barbe" transform="translate(23.8 27.9) rotate(-6)"/>
+    <use href="#baton" transform="translate(30.8 28.5)"/>
+    <use href="#calebasse" transform="translate(36.4 20.5)"/>
+    <use href="#main" transform="translate(30.8 28.5)"/>
+    <use href="#croix" transform="translate(6.3 13.2)"/>
+    <use href="#croix" transform="translate(41.7 30.8) scale(0.80 0.80)"/>
+  </g>
+  <g id="soin-5" transform="translate(192 48)">
+    <use href="#ombre"/>
+    <use href="#onde" transform="translate(24.9 41.6) scale(1.35 1.25)" opacity="0.6"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(19.3 37.4) rotate(-28.2) scale(1.00 1.09)"/>
+      <use href="#pied" transform="translate(21.2 41.1)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(19.3 37.4) rotate(-28.2) scale(1.00 1.09)"/>
+    <use href="#pied-ar" transform="translate(21.2 41.1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(23 37.3) rotate(-41.6) scale(1.00 1.38)"/>
+      <use href="#pied" transform="translate(26.4 41.1)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(23 37.3) rotate(-41.6) scale(1.00 1.38)"/>
+    <use href="#pied-av" transform="translate(26.4 41.1)"/>
+    <use href="#robe" transform="translate(21.2 38.3) rotate(-4) scale(0.96 1.04)"/>
+    <use href="#crane" transform="translate(21.5 29.5) rotate(-8)"/>
+    <use href="#oreille" transform="translate(16.9 26.4) rotate(-24)"/>
+    <use href="#coquille" transform="translate(20.1 21.6) rotate(-11)"/>
+    <use href="#halo" transform="translate(38.4 22.7) scale(0.90 0.90)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(23.2 34.5) rotate(-108.6)"/>
+      <use href="#avant-bras" transform="translate(27.9 32.9) rotate(-119.6)"/>
+    </g>
+    <use href="#bras-av" transform="translate(23.2 34.5) rotate(-108.6)"/>
+    <use href="#avant-bras-av" transform="translate(27.9 32.9) rotate(-119.6)"/>
+    <use href="#barbe" transform="translate(25.5 29.5) rotate(-4)"/>
+    <use href="#baton" transform="translate(32.3 30.4) rotate(4)"/>
+    <use href="#calebasse" transform="translate(38.4 22.7) rotate(-8)"/>
+    <use href="#main" transform="translate(32.3 30.4)"/>
+    <use href="#croix" transform="translate(6.3 7.6) scale(0.80 0.80)"/>
+    <use href="#croix" transform="translate(41.7 25.3) scale(0.70 0.70)"/>
+  </g>
+  <g id="soin-6" transform="translate(240 48)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(21.3 38.2) rotate(1) scale(1.00 0.78)"/>
+      <use href="#pied" transform="translate(21.2 41.1)"/>
+    </g>
+    <use href="#jambe-ar" transform="translate(21.3 38.2) rotate(1) scale(1.00 0.78)"/>
+    <use href="#pied-ar" transform="translate(21.2 41.1)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#jambe" transform="translate(24.9 38.4) rotate(-28.2) scale(1.00 0.82)"/>
+      <use href="#pied" transform="translate(26.4 41.1)"/>
+    </g>
+    <use href="#jambe-av" transform="translate(24.9 38.4) rotate(-28.2) scale(1.00 0.82)"/>
+    <use href="#pied-av" transform="translate(26.4 41.1)"/>
+    <use href="#robe" transform="translate(23.1 39.2) rotate(3)"/>
+    <use href="#crane" transform="translate(24.5 30.9) rotate(3.5)"/>
+    <use href="#oreille" transform="translate(20.6 26.9) rotate(9.5)"/>
+    <use href="#coquille" transform="translate(24.6 22.9) rotate(3.5)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(25.5 35.8) rotate(-98.2)"/>
+      <use href="#avant-bras" transform="translate(30.4 35.1) rotate(-109.2)"/>
+    </g>
+    <use href="#bras-av" transform="translate(25.5 35.8) rotate(-98.2)"/>
+    <use href="#avant-bras-av" transform="translate(30.4 35.1) rotate(-109.2)"/>
+    <use href="#barbe" transform="translate(28.3 31.7) rotate(1.8)"/>
+    <use href="#baton" transform="translate(35.2 33.4) rotate(6)"/>
+    <use href="#calebasse" transform="translate(41.6 26.1) rotate(8)"/>
+    <use href="#main" transform="translate(35.2 33.4)"/>
+  </g>
+</svg>

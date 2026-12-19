@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="64" viewBox="0 0 384 64">
+  <title>Explosion du boulet de mortier : éclair, boule de feu, fumée et éclats, jouée une fois</title>
+  <!-- Idée : boule de feu bosselée (la même masse ronde répétée de plus en plus petite et claire),
+       qui se creuse en couronne de fumée. Les mottes et éclats suivent chacun une direction fixe.
+       Chaque case est centrée sur (32,32), origine des dessins de defs. -->
+  <defs>
+    <path id="etoile" d="M0,-20 L3.6,-8.6 L11,-13 L8.6,-4 L22,0 L8.6,4 L12,12 L3.6,8.6 L0,19 L-3.6,8.6 L-12,13 L-8.6,4 L-21,0 L-8.6,-4 L-11,-12 L-3.6,-8.6 Z"/>
+    <g id="boule">
+      <circle cx="0" cy="0" r="13"/><circle cx="10" cy="-6" r="8"/><circle cx="12" cy="5" r="7"/>
+      <circle cx="3" cy="12" r="8"/><circle cx="-8" cy="9" r="9"/><circle cx="-13" cy="-1" r="7"/>
+      <circle cx="-6" cy="-11" r="8"/><circle cx="4" cy="-13" r="6"/>
+    </g>
+    <!-- couronne de fumée : bosses pleines, puis leurs faces éclairées -->
+    <g id="fumee">
+      <circle cx="0" cy="0" r="17"/><circle cx="17" cy="-7" r="9"/><circle cx="18" cy="8" r="8"/>
+      <circle cx="7" cy="17" r="9"/><circle cx="-9" cy="17" r="8.5"/><circle cx="-18" cy="5" r="8.5"/>
+      <circle cx="-15" cy="-11" r="9"/><circle cx="1" cy="-17" r="9.5"/>
+    </g>
+    <g id="fumee-claire">
+      <circle cx="15.6" cy="-8.6" r="6.4"/><circle cx="16.4" cy="6.4" r="5.4"/>
+      <circle cx="5.6" cy="15.4" r="6"/><circle cx="-10.4" cy="15.4" r="5.6"/>
+      <circle cx="-19.2" cy="3.4" r="5.8"/><circle cx="-16.4" cy="-12.6" r="6.4"/>
+      <circle cx="-0.6" cy="-18.8" r="6.8"/>
+    </g>
+    <!-- petit nuage isolé de la fin -->
+    <g id="bouffee">
+      <path d="M-8,4 A4.5,4.5 0 0 1 -7,-4 A6.5,6.5 0 0 1 4,-5.5 A5,5 0 0 1 8,3.5 A4,4 0 0 1 2,6 A5,5 0 0 1 -8,4 Z" fill="#85827f"/>
+      <path d="M-7.6,1.6 A3.4,3.4 0 0 1 -6,-3.4 A5.4,5.4 0 0 1 3,-4.8 A4,4 0 0 1 6,1 Q2,0.6 0,3 Q-4,4.6 -7.6,1.6 Z" fill="#d3cec4"/>
+    </g>
+    <path id="motte" d="M-2.6,-1.4 L0.4,-2.6 L2.8,-0.4 L1.6,2.4 L-1.8,2 Z" fill="#8a5530" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round"/>
+    <path id="ferraille" d="M-3,1 L0,-2.4 L3,-1 L0.6,2.2 Z" fill="#958d82" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round"/>
+  </defs>
+
+  <!-- 1 : éclair -->
+  <g id="image-1" transform="translate(32,32)">
+    <circle cx="0" cy="0" r="17" fill="#ffd76a" opacity="0.45"/>
+    <use href="#etoile" fill="#f8a530"/>
+    <use href="#etoile" transform="scale(0.78)" fill="#ffd76a"/>
+    <use href="#etoile" transform="scale(0.5)" fill="#f6f1e4"/>
+    <circle cx="0" cy="0" r="6.5" fill="#f6f1e4"/>
+  </g>
+
+  <!-- 2 : la boule de feu jaillit, pointes de l'éclair encore visibles -->
+  <g id="image-2" transform="translate(96,32)">
+    <use href="#etoile" transform="rotate(22) scale(1.3)" fill="#ffd76a"/>
+    <use href="#boule" transform="scale(0.9)" fill="#a8381a" stroke="#a8381a" stroke-width="2.4"/>
+    <use href="#boule" transform="scale(0.9)" fill="#e8641e"/>
+    <use href="#boule" transform="translate(-1,-1) rotate(30) scale(0.7)" fill="#f8a530"/>
+    <use href="#boule" transform="translate(-1.5,-1.5) rotate(70) scale(0.5)" fill="#ffd76a"/>
+    <use href="#boule" transform="translate(-2,-2) scale(0.28)" fill="#f6f1e4"/>
+    <use href="#motte" transform="translate(16,-14)"/>
+    <use href="#ferraille" transform="translate(-17,-12)"/>
+    <use href="#motte" transform="translate(-15,15) rotate(60)"/>
+  </g>
+
+  <!-- 3 : taille maximale, la fumée perce sur les bords -->
+  <g id="image-3" transform="translate(160,32)">
+    <use href="#fumee" fill="#5d5a5e" stroke="#5d5a5e" stroke-width="2"/>
+    <use href="#fumee" fill="#85827f"/>
+    <use href="#fumee-claire" fill="#aba7a0"/>
+    <use href="#boule" transform="rotate(40) scale(1.08)" fill="#a8381a" stroke="#a8381a" stroke-width="2"/>
+    <use href="#boule" transform="rotate(40) scale(1.08)" fill="#e8641e"/>
+    <use href="#boule" transform="translate(-1,-1) rotate(80) scale(0.82)" fill="#f8a530"/>
+    <use href="#boule" transform="translate(-1.5,-1.5) rotate(10) scale(0.5)" fill="#ffd76a"/>
+    <use href="#motte" transform="translate(22,-18) rotate(50)"/>
+    <use href="#ferraille" transform="translate(-23,-16) rotate(70)"/>
+    <use href="#motte" transform="translate(-20,20) rotate(130)"/>
+    <use href="#ferraille" transform="translate(20,21) rotate(30)"/>
+  </g>
+
+  <!-- 4 : la fumée recouvre le feu, qui ne perce plus qu'entre des nuages inégaux
+       (pas de cœur centré dans une couronne : cela ferait une fleur) -->
+  <g id="image-4" transform="translate(224,32)">
+    <use href="#fumee" transform="rotate(12)" fill="#5d5a5e" stroke="#5d5a5e" stroke-width="2"/>
+    <use href="#fumee" transform="rotate(12)" fill="#85827f"/>
+    <use href="#boule" transform="translate(3,3) rotate(100) scale(1,0.8)" fill="#a8381a"/>
+    <use href="#boule" transform="translate(3,3) rotate(100) scale(0.85,0.66)" fill="#e8641e"/>
+    <use href="#boule" transform="translate(4,4) rotate(150) scale(0.5)" fill="#f8a530"/>
+    <use href="#bouffee" transform="translate(13,-13) scale(1.35)"/>
+    <use href="#bouffee" transform="translate(-9,-11) scale(1.8)"/>
+    <use href="#bouffee" transform="translate(-13,13) scale(1.3)"/>
+    <use href="#bouffee" transform="translate(15,14) scale(1.1)"/>
+    <use href="#bouffee" transform="translate(1,20) scale(0.75)"/>
+    <use href="#motte" transform="translate(25,-21) rotate(110)"/>
+    <use href="#ferraille" transform="translate(-26,-19) rotate(150)"/>
+    <use href="#motte" transform="translate(-23,24) rotate(200)"/>
+    <use href="#ferraille" transform="translate(24,24) rotate(100)"/>
+  </g>
+
+  <!-- 5 : la fumée se déchire en nuages séparés, dernières braises -->
+  <g id="image-5" transform="translate(288,32)">
+    <g opacity="0.8">
+      <use href="#bouffee" transform="translate(-14,-13) scale(1.25)"/>
+      <use href="#bouffee" transform="translate(14,-14) scale(1.1)"/>
+      <use href="#bouffee" transform="translate(-16,11)"/>
+      <use href="#bouffee" transform="translate(15,10) scale(1.2)"/>
+      <use href="#bouffee" transform="translate(0,-1) scale(0.8)"/>
+    </g>
+    <circle cx="-3" cy="9" r="1.8" fill="#e8641e"/>
+    <circle cx="5" cy="-8" r="1.5" fill="#f8a530"/>
+    <circle cx="2" cy="17" r="1.5" fill="#e8641e"/>
+    <use href="#motte" transform="translate(26,24) rotate(170) scale(0.8)"/>
+    <use href="#ferraille" transform="translate(-26,25) rotate(200) scale(0.8)"/>
+  </g>
+
+  <!-- 6 : derniers lambeaux, presque effacés -->
+  <g id="image-6" transform="translate(352,32)" opacity="0.4">
+    <use href="#bouffee" transform="translate(-16,-18) scale(0.9)"/>
+    <use href="#bouffee" transform="translate(16,-19) scale(0.7)"/>
+    <use href="#bouffee" transform="translate(-19,8) scale(0.55)"/>
+    <use href="#bouffee" transform="translate(18,6) scale(0.75)"/>
+  </g>
+</svg>

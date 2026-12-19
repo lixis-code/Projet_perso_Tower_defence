@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+  <title>Tour de mage blanc, niveau 3 : galbe de pierre blanche, pétales ourlés d'or, croissant de lune en or à deux perles et deux bannières</title>
+  <!-- Ombre portée au sol -->
+  <ellipse cx="34" cy="90" rx="28" ry="5" fill="#000000" opacity="0.25"/>
+  <!-- Croissant de lune dressé derrière le mage, refermé par des perles flottantes -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c1"><path d="M42.5 6.1 A17 17 0 1 0 46.8 27.9 A13.5 13.5 0 1 1 42.5 6.1 Z"/></clipPath>
+    <g clip-path="url(#c1)">
+      <path d="M42.5 6.1 A17 17 0 1 0 46.8 27.9 A13.5 13.5 0 1 1 42.5 6.1 Z" fill="#f2c037"/>
+      <path d="M42.5 6.1 A17 17 0 1 0 46.8 27.9 A13.5 13.5 0 1 1 42.5 6.1 Z" fill="none" stroke="#c98a1c" stroke-width="1"/>
+      <circle cx="36.3" cy="19.3" r="14.9" fill="none" stroke="#c98a1c" stroke-width="2"/>
+      <circle cx="32" cy="19.5" r="15" fill="none" stroke="#ffe58a" stroke-width="2"/>
+    </g>
+    <path d="M42.5 6.1 A17 17 0 1 0 46.8 27.9 A13.5 13.5 0 1 1 42.5 6.1 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="46.5" cy="10.7" r="2.8" fill="#6cc3dc" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="46.2" cy="10.3" r="1.7" fill="#b2e6f0"/>
+    <circle cx="45.7" cy="9.8" r="1" fill="#f6f1e4"/>
+    <circle cx="49" cy="19.1" r="2.8" fill="#6cc3dc" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="48.7" cy="18.6" r="1.7" fill="#b2e6f0"/>
+    <circle cx="48.2" cy="18.2" r="1" fill="#f6f1e4"/>
+  </g>
+  <!-- Corps : galbe de pierre blanche -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c2"><path d="M18 44 Q15.8 49.1 14.7 51.6 Q13.7 54.1 12.7 56.7 Q11.8 59.2 11 61.7 Q10.2 64.2 9.6 66.8 Q9 69.3 8.6 71.8 Q8.3 74.4 8.1 76.9 Q8 79.4 8.6 82 L9.2 84.5 Q32 95 54.8 84.5 Q56 79.4 55.9 76.9 Q55.7 74.4 55.4 71.8 Q55 69.3 54.4 66.8 Q53.8 64.2 53 61.7 Q52.2 59.2 51.3 56.7 Q50.3 54.1 49.3 51.6 Q48.2 49.1 47.1 46.5 L46 44 Z"/></clipPath>
+    <g clip-path="url(#c2)">
+      <path d="M18 44 Q15.8 49.1 14.7 51.6 Q13.7 54.1 12.7 56.7 Q11.8 59.2 11 61.7 Q10.2 64.2 9.6 66.8 Q9 69.3 8.6 71.8 Q8.3 74.4 8.1 76.9 Q8 79.4 8.6 82 L9.2 84.5 Q32 95 54.8 84.5 Q56 79.4 55.9 76.9 Q55.7 74.4 55.4 71.8 Q55 69.3 54.4 66.8 Q53.8 64.2 53 61.7 Q52.2 59.2 51.3 56.7 Q50.3 54.1 49.3 51.6 Q48.2 49.1 47.1 46.5 L46 44 Z" fill="#c3dce8"/>
+      <path d="M38.7 38 L38.7 43.3 L39.7 48.6 L40.7 53.9 L41.7 59.2 L42.5 64.5 L43.1 69.8 L43.4 75 L43.5 80.3 L42.9 85.6 L42.9 90.9 L42.9 96.2 L42.9 101.5 L61.6 101.5 L61.6 96.2 L61.6 90.9 L61.6 85.6 L63.2 80.3 L62.9 75 L62 69.8 L60.4 64.5 L58.3 59.2 L55.7 53.9 L52.8 48.6 L50.2 43.3 L50.2 38 Z" fill="#8fb3c7"/>
+      <path d="M13.8 38 L13.8 43.3 L11.2 48.6 L8.3 53.9 L5.7 59.2 L3.6 64.5 L2 69.8 L1.1 75 L0.8 80.3 L2.4 85.6 L2.4 90.9 L2.4 96.2 L2.4 101.5 L13.8 101.5 L13.8 96.2 L13.8 90.9 L13.8 85.6 L12.8 80.3 L13 75 L13.5 69.8 L14.5 64.5 L15.8 59.2 L17.4 53.9 L19.2 48.6 L20.8 43.3 L20.8 38 Z" fill="#eef7fb"/>
+      <path d="M23.9 47.5 L29.8 49.1 L29.8 50.7 L23.9 49.1 Z" fill="#eef7fb"/>
+      <path d="M30.5 57.6 L37.9 57.1 L37.9 58.5 L30.5 59 Z" fill="#8fb3c7"/>
+      <path d="M25.7 60.4 L33.5 61 L33.5 62.6 L25.7 62 Z" fill="#eef7fb"/>
+      <path d="M14.5 64.4 L22.8 66.7 L22.8 68.1 L14.5 65.8 Z" fill="#8fb3c7"/>
+      <path d="M19.3 69.3 L28.5 70.9 L28.5 72.5 L19.3 70.9 Z" fill="#eef7fb"/>
+      <path d="M30.1 77.6 L39.6 77.1 L39.6 78.5 L30.1 79 Z" fill="#8fb3c7"/>
+      <path d="M23.9 80.4 L33.9 81 L33.9 82.6 L23.9 82 Z" fill="#eef7fb"/>
+      <path d="M13.8 84.1 L22.4 86.4 L22.4 87.8 L13.8 85.5 Z" fill="#8fb3c7"/>
+      <path d="M23.3 46.4 L20.5 57.6 M30.3 48.2 L29.8 59.4 M37 47.7 L38.7 58.9 M43.2 45.1 L46.9 56.3 M13.4 54.8 Q32 64.8 50.6 54.8 M16.4 56.6 L13.6 66 M24.9 59.4 L23.7 68.8 M34.2 60 L34.6 69.4 M43.1 58.3 L45.2 67.7 M10.1 64.8 Q32 74.8 53.9 64.8 M18.4 68.2 L17.3 77.6 M29.4 70 L29.1 79.4 M39.9 69.5 L40.6 78.9 M49.5 66.9 L51 76.3 M8.2 74.8 Q32 84.8 55.8 74.8 M12 76.6 L12.8 85.7 M23 79.4 L23.3 88.5 M34.9 80 L34.7 89.1 M46.3 78.3 L45.7 87.4" fill="none" stroke="#8fb3c7" stroke-width="1"/>
+    </g>
+    <path d="M18 44 Q15.8 49.1 14.7 51.6 Q13.7 54.1 12.7 56.7 Q11.8 59.2 11 61.7 Q10.2 64.2 9.6 66.8 Q9 69.3 8.6 71.8 Q8.3 74.4 8.1 76.9 Q8 79.4 8.6 82 L9.2 84.5 Q32 95 54.8 84.5 Q56 79.4 55.9 76.9 Q55.7 74.4 55.4 71.8 Q55 69.3 54.4 66.8 Q53.8 64.2 53 61.7 Q52.2 59.2 51.3 56.7 Q50.3 54.1 49.3 51.6 Q48.2 49.1 47.1 46.5 L46 44 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+  <!-- Ceinture d'or -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9 80 Q32 91.5 55 80" fill="none" stroke="#2b1f1a" stroke-width="4.6"/>
+    <path d="M9 80 Q32 91.5 55 80" fill="none" stroke="#f2c037" stroke-width="2.6"/>
+    <path d="M9.8 80 Q20 84.6 30 85.4" fill="none" stroke="#ffe58a" stroke-width="1"/>
+  </g>
+  <!-- Porte ronde -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M26.5 89.7 L26.5 81 Q26.5 76 32 76 Q37.5 76 37.5 81 L37.5 89.7 Q32 90.3 26.5 89.7 Z" fill="#8a5530"/>
+    <path d="M34.2 77.1 L37.5 81 L37.5 89.7 L34.2 90 Z" fill="#5a3420"/>
+    <path d="M30.1 77 L30.1 90 M33.9 77 L33.9 90" fill="none" stroke="#5a3420" stroke-width="1"/>
+    <path d="M26.5 83 L37.5 83" fill="none" stroke="#c98a1c" stroke-width="2"/>
+    <path d="M26.5 89.7 L26.5 81 Q26.5 76 32 76 Q37.5 76 37.5 81 L37.5 89.7 Q32 90.3 26.5 89.7 Z" fill="none" stroke="#2b1f1a" stroke-width="5"/>
+    <path d="M26.5 89.7 L26.5 81 Q26.5 76 32 76 Q37.5 76 37.5 81 L37.5 89.7 Q32 90.3 26.5 89.7 Z" fill="none" stroke="#f2c037" stroke-width="2.6"/>
+    <path d="M26.5 89.7 L26.5 81 Q26.5 76 32 76 Q37.5 76 37.5 81 L37.5 89.7 Q32 90.3 26.5 89.7 Z" fill="none" stroke="#2b1f1a" stroke-width="0.8"/>
+  </g>
+  <!-- Hublot rond -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="32" cy="66" r="4.4" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="32" cy="66" r="3" fill="#6cc3dc" stroke="#2b1f1a" stroke-width="1"/>
+    <path d="M30 66 A2.4 2.4 0 0 1 32.4 63.8 Z" fill="#b2e6f0"/>
+  </g>
+  <!-- Deux bannières -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13.3 55 L21.7 55 L21.7 75 L17.5 72 L13.3 75 Z" fill="#2f5fb3"/>
+    <path d="M19.3 55 L21.7 55 L21.7 75 L19.3 73.2 Z" fill="#1f3f7a"/>
+    <path d="M15 57 L15 72" fill="none" stroke="#5b8ee0" stroke-width="1.4"/>
+    <path d="M13.3 73 L17.5 70 L21.7 73" fill="none" stroke="#f2c037" stroke-width="1.5"/>
+    <path d="M19.5 63 L20.9 63 M18.9 64.4 L19.9 65.4 M17.5 65 L17.5 66.4 M16.1 64.4 L15.1 65.4 M15.5 63 L14.1 63 M16.1 61.6 L15.1 60.6 M17.5 61 L17.5 59.6 M18.9 61.6 L19.9 60.6" fill="none" stroke="#f2c037" stroke-width="1"/>
+    <circle cx="17.5" cy="63" r="1.7" fill="#f2c037"/>
+    <path d="M13.3 55 L21.7 55 L21.7 75 L17.5 72 L13.3 75 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M12.1 55 L22.9 55" fill="none" stroke="#2b1f1a" stroke-width="4"/>
+    <path d="M12.1 55 L22.9 55" fill="none" stroke="#f2c037" stroke-width="2"/>
+    <path d="M42.3 55 L50.7 55 L50.7 75 L46.5 72 L42.3 75 Z" fill="#2f5fb3"/>
+    <path d="M48.3 55 L50.7 55 L50.7 75 L48.3 73.2 Z" fill="#1f3f7a"/>
+    <path d="M44 57 L44 72" fill="none" stroke="#5b8ee0" stroke-width="1.4"/>
+    <path d="M42.3 73 L46.5 70 L50.7 73" fill="none" stroke="#f2c037" stroke-width="1.5"/>
+    <path d="M48.5 63 L49.9 63 M47.9 64.4 L48.9 65.4 M46.5 65 L46.5 66.4 M45.1 64.4 L44.1 65.4 M44.5 63 L43.1 63 M45.1 61.6 L44.1 60.6 M46.5 61 L46.5 59.6 M47.9 61.6 L48.9 60.6" fill="none" stroke="#f2c037" stroke-width="1"/>
+    <circle cx="46.5" cy="63" r="1.7" fill="#f2c037"/>
+    <path d="M42.3 55 L50.7 55 L50.7 75 L46.5 72 L42.3 75 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M41.1 55 L51.9 55" fill="none" stroke="#2b1f1a" stroke-width="4"/>
+    <path d="M41.1 55 L51.9 55" fill="none" stroke="#f2c037" stroke-width="2"/>
+  </g>
+  <!-- Cailloux au pied -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.5 87 Q5 83.5 8.5 84 Q11 85 10.5 88 Q7 89.5 4.5 87 Z" fill="#85827f" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M54 88.5 Q54.5 85 58 85.5 Q60.5 86.5 59.5 89 Q56.5 90.5 54 88.5 Z" fill="#85827f" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+  <!-- Pétales arrière et plancher -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c3"><path d="M11 32 Q14 20.7 17 27.5 Q21 18.5 25 25.9 Q28.5 17.6 32 25.5 Q35.5 17.6 39 25.9 Q43 18.5 47 27.5 Q50 20.7 53 32 L53 34 A21 6.5 0 0 1 11 34 Z"/></clipPath>
+    <g clip-path="url(#c3)">
+      <path d="M11 32 Q14 20.7 17 27.5 Q21 18.5 25 25.9 Q28.5 17.6 32 25.5 Q35.5 17.6 39 25.9 Q43 18.5 47 27.5 Q50 20.7 53 32 L53 34 A21 6.5 0 0 1 11 34 Z" fill="#c3dce8"/>
+      <path d="M41 16 L56 16 L56 42 L41 42 Z" fill="#8fb3c7"/>
+    </g>
+    <ellipse cx="32" cy="34.2" rx="17.5" ry="4.9" fill="#8fb3c7"/>
+    <path d="M19 35 L45 35" fill="none" stroke="#c3dce8" stroke-width="1"/>
+    <path d="M11 32 Q14 20.7 17 27.5 Q21 18.5 25 25.9 Q28.5 17.6 32 25.5 Q35.5 17.6 39 25.9 Q43 18.5 47 27.5 Q50 20.7 53 32 " fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+  <!-- Corolle avant : cinq pétales -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c4"><path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5 Q53 44 46 47 Q32 53 18 47 Q11 44 9.5 30.5 Z"/></clipPath>
+    <g clip-path="url(#c4)">
+      <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5 Q53 44 46 47 Q32 53 18 47 Q11 44 9.5 30.5 Z" fill="#c3dce8"/>
+      <path d="M0 0 L16.5 0 L16.5 96 L0 96 Z" fill="#eef7fb"/>
+      <path d="M45 0 L64 0 L64 96 L45 96 Z" fill="#8fb3c7"/>
+      <path d="M17.5 37.7 Q18.7 43.2 21 48.1 M27 39.3 Q27.2 43.2 27.5 49.7 M37 39.3 Q36.8 43.2 36.5 49.7 M46.5 37.7 Q45.3 43.2 43 48.1" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+      <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5" fill="none" stroke="#2b1f1a" stroke-width="7"/>
+      <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5" fill="none" stroke="#f2c037" stroke-width="5"/>
+    </g>
+    <path d="M9.5 30.5 C10.5 29.6 16.5 29.6 17.5 37.7 C18.6 32.3 25.9 32.3 27 39.3 C28.2 33 35.8 33 37 39.3 C38.1 32.3 45.4 32.3 46.5 37.7 C47.5 29.6 53.5 29.6 54.5 30.5 Q53 44 46 47 Q32 53 18 47 Q11 44 9.5 30.5 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M17 46 Q32 52 47 46" fill="none" stroke="#2b1f1a" stroke-width="5"/>
+    <path d="M17 46 Q32 52 47 46" fill="none" stroke="#f2c037" stroke-width="3"/>
+  </g>
+  <!-- Symbole : perle dans un croissant de lune -->
+  <g transform="translate(32 43.5)" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="0" cy="0" r="8" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="0" cy="0" r="5.9" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="1"/>
+    <path d="M2.5 -5 A5 5 0 1 0 4.8 2.2 A4.1 4.1 0 0 1 2.5 -5 Z" fill="#f2c037"/>
+    <circle cx="2.4" cy="-1.2" r="2.1" fill="#b2e6f0"/>
+    <circle cx="2" cy="-1.7" r="1" fill="#f6f1e4"/>
+  </g>
+</svg>

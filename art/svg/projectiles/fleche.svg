@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Flèche des archers, fût de bois, pointe de fer et empennage bleu</title>
+  <!-- Idée : fût court et épais, pointe large et plumes bleues ; la flèche se lit même très petite. -->
+  <defs>
+    <path id="plume-haut" d="M3,10.5 L9.5,10.5 L13.5,16 L6.5,16 Z"/>
+    <path id="plume-bas" d="M3,21.5 L9.5,21.5 L13.5,16 L6.5,16 Z"/>
+    <path id="pointe" d="M20,10.5 L29.5,16 L20,21.5 L21.8,16 Z"/>
+  </defs>
+
+  <!-- Contour de la silhouette entière, sous les aplats -->
+  <g id="contour" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round">
+    <use href="#plume-haut"/>
+    <use href="#plume-bas"/>
+    <rect x="5" y="14.5" width="18" height="3"/>
+    <use href="#pointe"/>
+  </g>
+
+  <!-- Empennage -->
+  <g id="empennage">
+    <use href="#plume-haut" fill="#5b8ee0"/>
+    <use href="#plume-bas" fill="#2f5fb3"/>
+    <path d="M4.2,11.2 L9.2,11.2 L10.2,12.6 L5.2,12.6 Z" fill="#9cc0f2"/>
+  </g>
+
+  <!-- Fût -->
+  <g id="fut">
+    <rect x="5" y="14.5" width="18" height="3" fill="#d9a25f"/>
+    <rect x="5" y="16.4" width="18" height="1.1" fill="#8a5530"/>
+  </g>
+
+  <!-- Pointe de fer : arête centrale, face haute éclairée -->
+  <g id="fer">
+    <use href="#pointe" fill="#958d82"/>
+    <path d="M20,10.5 L29.5,16 L21.8,16 Z" fill="#c2baad"/>
+    <path d="M21.6,12.2 L25.4,14.4 L22.6,14.4 Z" fill="#f6f1e4"/>
+  </g>
+</svg>

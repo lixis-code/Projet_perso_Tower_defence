@@ -1,0 +1,718 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="96" viewBox="0 0 288 96">
+  <title>Garde de niveau 1, milicien : marche et coup</title>
+  <desc>Calotte et gilet de cuir, foulard bleu, petit bouclier de bois et gourdin cerclé. Même moustache rousse à tous les grades. Cases de 48x48, pieds en (24, 42). La première image sert de pose immobile.</desc>
+
+  <defs>
+    <!-- Ombre portée -->
+    <g id="ombre-portee">
+      <ellipse cx="1" cy="0.6" rx="9" ry="2" fill="#000000" opacity="0.25"/>
+    </g>
+    <!-- Jambes : origine à la hanche -->
+    <g id="jambe-loin-contour">
+      <path d="M-1.7,0 L-1.5,5 L1.5,5 L1.7,0 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <g id="jambe-loin">
+      <path d="M-1.7,0 L-1.5,5 L1.5,5 L1.7,0 Z" fill="#5a3420"/>
+      <path d="M-1.7,0 L-1.5,5 L1.5,5 L1.7,0 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <g id="jambe-pres-contour">
+      <path d="M-1.7,0 L-1.5,5 L1.5,5 L1.7,0 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <g id="jambe-pres">
+      <path d="M-1.7,0 L-1.5,5 L1.5,5 L1.7,0 Z" fill="#8a5530"/>
+      <path d="M-1.7,0 L-1.5,5 L1.5,5 L1.7,0 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Bottes : origine sous la semelle -->
+    <g id="botte-loin-contour">
+      <path d="M-2.2,-3 L1.6,-3 L1.8,-2 Q4.2,-1.8 4.2,0 L-2.2,0 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <g id="botte-loin">
+      <path d="M-2.2,-3 L1.6,-3 L1.8,-2 Q4.2,-1.8 4.2,0 L-2.2,0 Z" fill="#8a5530"/>
+      <path d="M-2.2,-3 L1.6,-3 L1.8,-2 Q4.2,-1.8 4.2,0 L-2.2,0 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <g id="botte-pres-contour">
+      <path d="M-2.2,-3 L1.6,-3 L1.8,-2 Q4.2,-1.8 4.2,0 L-2.2,0 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-botte-pres"><path d="M-2.2,-3 L1.6,-3 L1.8,-2 Q4.2,-1.8 4.2,0 L-2.2,0 Z"/></clipPath>
+    <g id="botte-pres">
+      <path d="M-2.2,-3 L1.6,-3 L1.8,-2 Q4.2,-1.8 4.2,0 L-2.2,0 Z" fill="#b5783f"/>
+      <g clip-path="url(#clip-botte-pres)">
+      <path d="M-3,-1 L5,-1 L5,1 L-3,1 Z" fill="#8a5530"/>
+      </g>
+      <path d="M-2.2,-3 L1.6,-3 L1.8,-2 Q4.2,-1.8 4.2,0 L-2.2,0 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Gilet de cuir et foulard bleu : origine au bassin -->
+    <g id="torse-contour">
+      <path d="M-4.2,-8.6 Q-5.8,-4 -5.2,-1 L-5.8,1.8 L5.8,1.8 L5.2,-1 Q5.8,-4 4.2,-8.6 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-torse"><path d="M-4.2,-8.6 Q-5.8,-4 -5.2,-1 L-5.8,1.8 L5.8,1.8 L5.2,-1 Q5.8,-4 4.2,-8.6 Z"/></clipPath>
+    <g id="torse">
+      <path d="M-4.2,-8.6 Q-5.8,-4 -5.2,-1 L-5.8,1.8 L5.8,1.8 L5.2,-1 Q5.8,-4 4.2,-8.6 Z" fill="#b5783f"/>
+      <g clip-path="url(#clip-torse)">
+      <path d="M-7,-1.4 L7,-1.4 L7,3 L-7,3 Z" fill="#2f5fb3"/>
+      <path d="M2.4,-1.4 L7,-1.4 L7,3 L2.4,3 Z" fill="#1f3f7a"/>
+      <path d="M1.8,-9 Q3.6,-5 2.8,-1.4 L7,-1.4 L7,-9 Z" fill="#8a5530"/>
+      <path d="M-5,-8 L-2.4,-8 L-3.4,-3 L-5.6,-3 Z" fill="#d9a25f"/>
+      <path d="M-7,-2.6 L7,-2.6 L7,-0.6 L-7,-0.6 Z" fill="#5a3420"/>
+      <path d="M-4.6,-9 L4.6,-9 L2.6,-5.4 L0.4,-6.4 L-2.4,-5.4 Z" fill="#5b8ee0"/>
+      </g>
+      <path d="M-4.2,-8.6 Q-5.8,-4 -5.2,-1 L-5.8,1.8 L5.8,1.8 L5.2,-1 Q5.8,-4 4.2,-8.6 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Bras en deux segments : origine à l’articulation -->
+    <g id="bras-haut-contour">
+      <path d="M0,0 L4.4,0" fill="none" stroke="#2b1f1a" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="bras-haut-trait">
+      <path d="M0,0 L4.4,0" fill="none" stroke="#2b1f1a" stroke-width="4.2" stroke-linecap="round"/>
+    </g>
+    <g id="bras-haut">
+      <path d="M0,0 L4.4,0" fill="none" stroke="#2f5fb3" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <g id="bras-avant-contour">
+      <path d="M0,0 L4.4,0" fill="none" stroke="#2b1f1a" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="bras-avant-trait">
+      <path d="M0,0 L4.4,0" fill="none" stroke="#2b1f1a" stroke-width="4.2" stroke-linecap="round"/>
+    </g>
+    <g id="bras-avant">
+      <path d="M0,0 L4.4,0" fill="none" stroke="#5b8ee0" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <!-- Main -->
+    <g id="main">
+      <circle cx="0" cy="0" r="2" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="1"/>
+    </g>
+    <g id="main-contour">
+      <circle cx="0" cy="0" r="3" fill="#2b1f1a"/>
+    </g>
+    <!-- Tête : origine au cou -->
+    <g id="tete-contour">
+      <path d="M-5.4,-5 Q-5.4,-10 0.4,-10 Q6.2,-10 6.2,-5 Q6,0.2 0.6,0.4 Q-5,0.2 -5.4,-5 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-tete"><path d="M-5.4,-5 Q-5.4,-10 0.4,-10 Q6.2,-10 6.2,-5 Q6,0.2 0.6,0.4 Q-5,0.2 -5.4,-5 Z"/></clipPath>
+    <g id="tete">
+      <path d="M-5.4,-5 Q-5.4,-10 0.4,-10 Q6.2,-10 6.2,-5 Q6,0.2 0.6,0.4 Q-5,0.2 -5.4,-5 Z" fill="#f2c7a2"/>
+      <g clip-path="url(#clip-tete)">
+      <path d="M-6,-11 L-2,-11 L-2.2,-4 Q-3,-1 -3,2 L-6,2 Z" fill="#a8381a"/>
+      <path d="M-1,1 Q4,-0.4 5,-5 L8,-5 L8,2 Z" fill="#d69a72"/>
+      </g>
+      <path d="M-5.4,-5 Q-5.4,-10 0.4,-10 Q6.2,-10 6.2,-5 Q6,0.2 0.6,0.4 Q-5,0.2 -5.4,-5 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      
+      <ellipse cx="1.4" cy="-4.8" rx="0.9" ry="1.3" fill="#2b1f1a"/><ellipse cx="4.8" cy="-4.8" rx="0.8" ry="1.3" fill="#2b1f1a"/>
+    </g>
+    <!-- Moustache rousse et nez -->
+    <g id="moustache-contour">
+      <path d="M3.2,-3.4 Q0,-4 -1.6,-0.4 Q1.4,1 3.4,-0.8 Q5.4,1 8,-0.8 Q6.6,-3.8 3.2,-3.4 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-moustache"><path d="M3.2,-3.4 Q0,-4 -1.6,-0.4 Q1.4,1 3.4,-0.8 Q5.4,1 8,-0.8 Q6.6,-3.8 3.2,-3.4 Z"/></clipPath>
+    <g id="moustache">
+      <path d="M3.2,-3.4 Q0,-4 -1.6,-0.4 Q1.4,1 3.4,-0.8 Q5.4,1 8,-0.8 Q6.6,-3.8 3.2,-3.4 Z" fill="#e8641e"/>
+      <g clip-path="url(#clip-moustache)">
+      <path d="M-2,-0.8 Q1.4,-0.2 3.4,-1.8 Q5.4,-0.4 8,-1.6 L8,2 L-2,2 Z" fill="#a8381a"/>
+      </g>
+      <path d="M3.2,-3.4 Q0,-4 -1.6,-0.4 Q1.4,1 3.4,-0.8 Q5.4,1 8,-0.8 Q6.6,-3.8 3.2,-3.4 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M2.6,-3.8 Q4,-4.4 5.2,-3.4 Q4.4,-2.2 3,-2.6 Z" fill="#d69a72"/>
+    </g>
+    <!-- Calotte de cuir à couvre-oreille -->
+    <g id="casque-contour">
+      <path d="M-6.4,-5.4 Q-7,-11.6 0.2,-11.8 Q6.8,-11.6 7,-7 Q2.6,-7.8 -1.6,-6.8 L-2,-2.8 Q-4,-2 -6,-2.8 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-casque"><path d="M-6.4,-5.4 Q-7,-11.6 0.2,-11.8 Q6.8,-11.6 7,-7 Q2.6,-7.8 -1.6,-6.8 L-2,-2.8 Q-4,-2 -6,-2.8 Z"/></clipPath>
+    <g id="casque">
+      <path d="M-6.4,-5.4 Q-7,-11.6 0.2,-11.8 Q6.8,-11.6 7,-7 Q2.6,-7.8 -1.6,-6.8 L-2,-2.8 Q-4,-2 -6,-2.8 Z" fill="#b5783f"/>
+      <g clip-path="url(#clip-casque)">
+      <path d="M2,-13 Q4,-10 3.4,-6 L8,-6 L8,-13 Z" fill="#8a5530"/>
+      <path d="M-5,-7.6 Q-4.4,-10.2 -1,-10.6 L-1,-9.4 Q-3.4,-9 -3.8,-7 Z" fill="#d9a25f"/>
+      <path d="M0.4,-12 Q1.4,-9.6 1,-7" fill="none" stroke="#5a3420" stroke-width="1"/>
+      </g>
+      <path d="M-6.4,-5.4 Q-7,-11.6 0.2,-11.8 Q6.8,-11.6 7,-7 Q2.6,-7.8 -1.6,-6.8 L-2,-2.8 Q-4,-2 -6,-2.8 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Petit bouclier de bois : origine au centre -->
+    <g id="bouclier-contour">
+      <path d="M0,-5 A4.6,5 0 0 1 0,5 A4.6,5 0 0 1 0,-5 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-bouclier"><path d="M0,-5 A4.6,5 0 0 1 0,5 A4.6,5 0 0 1 0,-5 Z"/></clipPath>
+    <g id="bouclier">
+      <path d="M0,-5 A4.6,5 0 0 1 0,5 A4.6,5 0 0 1 0,-5 Z" fill="#b5783f"/>
+      <g clip-path="url(#clip-bouclier)">
+      <path d="M-5,-5 L-1.4,-5 L-1.4,5 L-5,5 Z" fill="#d9a25f"/><path d="M1.6,-5 L5,-5 L5,5 L1.6,5 Z" fill="#8a5530"/>
+      <path d="M-1.4,-5 L-1.4,5 M1.6,-5 L1.6,5" fill="none" stroke="#5a3420" stroke-width="1"/>
+      </g>
+      <path d="M0,-5 A4.6,5 0 0 1 0,5 A4.6,5 0 0 1 0,-5 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <circle cx="0.1" cy="0" r="1.7" fill="#c2baad" stroke="#2b1f1a" stroke-width="1"/>
+    </g>
+    <!-- Gourdin cerclé : origine à la poignée -->
+    <g id="arme-contour">
+      <path d="M-2.4,-1 L3,-1.1 Q8,-2.8 10.4,-2.2 Q12.4,0 10.4,2.2 Q8,2.8 3,1.1 L-2.4,1 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-arme"><path d="M-2.4,-1 L3,-1.1 Q8,-2.8 10.4,-2.2 Q12.4,0 10.4,2.2 Q8,2.8 3,1.1 L-2.4,1 Z"/></clipPath>
+    <g id="arme">
+      <path d="M-2.4,-1 L3,-1.1 Q8,-2.8 10.4,-2.2 Q12.4,0 10.4,2.2 Q8,2.8 3,1.1 L-2.4,1 Z" fill="#b5783f"/>
+      <g clip-path="url(#clip-arme)">
+      <path d="M-3,0.4 L13,0.6 L13,3 L-3,3 Z" fill="#8a5530"/>
+      <path d="M6.4,-3 L8.4,-3 L8.4,3 L6.4,3 Z" fill="#c2baad"/>
+      </g>
+      <path d="M-2.4,-1 L3,-1.1 Q8,-2.8 10.4,-2.2 Q12.4,0 10.4,2.2 Q8,2.8 3,1.1 L-2.4,1 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Trace claire du coup : origine à l’épaule -->
+    <g id="sillage">
+      <path d="M4.4,-17.4 Q14.4,-15 15.6,-3.8 Q11.4,-11.8 4.4,-17.4 Z" fill="#f6f1e4" opacity="0.9"/>
+    </g>
+  </defs>
+
+  <!-- Ligne 1 : marche -->
+  <!-- 1.1 double appui, pose immobile -->
+  <g transform="translate(24 42)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.6 -5.4) rotate(60.46)"/>
+    <use href="#botte-loin-contour" transform="translate(-4.4 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1.6 -5.4) rotate(-60.46)"/>
+    <use href="#botte-pres-contour" transform="translate(4.4 0)"/>
+    <g transform="translate(0 -5.4) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(120.55)"/>
+      <use href="#bras-avant-contour" transform="translate(1.36 -2.81) rotate(-15.68)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(0)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(5.6 -4)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(70.08)"/>
+      <use href="#bras-avant-contour" transform="translate(-2.3 -2.66) rotate(-167.71)"/>
+      <use href="#arme-contour" transform="translate(-6.6 -3.6) rotate(-112)"/>
+      <use href="#main-contour" transform="translate(-6.6 -3.6)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.6 -5.4) rotate(60.46)"/>
+    <use href="#botte-loin" transform="translate(-4.4 0)"/>
+    <use href="#jambe-pres" transform="translate(-1.6 -5.4) rotate(-60.46)"/>
+    <use href="#botte-pres" transform="translate(4.4 0)"/>
+    <g transform="translate(0 -5.4) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(120.55)"/>
+      <use href="#bras-avant-trait" transform="translate(1.36 -2.81) rotate(-15.68)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(120.55)"/>
+      <use href="#bras-avant" transform="translate(1.36 -2.81) rotate(-15.68)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(0)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(5.6 -4)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(70.08)"/>
+      <use href="#bras-avant-trait" transform="translate(-2.3 -2.66) rotate(-167.71)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(70.08)"/>
+      <use href="#bras-avant" transform="translate(-2.3 -2.66) rotate(-167.71)"/>
+      <use href="#arme" transform="translate(-6.6 -3.6) rotate(-112)"/>
+      <use href="#main" transform="translate(-6.6 -3.6)"/>
+    </g>
+  </g>
+  <!-- 1.2 passage -->
+  <g transform="translate(72 42)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.6 -6.4) rotate(75.96)"/>
+    <use href="#botte-loin-contour" transform="translate(-4 -3) rotate(34)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1.6 -6.4) rotate(-35.17)"/>
+    <use href="#botte-pres-contour" transform="translate(1.5 0)"/>
+    <g transform="translate(0 -6.4) rotate(2)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(103.63)"/>
+      <use href="#bras-avant-contour" transform="translate(2.56 -2.32) rotate(-34.24)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.2)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(6.2 -4.8) rotate(-4)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(86.05)"/>
+      <use href="#bras-avant-contour" transform="translate(-3.5 -2.41) rotate(-158.82)"/>
+      <use href="#arme-contour" transform="translate(-7.6 -4) rotate(-120)"/>
+      <use href="#main-contour" transform="translate(-7.6 -4)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.6 -6.4) rotate(75.96)"/>
+    <use href="#botte-loin" transform="translate(-4 -3) rotate(34)"/>
+    <use href="#jambe-pres" transform="translate(-1.6 -6.4) rotate(-35.17)"/>
+    <use href="#botte-pres" transform="translate(1.5 0)"/>
+    <g transform="translate(0 -6.4) rotate(2)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(103.63)"/>
+      <use href="#bras-avant-trait" transform="translate(2.56 -2.32) rotate(-34.24)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(103.63)"/>
+      <use href="#bras-avant" transform="translate(2.56 -2.32) rotate(-34.24)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.2)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(6.2 -4.8) rotate(-4)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(86.05)"/>
+      <use href="#bras-avant-trait" transform="translate(-3.5 -2.41) rotate(-158.82)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(86.05)"/>
+      <use href="#bras-avant" transform="translate(-3.5 -2.41) rotate(-158.82)"/>
+      <use href="#arme" transform="translate(-7.6 -4) rotate(-120)"/>
+      <use href="#main" transform="translate(-7.6 -4)"/>
+    </g>
+  </g>
+  <!-- 1.3 montée -->
+  <g transform="translate(120 42)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.6 -7.2) rotate(-21.04)"/>
+    <use href="#botte-loin-contour" transform="translate(2.6 -2.6) rotate(-16)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1.6 -7.2) rotate(-1.1)"/>
+    <use href="#botte-pres-contour" transform="translate(-1.5 0)"/>
+    <g transform="translate(0 -7.2) rotate(3)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(95.34)"/>
+      <use href="#bras-avant-contour" transform="translate(3.19 -2.22) rotate(-39.2)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.8)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(6.6 -5) rotate(-6)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(101.25)"/>
+      <use href="#bras-avant-contour" transform="translate(-4.66 -2.48) rotate(-148.25)"/>
+      <use href="#arme-contour" transform="translate(-8.4 -4.8) rotate(-126)"/>
+      <use href="#main-contour" transform="translate(-8.4 -4.8)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.6 -7.2) rotate(-21.04)"/>
+    <use href="#botte-loin" transform="translate(2.6 -2.6) rotate(-16)"/>
+    <use href="#jambe-pres" transform="translate(-1.6 -7.2) rotate(-1.1)"/>
+    <use href="#botte-pres" transform="translate(-1.5 0)"/>
+    <g transform="translate(0 -7.2) rotate(3)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(95.34)"/>
+      <use href="#bras-avant-trait" transform="translate(3.19 -2.22) rotate(-39.2)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(95.34)"/>
+      <use href="#bras-avant" transform="translate(3.19 -2.22) rotate(-39.2)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.8)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(6.6 -5) rotate(-6)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(101.25)"/>
+      <use href="#bras-avant-trait" transform="translate(-4.66 -2.48) rotate(-148.25)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(101.25)"/>
+      <use href="#bras-avant" transform="translate(-4.66 -2.48) rotate(-148.25)"/>
+      <use href="#arme" transform="translate(-8.4 -4.8) rotate(-126)"/>
+      <use href="#main" transform="translate(-8.4 -4.8)"/>
+    </g>
+  </g>
+  <!-- 1.4 double appui inversé -->
+  <g transform="translate(168 42)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.6 -5.4) rotate(-39.47)"/>
+    <use href="#botte-loin-contour" transform="translate(4.4 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1.6 -5.4) rotate(39.47)"/>
+    <use href="#botte-pres-contour" transform="translate(-4.4 0)"/>
+    <g transform="translate(0 -5.4) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(110.3)"/>
+      <use href="#bras-avant-contour" transform="translate(2.07 -2.47) rotate(-20.3)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(0)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(6.2 -4) rotate(-2)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(108.04)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.16 -2.62) rotate(-133.65)"/>
+      <use href="#arme-contour" transform="translate(-8.2 -5.8) rotate(-128)"/>
+      <use href="#main-contour" transform="translate(-8.2 -5.8)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.6 -5.4) rotate(-39.47)"/>
+    <use href="#botte-loin" transform="translate(4.4 0)"/>
+    <use href="#jambe-pres" transform="translate(-1.6 -5.4) rotate(39.47)"/>
+    <use href="#botte-pres" transform="translate(-4.4 0)"/>
+    <g transform="translate(0 -5.4) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(110.3)"/>
+      <use href="#bras-avant-trait" transform="translate(2.07 -2.47) rotate(-20.3)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(110.3)"/>
+      <use href="#bras-avant" transform="translate(2.07 -2.47) rotate(-20.3)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(0)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(6.2 -4) rotate(-2)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(108.04)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.16 -2.62) rotate(-133.65)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(108.04)"/>
+      <use href="#bras-avant" transform="translate(-5.16 -2.62) rotate(-133.65)"/>
+      <use href="#arme" transform="translate(-8.2 -5.8) rotate(-128)"/>
+      <use href="#main" transform="translate(-8.2 -5.8)"/>
+    </g>
+  </g>
+  <!-- 1.5 passage -->
+  <g transform="translate(216 42)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.6 -6.4) rotate(1.3)"/>
+    <use href="#botte-loin-contour" transform="translate(1.5 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1.6 -6.4) rotate(59.74)"/>
+    <use href="#botte-pres-contour" transform="translate(-4 -3) rotate(34)"/>
+    <g transform="translate(0 -6.4) rotate(2)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(122.6)"/>
+      <use href="#bras-avant-contour" transform="translate(1.23 -2.89) rotate(-6.61)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.2)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(5.6 -3.4) rotate(3)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(82.46)"/>
+      <use href="#bras-avant-contour" transform="translate(-3.22 -2.44) rotate(-144.39)"/>
+      <use href="#arme-contour" transform="translate(-6.8 -5) rotate(-114)"/>
+      <use href="#main-contour" transform="translate(-6.8 -5)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.6 -6.4) rotate(1.3)"/>
+    <use href="#botte-loin" transform="translate(1.5 0)"/>
+    <use href="#jambe-pres" transform="translate(-1.6 -6.4) rotate(59.74)"/>
+    <use href="#botte-pres" transform="translate(-4 -3) rotate(34)"/>
+    <g transform="translate(0 -6.4) rotate(2)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(122.6)"/>
+      <use href="#bras-avant-trait" transform="translate(1.23 -2.89) rotate(-6.61)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(122.6)"/>
+      <use href="#bras-avant" transform="translate(1.23 -2.89) rotate(-6.61)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.2)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(5.6 -3.4) rotate(3)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(82.46)"/>
+      <use href="#bras-avant-trait" transform="translate(-3.22 -2.44) rotate(-144.39)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(82.46)"/>
+      <use href="#bras-avant" transform="translate(-3.22 -2.44) rotate(-144.39)"/>
+      <use href="#arme" transform="translate(-6.8 -5) rotate(-114)"/>
+      <use href="#main" transform="translate(-6.8 -5)"/>
+    </g>
+  </g>
+  <!-- 1.6 montée -->
+  <g transform="translate(264 42)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.6 -7.2) rotate(30.8)"/>
+    <use href="#botte-loin-contour" transform="translate(-1.5 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1.6 -7.2) rotate(-58.24)"/>
+    <use href="#botte-pres-contour" transform="translate(2.6 -2.6) rotate(-16)"/>
+    <g transform="translate(0 -7.2) rotate(3)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(129.45)"/>
+      <use href="#bras-avant-contour" transform="translate(0.8 -3.2) rotate(-2.58)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.8)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(5.2 -3.4) rotate(4)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(54.39)"/>
+      <use href="#bras-avant-contour" transform="translate(-1.24 -3.22) rotate(-172.46)"/>
+      <use href="#arme-contour" transform="translate(-5.6 -3.8) rotate(-102)"/>
+      <use href="#main-contour" transform="translate(-5.6 -3.8)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.6 -7.2) rotate(30.8)"/>
+    <use href="#botte-loin" transform="translate(-1.5 0)"/>
+    <use href="#jambe-pres" transform="translate(-1.6 -7.2) rotate(-58.24)"/>
+    <use href="#botte-pres" transform="translate(2.6 -2.6) rotate(-16)"/>
+    <g transform="translate(0 -7.2) rotate(3)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(129.45)"/>
+      <use href="#bras-avant-trait" transform="translate(0.8 -3.2) rotate(-2.58)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(129.45)"/>
+      <use href="#bras-avant" transform="translate(0.8 -3.2) rotate(-2.58)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1.8)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(5.2 -3.4) rotate(4)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(54.39)"/>
+      <use href="#bras-avant-trait" transform="translate(-1.24 -3.22) rotate(-172.46)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(54.39)"/>
+      <use href="#bras-avant" transform="translate(-1.24 -3.22) rotate(-172.46)"/>
+      <use href="#arme" transform="translate(-5.6 -3.8) rotate(-102)"/>
+      <use href="#main" transform="translate(-5.6 -3.8)"/>
+    </g>
+  </g>
+
+  <!-- Ligne 2 : coup d’arme -->
+  <!-- 2.1 garde -->
+  <g transform="translate(24 90)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.2 -5) rotate(60.02)"/>
+    <use href="#botte-loin-contour" transform="translate(-4 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-2 -5) rotate(-63.43)"/>
+    <use href="#botte-pres-contour" transform="translate(4 0)"/>
+    <g transform="translate(-0.4 -5) rotate(-2)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(116.99)"/>
+      <use href="#bras-avant-contour" transform="translate(1.6 -2.68) rotate(-17.47)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(0)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(5.8 -4)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(83.34)"/>
+      <use href="#bras-avant-contour" transform="translate(-3.29 -2.43) rotate(-159.09)"/>
+      <use href="#arme-contour" transform="translate(-7.4 -4) rotate(-114)"/>
+      <use href="#main-contour" transform="translate(-7.4 -4)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.2 -5) rotate(60.02)"/>
+    <use href="#botte-loin" transform="translate(-4 0)"/>
+    <use href="#jambe-pres" transform="translate(-2 -5) rotate(-63.43)"/>
+    <use href="#botte-pres" transform="translate(4 0)"/>
+    <g transform="translate(-0.4 -5) rotate(-2)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(116.99)"/>
+      <use href="#bras-avant-trait" transform="translate(1.6 -2.68) rotate(-17.47)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(116.99)"/>
+      <use href="#bras-avant" transform="translate(1.6 -2.68) rotate(-17.47)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(0)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(5.8 -4)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(83.34)"/>
+      <use href="#bras-avant-trait" transform="translate(-3.29 -2.43) rotate(-159.09)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(83.34)"/>
+      <use href="#bras-avant" transform="translate(-3.29 -2.43) rotate(-159.09)"/>
+      <use href="#arme" transform="translate(-7.4 -4) rotate(-114)"/>
+      <use href="#main" transform="translate(-7.4 -4)"/>
+    </g>
+  </g>
+  <!-- 2.2 arme en arrière -->
+  <g transform="translate(72 90)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(0 -5.2) rotate(51.34)"/>
+    <use href="#botte-loin-contour" transform="translate(-4 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-3.2 -5.2) rotate(-66.04)"/>
+    <use href="#botte-pres-contour" transform="translate(4 0)"/>
+    <g transform="translate(-1.6 -5.2) rotate(-8)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(102.52)"/>
+      <use href="#bras-avant-contour" transform="translate(2.65 -2.3) rotate(-31.44)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(4)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(6.4 -4.6) rotate(-4)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(-195.35)"/>
+      <use href="#bras-avant-contour" transform="translate(-8.04 -5.64) rotate(-97.27)"/>
+      <use href="#arme-contour" transform="translate(-8.6 -10) rotate(-100)"/>
+      <use href="#main-contour" transform="translate(-8.6 -10)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(0 -5.2) rotate(51.34)"/>
+    <use href="#botte-loin" transform="translate(-4 0)"/>
+    <use href="#jambe-pres" transform="translate(-3.2 -5.2) rotate(-66.04)"/>
+    <use href="#botte-pres" transform="translate(4 0)"/>
+    <g transform="translate(-1.6 -5.2) rotate(-8)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(102.52)"/>
+      <use href="#bras-avant-trait" transform="translate(2.65 -2.3) rotate(-31.44)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(102.52)"/>
+      <use href="#bras-avant" transform="translate(2.65 -2.3) rotate(-31.44)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(4)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(6.4 -4.6) rotate(-4)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(-195.35)"/>
+      <use href="#bras-avant-trait" transform="translate(-8.04 -5.64) rotate(-97.27)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(-195.35)"/>
+      <use href="#bras-avant" transform="translate(-8.04 -5.64) rotate(-97.27)"/>
+      <use href="#arme" transform="translate(-8.6 -10) rotate(-100)"/>
+      <use href="#main" transform="translate(-8.6 -10)"/>
+    </g>
+  </g>
+  <!-- 2.3 arme haute, pied levé -->
+  <g transform="translate(120 90)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(0.2 -6.8) rotate(41.19)"/>
+    <use href="#botte-loin-contour" transform="translate(-4 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-3 -6.8) rotate(-73.44)"/>
+    <use href="#botte-pres-contour" transform="translate(4.4 -2.6) rotate(-16)"/>
+    <g transform="translate(-1.4 -6.8) rotate(-12)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(82.64)"/>
+      <use href="#bras-avant-contour" transform="translate(4.16 -2.24) rotate(-49.86)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(6)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(7 -5.6) rotate(-8)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(-119.76)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.98 -10.62) rotate(-95.43)"/>
+      <use href="#arme-contour" transform="translate(-6.4 -15) rotate(-112)"/>
+      <use href="#main-contour" transform="translate(-6.4 -15)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(0.2 -6.8) rotate(41.19)"/>
+    <use href="#botte-loin" transform="translate(-4 0)"/>
+    <use href="#jambe-pres" transform="translate(-3 -6.8) rotate(-73.44)"/>
+    <use href="#botte-pres" transform="translate(4.4 -2.6) rotate(-16)"/>
+    <g transform="translate(-1.4 -6.8) rotate(-12)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(82.64)"/>
+      <use href="#bras-avant-trait" transform="translate(4.16 -2.24) rotate(-49.86)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(82.64)"/>
+      <use href="#bras-avant" transform="translate(4.16 -2.24) rotate(-49.86)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(6)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(7 -5.6) rotate(-8)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(-119.76)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.98 -10.62) rotate(-95.43)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(-119.76)"/>
+      <use href="#bras-avant" transform="translate(-5.98 -10.62) rotate(-95.43)"/>
+      <use href="#arme" transform="translate(-6.4 -15) rotate(-112)"/>
+      <use href="#main" transform="translate(-6.4 -15)"/>
+    </g>
+  </g>
+  <!-- 2.4 impact -->
+  <g transform="translate(168 90)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(2.2 -4.4) rotate(71.57)"/>
+    <use href="#botte-loin-contour" transform="translate(-5 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1 -4.4) rotate(-72.03)"/>
+    <use href="#botte-pres-contour" transform="translate(6.4 0)"/>
+    <g transform="translate(0.6 -4.4) rotate(13)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(223.67)"/>
+      <use href="#bras-avant-contour" transform="translate(0.42 -9.64) rotate(74.41)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-9)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(1.6 -5.4) rotate(6)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(12.78)"/>
+      <use href="#bras-avant-contour" transform="translate(0.49 -5.83) rotate(-20.95)"/>
+      <use href="#arme-contour" transform="translate(4.6 -7.4) rotate(8)"/>
+      <use href="#main-contour" transform="translate(4.6 -7.4)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(2.2 -4.4) rotate(71.57)"/>
+    <use href="#botte-loin" transform="translate(-5 0)"/>
+    <use href="#jambe-pres" transform="translate(-1 -4.4) rotate(-72.03)"/>
+    <use href="#botte-pres" transform="translate(6.4 0)"/>
+    <g transform="translate(0.6 -4.4) rotate(13)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(223.67)"/>
+      <use href="#bras-avant-trait" transform="translate(0.42 -9.64) rotate(74.41)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(223.67)"/>
+      <use href="#bras-avant" transform="translate(0.42 -9.64) rotate(74.41)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-9)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(1.6 -5.4) rotate(6)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(12.78)"/>
+      <use href="#bras-avant-trait" transform="translate(0.49 -5.83) rotate(-20.95)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(12.78)"/>
+      <use href="#bras-avant" transform="translate(0.49 -5.83) rotate(-20.95)"/>
+      <use href="#arme" transform="translate(4.6 -7.4) rotate(8)"/>
+      <use href="#main" transform="translate(4.6 -7.4)"/>
+      <use href="#sillage" transform="translate(1.2 -4.6) rotate(-4)"/>
+    </g>
+  </g>
+  <!-- 2.5 suite du coup -->
+  <g transform="translate(216 90)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(2.6 -4) rotate(75.26)"/>
+    <use href="#botte-loin-contour" transform="translate(-5 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-0.6 -4) rotate(-74.05)"/>
+    <use href="#botte-pres-contour" transform="translate(6.4 0)"/>
+    <g transform="translate(1 -4) rotate(10)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(215.75)"/>
+      <use href="#bras-avant-contour" transform="translate(0.03 -9.17) rotate(54.25)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-4)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(2.6 -5.6) rotate(4)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(39.4)"/>
+      <use href="#bras-avant-contour" transform="translate(-0.4 -4.01) rotate(0.09)"/>
+      <use href="#arme-contour" transform="translate(4 -4) rotate(22)"/>
+      <use href="#main-contour" transform="translate(4 -4)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(2.6 -4) rotate(75.26)"/>
+    <use href="#botte-loin" transform="translate(-5 0)"/>
+    <use href="#jambe-pres" transform="translate(-0.6 -4) rotate(-74.05)"/>
+    <use href="#botte-pres" transform="translate(6.4 0)"/>
+    <g transform="translate(1 -4) rotate(10)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(215.75)"/>
+      <use href="#bras-avant-trait" transform="translate(0.03 -9.17) rotate(54.25)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(215.75)"/>
+      <use href="#bras-avant" transform="translate(0.03 -9.17) rotate(54.25)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-4)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(2.6 -5.6) rotate(4)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(39.4)"/>
+      <use href="#bras-avant-trait" transform="translate(-0.4 -4.01) rotate(0.09)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(39.4)"/>
+      <use href="#bras-avant" transform="translate(-0.4 -4.01) rotate(0.09)"/>
+      <use href="#arme" transform="translate(4 -4) rotate(22)"/>
+      <use href="#main" transform="translate(4 -4)"/>
+    </g>
+  </g>
+  <!-- 2.6 retour -->
+  <g transform="translate(264 90)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-loin-contour" transform="translate(1.8 -5) rotate(62.65)"/>
+    <use href="#botte-loin-contour" transform="translate(-4 0)"/>
+    <use href="#jambe-pres-contour" transform="translate(-1.4 -5) rotate(-60.95)"/>
+    <use href="#botte-pres-contour" transform="translate(4 0)"/>
+    <g transform="translate(0.2 -5) rotate(3)">
+      <use href="#bras-haut-contour" transform="translate(3.6 -6.6) rotate(136.23)"/>
+      <use href="#bras-avant-contour" transform="translate(0.42 -3.56) rotate(-5.79)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1)">
+        <use href="#tete-contour" transform="translate(0 0)"/>
+        <use href="#casque-contour" transform="translate(0 0)"/>
+        <use href="#moustache-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier-contour" transform="translate(4.8 -4)"/>
+      <use href="#bras-haut-contour" transform="translate(-3.8 -6.8) rotate(152.03)"/>
+      <use href="#bras-avant-contour" transform="translate(-7.69 -4.74) rotate(45.46)"/>
+      <use href="#arme-contour" transform="translate(-4.6 -1.6) rotate(-60)"/>
+      <use href="#main-contour" transform="translate(-4.6 -1.6)"/>
+    </g>
+    <use href="#jambe-loin" transform="translate(1.8 -5) rotate(62.65)"/>
+    <use href="#botte-loin" transform="translate(-4 0)"/>
+    <use href="#jambe-pres" transform="translate(-1.4 -5) rotate(-60.95)"/>
+    <use href="#botte-pres" transform="translate(4 0)"/>
+    <g transform="translate(0.2 -5) rotate(3)">
+      <use href="#bras-haut-trait" transform="translate(3.6 -6.6) rotate(136.23)"/>
+      <use href="#bras-avant-trait" transform="translate(0.42 -3.56) rotate(-5.79)"/>
+      <use href="#bras-haut" transform="translate(3.6 -6.6) rotate(136.23)"/>
+      <use href="#bras-avant" transform="translate(0.42 -3.56) rotate(-5.79)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <g transform="translate(0.3 -8.6) rotate(-1)">
+        <use href="#tete" transform="translate(0 0)"/>
+        <use href="#casque" transform="translate(0 0)"/>
+        <use href="#moustache" transform="translate(0 0)"/>
+      </g>
+      <use href="#bouclier" transform="translate(4.8 -4)"/>
+      <use href="#bras-haut-trait" transform="translate(-3.8 -6.8) rotate(152.03)"/>
+      <use href="#bras-avant-trait" transform="translate(-7.69 -4.74) rotate(45.46)"/>
+      <use href="#bras-haut" transform="translate(-3.8 -6.8) rotate(152.03)"/>
+      <use href="#bras-avant" transform="translate(-7.69 -4.74) rotate(45.46)"/>
+      <use href="#arme" transform="translate(-4.6 -1.6) rotate(-60)"/>
+      <use href="#main" transform="translate(-4.6 -1.6)"/>
+    </g>
+  </g>
+</svg>

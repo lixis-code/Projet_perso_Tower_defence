@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="32" viewBox="0 0 192 32">
+  <title>Sort du mage noir, éclat de cristal violet à traînée en dents de scie, vol en boucle</title>
+  <!-- Idée : un éclat de nuit taillé, hérissé de pointes qui tournent d'un quart de tour en six
+       images (la croix retombe sur elle-même, la boucle est donc continue). Tête fixe en (20,16). -->
+  <defs>
+    <path id="eclat" d="M28,16 L21,11 L14.5,12.8 L16.8,16 L14.5,19.2 L21,21 Z"/>
+    <path id="pointes" d="M0,-10.5 L2.6,-2.6 L10.5,0 L2.6,2.6 L0,10.5 L-2.6,2.6 L-10.5,0 L-2.6,-2.6 Z"/>
+    <g id="tete">
+      <use href="#eclat" fill="#3f1f5c" stroke="#3f1f5c" stroke-width="2.4" stroke-linejoin="round"/>
+      <use href="#eclat" fill="#6a2f99"/>
+      <path d="M28,16 L21,11 L14.5,12.8 L16.8,16 Z" fill="#9a4fd0"/>
+      <path d="M26,15.6 L20.8,12.8 L18,14 L19.4,15.6 Z" fill="#c890f0"/>
+    </g>
+    <!-- une traînée par image : dents longues ou courtes qui filent vers la gauche -->
+    <path id="t1" d="M19,11 L9,9 L12,12.6 L2.5,14 L10,16.5 L5,20.5 L13,19.6 L11,23 L19,21 Z"/>
+    <path id="t2" d="M19,11 L12,8 L12.5,12 L5,11 L9.5,15 L2.5,18 L11,18.6 L7,23 L19,21 Z"/>
+    <path id="t3" d="M19,11 L8,7.5 L11.5,12.6 L6,14.6 L11,16.4 L3,21.5 L13,19.8 L13,24 L19,21 Z"/>
+    <path id="t4" d="M19,11 L11,9 L13,12.4 L3,11.5 L10,15.5 L5.5,17.5 L12,18.4 L8,24.5 L19,21 Z"/>
+    <path id="t5" d="M19,11 L7,9 L12,13.4 L2.5,16 L11,17 L8,20 L13,19.6 L12,24 L19,21 Z"/>
+    <path id="t6" d="M19,11 L12.5,7.5 L12,12.4 L4,9.5 L9,14.6 L4.5,16.5 L11,18 L3,22 L19,21 Z"/>
+  </defs>
+
+  <g id="image-1">
+    <use href="#t1" fill="#6a2f99" stroke="#3f1f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M18,13 L10,14.6 L13,16.6 L9,18.6 L18,19 Z" fill="#c890f0"/>
+    <use href="#pointes" transform="translate(20,16)" fill="#9a4fd0"/>
+    <use href="#tete"/>
+  </g>
+  <g id="image-2" transform="translate(32,0)">
+    <use href="#t2" fill="#6a2f99" stroke="#3f1f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M18,13 L11,12.6 L13,15.4 L7.5,17.4 L18,19 Z" fill="#c890f0"/>
+    <use href="#pointes" transform="translate(20,16) rotate(15) scale(0.9)" fill="#c890f0"/>
+    <use href="#tete"/>
+    <path d="M4,6 L7,5 L5.5,8 Z" fill="#9a4fd0"/>
+  </g>
+  <g id="image-3" transform="translate(64,0)">
+    <use href="#t3" fill="#6a2f99" stroke="#3f1f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M18,13 L12,13.4 L13.6,16 L8.5,18.8 L18,19 Z" fill="#c890f0"/>
+    <use href="#pointes" transform="translate(20,16) rotate(30) scale(1.05)" fill="#9a4fd0"/>
+    <use href="#tete"/>
+    <path d="M2,10.6 L5,9.6 L4,12.6 Z" fill="#c890f0"/>
+  </g>
+  <g id="image-4" transform="translate(96,0)">
+    <use href="#t4" fill="#6a2f99" stroke="#3f1f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M18,13 L8,13 L12.6,15.8 L10,17 L18,19 Z" fill="#c890f0"/>
+    <use href="#pointes" transform="translate(20,16) rotate(45) scale(1.15)" fill="#c890f0"/>
+    <use href="#tete"/>
+    <path d="M3,22 L6,20.6 L5.4,24 Z" fill="#9a4fd0"/>
+  </g>
+  <g id="image-5" transform="translate(128,0)">
+    <use href="#t5" fill="#6a2f99" stroke="#3f1f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M18,13 L12,13.6 L7.5,15.8 L13,17.4 L18,19 Z" fill="#c890f0"/>
+    <use href="#pointes" transform="translate(20,16) rotate(60) scale(1.05)" fill="#9a4fd0"/>
+    <use href="#tete"/>
+    <path d="M3.4,23.6 L7,22.6 L5.4,26 Z" fill="#c890f0"/>
+  </g>
+  <g id="image-6" transform="translate(160,0)">
+    <use href="#t6" fill="#6a2f99" stroke="#3f1f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M18,13 L9,12.4 L12.6,15 L9.5,16.6 L12,18.6 L18,19 Z" fill="#c890f0"/>
+    <use href="#pointes" transform="translate(20,16) rotate(75) scale(0.9)" fill="#c890f0"/>
+    <use href="#tete"/>
+    <path d="M7,25 L10.4,23.6 L9.4,27 Z" fill="#9a4fd0"/>
+  </g>
+</svg>

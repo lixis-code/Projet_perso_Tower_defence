@@ -1,0 +1,723 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="96" viewBox="0 0 288 96">
+  <title>Archer du royaume, posté sur la tour d’archer : attente et tir</title>
+  <desc>Chaperon bleu à longue cornette pendante et à bord d’or, camail festonné, gilet de cuir. Cases de 48x48, pieds en (24, 42). Chaque pièce a son articulation à l’origine.</desc>
+
+  <defs>
+    <!-- Ombre portée -->
+    <g id="ombre-portee">
+      <ellipse cx="1" cy="0.6" rx="7.5" ry="2" fill="#000000" opacity="0.25"/>
+    </g>
+    <!-- Jambe : origine à la hanche -->
+    <g id="jambe-contour">
+      <path d="M-1.4,0 L-1.4,4 L1.4,4 L1.4,0 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <g id="jambe">
+      <path d="M-1.4,0 L-1.4,4 L1.4,4 L1.4,0 Z" fill="#8a5530"/>
+      <path d="M-1.4,0 L-1.4,4 L1.4,4 L1.4,0 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Botte : origine sous la semelle -->
+    <g id="botte-contour">
+      <path d="M-2,-2.6 L1.2,-2.6 L1.4,-1.6 Q3.4,-1.4 3.4,0 L-2,0 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-botte"><path d="M-2,-2.6 L1.2,-2.6 L1.4,-1.6 Q3.4,-1.4 3.4,0 L-2,0 Z"/></clipPath>
+    <g id="botte">
+      <path d="M-2,-2.6 L1.2,-2.6 L1.4,-1.6 Q3.4,-1.4 3.4,0 L-2,0 Z" fill="#b5783f"/>
+      <g clip-path="url(#clip-botte)">
+      <path d="M-2,-0.9 L4,-0.9 L4,0.5 L-2,0.5 Z" fill="#8a5530"/>
+      </g>
+      <path d="M-2,-2.6 L1.2,-2.6 L1.4,-1.6 Q3.4,-1.4 3.4,0 L-2,0 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Gilet de cuir, jupe bleue : origine au bassin -->
+    <g id="torse-contour">
+      <path d="M-3.8,-7.4 Q-5,-3 -4.6,0.8 L4.6,0.8 Q5,-3 3.8,-7.4 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-torse"><path d="M-3.8,-7.4 Q-5,-3 -4.6,0.8 L4.6,0.8 Q5,-3 3.8,-7.4 Z"/></clipPath>
+    <g id="torse">
+      <path d="M-3.8,-7.4 Q-5,-3 -4.6,0.8 L4.6,0.8 Q5,-3 3.8,-7.4 Z" fill="#b5783f"/>
+      <g clip-path="url(#clip-torse)">
+      <path d="M1.6,-8 Q3.2,-3 2,1.5 L6,1.5 L6,-8 Z" fill="#8a5530"/>
+      <path d="M-6,-1 L6,-1 L6,2 L-6,2 Z" fill="#2f5fb3"/>
+      <path d="M2,-1 L6,-1 L6,2 L2,2 Z" fill="#1f3f7a"/>
+      <path d="M-6,-2.6 L6,-2.6 L6,-0.8 L-6,-0.8 Z" fill="#5a3420"/>
+      <rect x="-0.4" y="-3" width="2.4" height="2.4" fill="#f2c037"/>
+      </g>
+      <path d="M-3.8,-7.4 Q-5,-3 -4.6,0.8 L4.6,0.8 Q5,-3 3.8,-7.4 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Camail festonné sur les épaules -->
+    <g id="camail-contour">
+      <path d="M-3.4,-9.2 Q-5.8,-7.6 -5.6,-5.2 L-3.7,-4 L-1.8,-5 L0.2,-3.6 L2.2,-5 L4,-4.2 L5.4,-5.6 Q5.2,-8 3.2,-9.2 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-camail"><path d="M-3.4,-9.2 Q-5.8,-7.6 -5.6,-5.2 L-3.7,-4 L-1.8,-5 L0.2,-3.6 L2.2,-5 L4,-4.2 L5.4,-5.6 Q5.2,-8 3.2,-9.2 Z"/></clipPath>
+    <g id="camail">
+      <path d="M-3.4,-9.2 Q-5.8,-7.6 -5.6,-5.2 L-3.7,-4 L-1.8,-5 L0.2,-3.6 L2.2,-5 L4,-4.2 L5.4,-5.6 Q5.2,-8 3.2,-9.2 Z" fill="#2f5fb3"/>
+      <g clip-path="url(#clip-camail)">
+      <path d="M2,-10 Q3,-7 2,-3 L7,-3 L7,-10 Z" fill="#1f3f7a"/>
+      <path d="M-5.6,-7 Q-4.4,-8.6 -2,-8.8 L-2,-7.6 Q-3.8,-7.2 -4.4,-5.6 Z" fill="#5b8ee0"/>
+      </g>
+      <path d="M-3.4,-9.2 Q-5.8,-7.6 -5.6,-5.2 L-3.7,-4 L-1.8,-5 L0.2,-3.6 L2.2,-5 L4,-4.2 L5.4,-5.6 Q5.2,-8 3.2,-9.2 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Cornette : longue pointe du chaperon, origine à la nuque -->
+    <g id="cornette-contour">
+      <path d="M-0.6,-1.6 Q-3.6,-1.6 -4.2,1.6 Q-4.8,3.6 -4.4,6 L-1.8,5.6 Q-2,3.4 -1,2.4 Q-1,1.4 1,1.6 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-cornette"><path d="M-0.6,-1.6 Q-3.6,-1.6 -4.2,1.6 Q-4.8,3.6 -4.4,6 L-1.8,5.6 Q-2,3.4 -1,2.4 Q-1,1.4 1,1.6 Z"/></clipPath>
+    <g id="cornette">
+      <path d="M-0.6,-1.6 Q-3.6,-1.6 -4.2,1.6 Q-4.8,3.6 -4.4,6 L-1.8,5.6 Q-2,3.4 -1,2.4 Q-1,1.4 1,1.6 Z" fill="#2f5fb3"/>
+      <g clip-path="url(#clip-cornette)">
+      <path d="M-6,4 L0,3.4 L0,9 L-6,9 Z" fill="#f2c037"/>
+      <path d="M-3.7,1.6 Q-3,-0.8 -0.6,-0.8 L-0.4,0 Q-2.4,0.4 -2.7,2.4 Z" fill="#5b8ee0"/>
+      </g>
+      <path d="M-0.6,-1.6 Q-3.6,-1.6 -4.2,1.6 Q-4.8,3.6 -4.4,6 L-1.8,5.6 Q-2,3.4 -1,2.4 Q-1,1.4 1,1.6 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Tête et chaperon : origine au cou -->
+    <g id="chaperon-contour">
+      <path d="M-2.6,0 Q-6.2,-2.6 -5.4,-6.6 Q-4.2,-11 0.6,-11 Q5.2,-10.6 5.8,-6 Q6,-2 3.6,0 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-chaperon"><path d="M-2.6,0 Q-6.2,-2.6 -5.4,-6.6 Q-4.2,-11 0.6,-11 Q5.2,-10.6 5.8,-6 Q6,-2 3.6,0 Z"/></clipPath>
+    <g id="chaperon">
+      <path d="M-2.6,0 Q-6.2,-2.6 -5.4,-6.6 Q-4.2,-11 0.6,-11 Q5.2,-10.6 5.8,-6 Q6,-2 3.6,0 Z" fill="#2f5fb3"/>
+      <g clip-path="url(#clip-chaperon)">
+      <path d="M-1,1 Q4,0 7,-5 L7,1 Z" fill="#1f3f7a"/>
+      <path d="M-4.4,-6 Q-3.6,-9.6 0.4,-9.9 L0.6,-8.6 Q-2.4,-8.2 -3,-5.6 Z" fill="#5b8ee0"/>
+      <path d="M-0.6,-1 Q-2.4,-4 -0.6,-6.8 Q1.8,-8.8 6.4,-7.2 L7,-1 Q3,0.8 -0.6,-1 Z" fill="#f2c037"/>
+      <path d="M0.4,-1.4 Q-1.2,-3.8 0.4,-6 Q2.4,-7.6 6.4,-6.2 L7,-1.4 Q3.4,0 0.4,-1.4 Z" fill="#f2c7a2"/>
+      <path d="M0.4,-1.4 Q3.4,0 7,-1.4 L7,-2.6 Q3.4,-1.2 0,-2.6 Z" fill="#d69a72"/>
+      <path d="M0,-6 Q2.4,-7.8 6.4,-6.2 L6.4,-5.2 Q3.4,-6 1.6,-4.4 L0,-4 Z" fill="#8a5530"/>
+      </g>
+      <path d="M-2.6,0 Q-6.2,-2.6 -5.4,-6.6 Q-4.2,-11 0.6,-11 Q5.2,-10.6 5.8,-6 Q6,-2 3.6,0 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      
+      <path d="M5.2,-4 Q7.6,-3.2 6.2,-2.2 L5,-2.2 Z" fill="#d69a72"/>
+    </g>
+    <!-- Yeux ouverts, puis fermés -->
+    <g id="yeux">
+      <ellipse cx="2" cy="-3.6" rx="0.8" ry="1.2" fill="#2b1f1a"/>
+      <ellipse cx="4.5" cy="-3.6" rx="0.7" ry="1.2" fill="#2b1f1a"/>
+    </g>
+    <g id="yeux-clos">
+      <path d="M1.2,-3.4 L2.8,-3.4 M3.9,-3.4 L5,-3.4" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <!-- Carquois et empennages : origine au milieu -->
+    <g id="carquois-contour">
+      <path d="M-2.2,-4 L-3,-7.6 L-0.6,-8 L0,-6.4 L0.8,-8.4 L3,-7.8 L2.2,-4 L1.8,4.4 L-1.8,4.4 Z" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-carquois"><path d="M-2.2,-4 L-3,-7.6 L-0.6,-8 L0,-6.4 L0.8,-8.4 L3,-7.8 L2.2,-4 L1.8,4.4 L-1.8,4.4 Z"/></clipPath>
+    <g id="carquois">
+      <path d="M-2.2,-4 L-3,-7.6 L-0.6,-8 L0,-6.4 L0.8,-8.4 L3,-7.8 L2.2,-4 L1.8,4.4 L-1.8,4.4 Z" fill="#d9a25f"/>
+      <g clip-path="url(#clip-carquois)">
+      <path d="M-4,-9 L4,-9 L4,-4.6 L-4,-4.6 Z" fill="#f5efdc"/>
+      <path d="M0.6,-3 L3,-3 L3,5 L0.6,5 Z" fill="#b5783f"/>
+      <path d="M-4,-4.4 L4,-4.4 L4,-2.4 L-4,-2.4 Z" fill="#f2c037"/>
+      </g>
+      <path d="M-2.2,-4 L-3,-7.6 L-0.6,-8 L0,-6.4 L0.8,-8.4 L3,-7.8 L2.2,-4 L1.8,4.4 L-1.8,4.4 Z" fill="none" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+    </g>
+    <!-- Bras en deux segments : origine à l’articulation -->
+    <g id="bras-haut-contour">
+      <path d="M0,0 L4,0" fill="none" stroke="#2b1f1a" stroke-width="5.6" stroke-linecap="round"/>
+    </g>
+    <g id="bras-haut-trait">
+      <path d="M0,0 L4,0" fill="none" stroke="#2b1f1a" stroke-width="3.8" stroke-linecap="round"/>
+    </g>
+    <g id="bras-haut">
+      <path d="M0,0 L4,0" fill="none" stroke="#2f5fb3" stroke-width="2.8" stroke-linecap="round"/>
+    </g>
+    <g id="bras-avant-contour">
+      <path d="M0,0 L4.2,0" fill="none" stroke="#2b1f1a" stroke-width="5.6" stroke-linecap="round"/>
+    </g>
+    <g id="bras-avant-trait">
+      <path d="M0,0 L4.2,0" fill="none" stroke="#2b1f1a" stroke-width="3.8" stroke-linecap="round"/>
+    </g>
+    <g id="bras-avant">
+      <path d="M0,0 L4.2,0" fill="none" stroke="#5b8ee0" stroke-width="2.8" stroke-linecap="round"/>
+    </g>
+    <!-- Main -->
+    <g id="main">
+      <circle cx="0" cy="0" r="1.7" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="1.4"/>
+    </g>
+    <!-- Arc au repos : origine à la poignée -->
+    <g id="arc-repos">
+      <path d="M-3.2,-8.4 L-3.2,0 L-3.2,8.4" fill="none" stroke="#f5efdc" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M-3.2,-8.4 C2.07,-5.04 2.07,5.04 -3.2,8.4" fill="none" stroke="#2b1f1a" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-3.2,-8.4 C2.07,-5.04 2.07,5.04 -3.2,8.4" fill="none" stroke="#d9a25f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0.8,-1.6 L0.8,1.6" fill="none" stroke="#f2c037" stroke-width="2.4"/>
+    </g>
+    <!-- Arc à demi bandé -->
+    <g id="arc-demi">
+      <path d="M-4,-8 L-6.5,0 L-4,8" fill="none" stroke="#f5efdc" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M-4,-8 C2.33,-4.8 2.33,4.8 -4,8" fill="none" stroke="#2b1f1a" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-4,-8 C2.33,-4.8 2.33,4.8 -4,8" fill="none" stroke="#d9a25f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0.8,-1.6 L0.8,1.6" fill="none" stroke="#f2c037" stroke-width="2.4"/>
+    </g>
+    <!-- Arc bandé -->
+    <g id="arc-bande">
+      <path d="M-5,-7.4 L-10.6,0 L-5,7.4" fill="none" stroke="#f5efdc" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M-5,-7.4 C2.67,-4.44 2.67,4.44 -5,7.4" fill="none" stroke="#2b1f1a" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-5,-7.4 C2.67,-4.44 2.67,4.44 -5,7.4" fill="none" stroke="#d9a25f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0.8,-1.6 L0.8,1.6" fill="none" stroke="#f2c037" stroke-width="2.4"/>
+    </g>
+    <!-- Flèche : origine à l’encoche -->
+    <g id="fleche">
+      <path d="M0,0 L12.6,0" fill="none" stroke="#2b1f1a" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0,0 L12,0" fill="none" stroke="#d9a25f" stroke-width="1.2"/>
+      <path d="M11.6,-2 L15.4,0 L11.6,2 Z" fill="#c2baad" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M-0.6,0 L2.4,0" fill="none" stroke="#f5efdc" stroke-width="2.4"/>
+    </g>
+  </defs>
+
+  <!-- Ligne 1 : attente -->
+  <!-- 1.1 repos -->
+  <g transform="translate(24 42) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.4) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant-contour" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(122.38)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.14 -3.02) rotate(65.5)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.4) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant-trait" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#arc-repos" transform="translate(5 -4.4) rotate(32)"/>
+      <use href="#main" transform="translate(5 -4.4)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette" transform="translate(-3 -7.6)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(122.38)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.14 -3.02) rotate(65.5)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(122.38)"/>
+      <use href="#bras-avant" transform="translate(-5.14 -3.02) rotate(65.5)"/>
+      <use href="#main" transform="translate(-3.4 0.8)"/>
+    </g>
+  </g>
+  <!-- 1.2 inspire -->
+  <g transform="translate(72 42) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -5) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant-contour" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(-3)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(4)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(127.52)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.44 -3.23) rotate(62.55)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -5) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant-trait" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#arc-repos" transform="translate(5 -4.4) rotate(32)"/>
+      <use href="#main" transform="translate(5 -4.4)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(-3)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(4)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(127.52)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.44 -3.23) rotate(62.55)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(127.52)"/>
+      <use href="#bras-avant" transform="translate(-5.44 -3.23) rotate(62.55)"/>
+      <use href="#main" transform="translate(-3.5 0.5)"/>
+    </g>
+  </g>
+  <!-- 1.3 regarde derrière -->
+  <g transform="translate(120 42) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -5.8) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(110.68)"/>
+      <use href="#bras-avant-contour" transform="translate(1.59 -2.86) rotate(-30.67)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(-0.2 -8.6) rotate(-6)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(10)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(133.76)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.77 -3.51) rotate(62.08)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -5.8) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(110.68)"/>
+      <use href="#bras-avant-trait" transform="translate(1.59 -2.86) rotate(-30.67)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(110.68)"/>
+      <use href="#bras-avant" transform="translate(1.59 -2.86) rotate(-30.67)"/>
+      <use href="#arc-repos" transform="translate(5.2 -5) rotate(32)"/>
+      <use href="#main" transform="translate(5.2 -5)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(-0.2 -8.6) rotate(-6)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(10)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(-1.1 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(133.76)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.77 -3.51) rotate(62.08)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(133.76)"/>
+      <use href="#bras-avant" transform="translate(-5.77 -3.51) rotate(62.08)"/>
+      <use href="#main" transform="translate(-3.8 0.2)"/>
+    </g>
+  </g>
+  <!-- 1.4 cligne -->
+  <g transform="translate(168 42) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -6.2) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(105.23)"/>
+      <use href="#bras-avant-contour" transform="translate(1.95 -2.74) rotate(-39.29)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(0 -8.6) rotate(-3)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(14)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(137.8)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.96 -3.71) rotate(62.13)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -6.2) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(105.23)"/>
+      <use href="#bras-avant-trait" transform="translate(1.95 -2.74) rotate(-39.29)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(105.23)"/>
+      <use href="#bras-avant" transform="translate(1.95 -2.74) rotate(-39.29)"/>
+      <use href="#arc-repos" transform="translate(5.2 -5.4) rotate(32)"/>
+      <use href="#main" transform="translate(5.2 -5.4)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(0 -8.6) rotate(-3)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(14)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux-clos" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(137.8)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.96 -3.71) rotate(62.13)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(137.8)"/>
+      <use href="#bras-avant" transform="translate(-5.96 -3.71) rotate(62.13)"/>
+      <use href="#main" transform="translate(-4 0)"/>
+    </g>
+  </g>
+  <!-- 1.5 regarde devant -->
+  <g transform="translate(216 42) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -5.3) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(114.84)"/>
+      <use href="#bras-avant-contour" transform="translate(1.32 -2.97) rotate(-25.83)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(1 -8.3) rotate(5)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(6)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(132.41)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.7 -3.45) rotate(63.14)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -5.3) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(114.84)"/>
+      <use href="#bras-avant-trait" transform="translate(1.32 -2.97) rotate(-25.83)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(114.84)"/>
+      <use href="#bras-avant" transform="translate(1.32 -2.97) rotate(-25.83)"/>
+      <use href="#arc-repos" transform="translate(5.1 -4.8) rotate(32)"/>
+      <use href="#main" transform="translate(5.1 -4.8)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(1 -8.3) rotate(5)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(6)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0.4 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(132.41)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.7 -3.45) rotate(63.14)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(132.41)"/>
+      <use href="#bras-avant" transform="translate(-5.7 -3.45) rotate(63.14)"/>
+      <use href="#main" transform="translate(-3.8 0.3)"/>
+    </g>
+  </g>
+  <!-- 1.6 expire -->
+  <g transform="translate(264 42) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.6) rotate(0)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant-contour" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.7 -8.4) rotate(4)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(-5)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(126.09)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.36 -3.17) rotate(63.77)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.6) rotate(0)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant-trait" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(120.11)"/>
+      <use href="#bras-avant" transform="translate(0.99 -3.14) rotate(-17.46)"/>
+      <use href="#arc-repos" transform="translate(5 -4.4) rotate(32)"/>
+      <use href="#main" transform="translate(5 -4.4)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(0.7 -8.4) rotate(4)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(-5)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0.3 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(126.09)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.36 -3.17) rotate(63.77)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(126.09)"/>
+      <use href="#bras-avant" transform="translate(-5.36 -3.17) rotate(63.77)"/>
+      <use href="#main" transform="translate(-3.5 0.6)"/>
+    </g>
+  </g>
+
+  <!-- Ligne 2 : tir -->
+  <!-- 2.1 main au carquois -->
+  <g transform="translate(24 90) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.8) rotate(-3)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(101.97)"/>
+      <use href="#bras-avant-contour" transform="translate(2.17 -2.69) rotate(-30.2)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(-4)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(-85.88)"/>
+      <use href="#bras-avant-contour" transform="translate(-2.71 -10.39) rotate(-151.4)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.8) rotate(-3)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(101.97)"/>
+      <use href="#bras-avant-trait" transform="translate(2.17 -2.69) rotate(-30.2)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(101.97)"/>
+      <use href="#bras-avant" transform="translate(2.17 -2.69) rotate(-30.2)"/>
+      <use href="#arc-repos" transform="translate(5.8 -4.8) rotate(26)"/>
+      <use href="#main" transform="translate(5.8 -4.8)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(-4)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(-85.88)"/>
+      <use href="#bras-avant-trait" transform="translate(-2.71 -10.39) rotate(-151.4)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(-85.88)"/>
+      <use href="#bras-avant" transform="translate(-2.71 -10.39) rotate(-151.4)"/>
+      <use href="#main" transform="translate(-6.4 -12.4)"/>
+    </g>
+  </g>
+  <!-- 2.2 encoche la flèche -->
+  <g transform="translate(72 90) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.4) rotate(2)">
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(-45.65)"/>
+      <use href="#bras-avant-contour" transform="translate(5.8 -9.46) rotate(35.86)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(8)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(-46.36)"/>
+      <use href="#bras-avant-contour" transform="translate(-0.24 -9.29) rotate(47.46)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.4) rotate(2)">
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(-45.65)"/>
+      <use href="#bras-avant-trait" transform="translate(5.8 -9.46) rotate(35.86)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(-45.65)"/>
+      <use href="#bras-avant" transform="translate(5.8 -9.46) rotate(35.86)"/>
+      <use href="#arc-demi" transform="translate(9.2 -7) rotate(10)"/>
+      <use href="#main" transform="translate(9.2 -7)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(8)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(-46.36)"/>
+      <use href="#bras-avant-trait" transform="translate(-0.24 -9.29) rotate(47.46)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(-46.36)"/>
+      <use href="#bras-avant" transform="translate(-0.24 -9.29) rotate(47.46)"/>
+      <use href="#fleche" transform="translate(2.6 -6.2) rotate(10)"/>
+      <use href="#main" transform="translate(2.6 -6.2)"/>
+    </g>
+  </g>
+  <!-- 2.3 arc bandé -->
+  <g transform="translate(120 90) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(-1.4 -4) rotate(-8)">
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(-28.83)"/>
+      <use href="#bras-avant-contour" transform="translate(6.5 -8.53) rotate(12.78)"/>
+      <g transform="translate(0.2 -8.6) rotate(5)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(-8)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(64.93)"/>
+      <use href="#bras-avant-contour" transform="translate(-1.31 -2.78) rotate(-73.32)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(-1.4 -4) rotate(-8)">
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(-28.83)"/>
+      <use href="#bras-avant-trait" transform="translate(6.5 -8.53) rotate(12.78)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(-28.83)"/>
+      <use href="#bras-avant" transform="translate(6.5 -8.53) rotate(12.78)"/>
+      <use href="#arc-bande" transform="translate(10.6 -7.6) rotate(4)"/>
+      <use href="#main" transform="translate(10.6 -7.6)"/>
+      <g transform="translate(0.2 -8.6) rotate(5)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(-8)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(64.93)"/>
+      <use href="#bras-avant-trait" transform="translate(-1.31 -2.78) rotate(-73.32)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(64.93)"/>
+      <use href="#bras-avant" transform="translate(-1.31 -2.78) rotate(-73.32)"/>
+      <use href="#fleche" transform="translate(-0.1 -6.8) rotate(4)"/>
+      <use href="#main" transform="translate(-0.1 -6.8)"/>
+    </g>
+  </g>
+  <!-- 2.4 la corde part -->
+  <g transform="translate(168 90) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(1.6 -4.4) rotate(7)">
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(-18.05)"/>
+      <use href="#bras-avant-contour" transform="translate(6.8 -7.84) rotate(-2.19)"/>
+      <g transform="translate(0.2 -8.6) rotate(-4)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(26)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(-124.38)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.26 -9.7) rotate(170.39)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(1.6 -4.4) rotate(7)">
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(-18.05)"/>
+      <use href="#bras-avant-trait" transform="translate(6.8 -7.84) rotate(-2.19)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(-18.05)"/>
+      <use href="#bras-avant" transform="translate(6.8 -7.84) rotate(-2.19)"/>
+      <use href="#arc-repos" transform="translate(11 -8) rotate(-4)"/>
+      <use href="#main" transform="translate(11 -8)"/>
+      <g transform="translate(0.2 -8.6) rotate(-4)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(26)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(-124.38)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.26 -9.7) rotate(170.39)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(-124.38)"/>
+      <use href="#bras-avant" transform="translate(-5.26 -9.7) rotate(170.39)"/>
+      <use href="#main" transform="translate(-9.4 -9)"/>
+    </g>
+  </g>
+  <!-- 2.5 abaisse l’arc -->
+  <g transform="translate(216 90) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0.8 -3.8) rotate(5)">
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(-19.8)"/>
+      <use href="#bras-avant-contour" transform="translate(6.76 -7.96) rotate(57.83)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(14)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(182.25)"/>
+      <use href="#bras-avant-contour" transform="translate(-7 -6.56) rotate(81.83)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0.8 -3.8) rotate(5)">
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(-19.8)"/>
+      <use href="#bras-avant-trait" transform="translate(6.76 -7.96) rotate(57.83)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(-19.8)"/>
+      <use href="#bras-avant" transform="translate(6.76 -7.96) rotate(57.83)"/>
+      <use href="#arc-repos" transform="translate(9 -4.4) rotate(20)"/>
+      <use href="#main" transform="translate(9 -4.4)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(14)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(182.25)"/>
+      <use href="#bras-avant-trait" transform="translate(-7 -6.56) rotate(81.83)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(182.25)"/>
+      <use href="#bras-avant" transform="translate(-7 -6.56) rotate(81.83)"/>
+      <use href="#main" transform="translate(-6.4 -2.4)"/>
+    </g>
+  </g>
+  <!-- 2.6 retour au repos -->
+  <g transform="translate(264 90) scale(0.88)">
+    <use href="#ombre-portee"/>
+    <use href="#jambe-contour" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe-contour" transform="translate(2.2 -4.6)"/>
+    <use href="#botte-contour" transform="translate(-2.4 0)"/>
+    <use href="#botte-contour" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.2) rotate(1)">
+      <use href="#bras-haut-contour" transform="translate(3 -6.6) rotate(102.05)"/>
+      <use href="#bras-avant-contour" transform="translate(2.16 -2.69) rotate(-24.05)"/>
+      <use href="#carquois-contour" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse-contour" transform="translate(0 0)"/>
+      <use href="#camail-contour" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette-contour" transform="translate(-3 -7.6) rotate(-6)"/>
+        <use href="#chaperon-contour" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-contour" transform="translate(-3 -6.4) rotate(135.13)"/>
+      <use href="#bras-avant-contour" transform="translate(-5.83 -3.58) rotate(64.1)"/>
+    </g>
+    <use href="#jambe" transform="translate(-2.2 -4.6)"/>
+    <use href="#jambe" transform="translate(2.2 -4.6)"/>
+    <use href="#botte" transform="translate(-2.4 0)"/>
+    <use href="#botte" transform="translate(2.4 0)"/>
+    <g transform="translate(0 -4.2) rotate(1)">
+      <use href="#bras-haut-trait" transform="translate(3 -6.6) rotate(102.05)"/>
+      <use href="#bras-avant-trait" transform="translate(2.16 -2.69) rotate(-24.05)"/>
+      <use href="#bras-haut" transform="translate(3 -6.6) rotate(102.05)"/>
+      <use href="#bras-avant" transform="translate(2.16 -2.69) rotate(-24.05)"/>
+      <use href="#arc-repos" transform="translate(6 -4.4) rotate(28)"/>
+      <use href="#main" transform="translate(6 -4.4)"/>
+      <use href="#carquois" transform="translate(-3.8 -3.8) rotate(-6)"/>
+      <use href="#torse" transform="translate(0 0)"/>
+      <use href="#camail" transform="translate(0 0)"/>
+      <g transform="translate(0.2 -8.6) rotate(0)">
+        <use href="#cornette" transform="translate(-3 -7.6) rotate(-6)"/>
+        <use href="#chaperon" transform="translate(0 0)"/>
+        <use href="#yeux" transform="translate(0 0)"/>
+      </g>
+      <use href="#bras-haut-trait" transform="translate(-3 -6.4) rotate(135.13)"/>
+      <use href="#bras-avant-trait" transform="translate(-5.83 -3.58) rotate(64.1)"/>
+      <use href="#bras-haut" transform="translate(-3 -6.4) rotate(135.13)"/>
+      <use href="#bras-avant" transform="translate(-5.83 -3.58) rotate(64.1)"/>
+      <use href="#main" transform="translate(-4 0.2)"/>
+    </g>
+  </g>
+</svg>

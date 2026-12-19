@@ -33,5 +33,8 @@ graphify-out/
 # Réglages d'éditeur
 /.editorconfig
 
+# Journal du jeu, réécrit à chaque lancement
+journal.log
+
 # Planches d'aperçu des textures, refaites par .\gradlew.bat tools:art
 /art/apercu/

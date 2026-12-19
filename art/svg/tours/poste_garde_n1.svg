@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+  <title>Poste de garde, niveau 1 : corps de garde en rondins coiffé d'un toit de planches en forme de casque, porte large, bouclier et lances</title>
+  <!-- Ombre portée au sol -->
+  <ellipse cx="34" cy="90" rx="28" ry="5" fill="#000000" opacity="0.25"/>
+  <!-- Murs de rondins dressés -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c1"><path d="M9 60 L6.5 84.5 Q32 95 57.5 84.5 L55 60 Z"/></clipPath>
+    <g clip-path="url(#c1)">
+      <path d="M9 60 L6.5 84.5 Q32 95 57.5 84.5 L55 60 Z" fill="#b5783f"/>
+      <path d="M0 0 L11.5 0 L11.5 96 L0 96 Z" fill="#d9a25f"/>
+      <path d="M45 0 L64 0 L64 96 L45 96 Z" fill="#8a5530"/>
+      <path d="M13.1 60 L11.1 86.2" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M17.7 60 L16.2 87.7" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M22.3 60 L21.3 88.8" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M41.7 60 L42.7 88.8" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M46.3 60 L47.8 87.7" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M50.9 60 L52.9 86.2" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M6 79 Q32 90 58 79" fill="none" stroke="#2b1f1a" stroke-width="4.4"/>
+      <path d="M6 79 Q32 90 58 79" fill="none" stroke="#6b655e" stroke-width="2.4"/>
+    </g>
+    <path d="M9 60 L6.5 84.5 Q32 95 57.5 84.5 L55 60 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+  <!-- Porte large à deux battants ouverts -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M20.5 88.6 L20.5 73 Q32 64 43.5 73 L43.5 88.6 Q32 91 20.5 88.6 Z" fill="none" stroke="#2b1f1a" stroke-width="6.5"/>
+    <path d="M20.5 88.6 L20.5 73 Q32 64 43.5 73 L43.5 88.6 Q32 91 20.5 88.6 Z" fill="none" stroke="#8a5530" stroke-width="3.5"/>
+    <path d="M20.5 88.6 L20.5 73 Q32 64 43.5 73 L43.5 88.6 Q32 91 20.5 88.6 Z" fill="#2b1f1a"/>
+    <path d="M23.5 89.3 L26.5 80 L37.5 80 L40.5 89.3 Q32 90.6 23.5 89.3 Z" fill="#9b7a4a"/>
+    <path d="M20.5 88.6 L20.5 72.6 L25.5 71.5 L25.5 84.5 Z" fill="#b5783f"/>
+    <path d="M20.5 78 L25.5 76.3 M20.5 83.5 L25.5 80.5" fill="none" stroke="#958d82" stroke-width="1.8"/>
+    <path d="M20.5 88.6 L20.5 72.6 L25.5 71.5 L25.5 84.5 Z" fill="none" stroke="#2b1f1a" stroke-width="1.4"/>
+    <g transform="translate(64 0) scale(-1 1)">
+      <path d="M20.5 88.6 L20.5 72.6 L25.5 71.5 L25.5 84.5 Z" fill="#8a5530"/>
+      <path d="M20.5 78 L25.5 76.3 M20.5 83.5 L25.5 80.5" fill="none" stroke="#958d82" stroke-width="1.8"/>
+      <path d="M20.5 88.6 L20.5 72.6 L25.5 71.5 L25.5 84.5 Z" fill="none" stroke="#2b1f1a" stroke-width="1.4"/>
+    </g>
+  </g>
+  <!-- Seuil -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18.5 88.4 Q32 92 45.5 88.4 L46.5 91.4 Q32 94 17.5 91.4 Z" fill="#b5783f" stroke="#2b1f1a" stroke-width="1.6"/>
+  </g>
+  <!-- Bouclier et lances au râtelier -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M48 87 L50 72" fill="none" stroke="#2b1f1a" stroke-width="5"/>
+    <path d="M48 87 L50 72" fill="none" stroke="#b5783f" stroke-width="2"/>
+    <path d="M47.8 87 L49.8 72" fill="none" stroke="#d9a25f" stroke-width="0.5"/>
+    <g transform="translate(50 72) rotate(7.6)">
+      <path d="M0 -6 L2.6 -1 L0 1.5 L-2.6 -1 Z" fill="#c2baad" stroke="#2b1f1a" stroke-width="1.6"/>
+    </g>
+    <path d="M54.5 86 L54 71.5" fill="none" stroke="#2b1f1a" stroke-width="5"/>
+    <path d="M54.5 86 L54 71.5" fill="none" stroke="#b5783f" stroke-width="2"/>
+    <path d="M54.3 86 L53.8 71.5" fill="none" stroke="#d9a25f" stroke-width="0.5"/>
+    <g transform="translate(54 71.5) rotate(-2)">
+      <path d="M0 -6 L2.6 -1 L0 1.5 L-2.6 -1 Z" fill="#c2baad" stroke="#2b1f1a" stroke-width="1.6"/>
+    </g>
+    <path d="M46.5 80.5 L56 78.5" fill="none" stroke="#2b1f1a" stroke-width="3.6"/>
+    <path d="M46.5 80.5 L56 78.5" fill="none" stroke="#d9a25f" stroke-width="1.8"/>
+    <circle cx="12.5" cy="78" r="4.8" fill="#2f5fb3"/>
+    <path d="M15.4 74.2 A4.8 4.8 0 0 1 12 82.8 A5.3 5.3 0 0 0 15.4 74.2 Z" fill="#1f3f7a"/>
+    <circle cx="12.5" cy="78" r="4.6" fill="none" stroke="#958d82" stroke-width="2"/>
+    <path d="M14.3 78 L15.5 78 M13.8 79.3 L14.6 80.1 M12.5 79.8 L12.5 81 M11.2 79.3 L10.4 80.1 M10.7 78 L9.5 78 M11.2 76.7 L10.4 75.9 M12.5 76.2 L12.5 75 M13.8 76.7 L14.6 75.9" fill="none" stroke="#f2c037" stroke-width="1"/>
+    <circle cx="12.5" cy="78" r="1.5" fill="#f2c037"/>
+    <circle cx="12.5" cy="78" r="5.8" fill="none" stroke="#2b1f1a" stroke-width="1.8"/>
+  </g>
+  <!-- Toit en forme de casque : calotte, bord et nasal -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c2"><path d="M5.5 60 C5.5 40.6 19 33 32 33 C45 33 58.5 40.6 58.5 60 A26.5 7 0 0 1 5.5 60 Z"/></clipPath>
+    <g clip-path="url(#c2)">
+      <path d="M5.5 60 C5.5 40.6 19 33 32 33 C45 33 58.5 40.6 58.5 60 A26.5 7 0 0 1 5.5 60 Z" fill="#b5783f"/>
+      <path d="M36 31 C46 41 47 52 45 68 L62 68 L62 31 Z" fill="#8a5530"/>
+      <path d="M4.5 63 C4.5 40.6 19 33 31 32 C22 38 12.5 46.5 11.5 66 Z" fill="#d9a25f"/>
+      <path d="M11.3 64.8 C11.3 46.5 20.3 36 32 33" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M18.8 66.2 C18.8 46.5 24.5 36 32 33" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M45.2 66.2 C45.2 46.5 39.5 36 32 33" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M52.7 64.8 C52.7 46.5 43.7 36 32 33" fill="none" stroke="#5a3420" stroke-width="1"/>
+      <path d="M14.5 51.9 L14.2 55.9 M23.5 46.5 L22.8 51.5 M50 51.9 L50.4 55.9" fill="none" stroke="#5a3420" stroke-width="1"/>
+    </g>
+    <path d="M5.5 60 C5.5 40.6 19 33 32 33 C45 33 58.5 40.6 58.5 60 A26.5 7 0 0 1 5.5 60 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <clipPath id="c3"><path d="M3.5 59 A28.5 7 0 0 0 60.5 59 L60.5 63 A28.5 7 0 0 1 3.5 63 Z"/></clipPath>
+    <g clip-path="url(#c3)">
+      <path d="M3.5 59 A28.5 7 0 0 0 60.5 59 L60.5 63 A28.5 7 0 0 1 3.5 63 Z" fill="#6b655e"/>
+      <path d="M45 58 L62 58 L62 72 L45 72 Z" fill="#46423e"/>
+      <path d="M4.5 60.4 A28.5 7 0 0 0 30 67" fill="none" stroke="#c2baad" stroke-width="1.4"/>
+    </g>
+    <circle cx="8" cy="65" r="1.1" fill="#c2baad"/>
+    <circle cx="15" cy="66.8" r="1.1" fill="#c2baad"/>
+    <circle cx="49" cy="66.8" r="1.1" fill="#c2baad"/>
+    <circle cx="56" cy="65" r="1.1" fill="#c2baad"/>
+    <path d="M3.5 59 A28.5 7 0 0 0 60.5 59 L60.5 63 A28.5 7 0 0 1 3.5 63 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M29 33.5 L35 33.5 L35.6 69 L32 74 L28.4 69 Z" fill="#6b655e"/>
+    <path d="M33 33.5 L35 33.5 L35.6 69 L32 74 Z" fill="#46423e"/>
+    <path d="M30.3 36 L30 68" fill="none" stroke="#c2baad" stroke-width="1.3"/>
+    <path d="M29 33.5 L35 33.5 L35.6 69 L32 74 L28.4 69 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+  <!-- Bouton de faîte -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="32" cy="32" r="3" fill="#958d82" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="31" cy="31" r="1" fill="#c2baad"/>
+  </g>
+</svg>

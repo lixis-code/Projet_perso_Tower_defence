@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+  <title>Tour d'archer, niveau 3 : parapet avant seul, à poser devant les archers</title>
+  <!-- Parapet avant crénelé, ceinture d'or et mâchicoulis -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <clipPath id="c3"><path d="M5 19.5 A27 8 0 0 0 11 24.5 L11 29 A27 8 0 0 0 17 30.7 L17 26.2 A27 8 0 0 0 25 27.2 L25 31.7 A27 8 0 0 0 28 31.9 L28 27.4 A27 8 0 0 0 36 27.4 L36 31.9 A27 8 0 0 0 39 31.7 L39 27.2 A27 8 0 0 0 47 26.2 L47 30.7 A27 8 0 0 0 53 29 L53 24.5 A27 8 0 0 0 59 19.5 L59 24 L59 40 A27 8 0 0 1 5 40 Z"/></clipPath>
+    <g clip-path="url(#c3)">
+      <path d="M5 19.5 A27 8 0 0 0 11 24.5 L11 29 A27 8 0 0 0 17 30.7 L17 26.2 A27 8 0 0 0 25 27.2 L25 31.7 A27 8 0 0 0 28 31.9 L28 27.4 A27 8 0 0 0 36 27.4 L36 31.9 A27 8 0 0 0 39 31.7 L39 27.2 A27 8 0 0 0 47 26.2 L47 30.7 A27 8 0 0 0 53 29 L53 24.5 A27 8 0 0 0 59 19.5 L59 24 L59 40 A27 8 0 0 1 5 40 Z" fill="#aba7a0"/>
+      <path d="M0 0 L10.5 0 L10.5 96 L0 96 Z" fill="#d3cec4"/>
+      <path d="M44 0 L64 0 L64 96 L44 96 Z" fill="#85827f"/>
+      <path d="M5 29.5 A27 8 0 0 0 59 29.5" fill="none" stroke="#5d5a5e" stroke-width="1"/>
+      <path d="M11 29.5 L11 34.5" fill="none" stroke="#5d5a5e" stroke-width="1"/>
+      <path d="M21 31.8 L21 36.8" fill="none" stroke="#5d5a5e" stroke-width="1"/>
+      <path d="M43 31.8 L43 36.8" fill="none" stroke="#5d5a5e" stroke-width="1"/>
+      <path d="M53 29.5 L53 34.5" fill="none" stroke="#5d5a5e" stroke-width="1"/>
+      <path d="M18 27.3 L24 28.1 L24 29.6 L18 28.8 Z" fill="#d3cec4"/>
+      <path d="M29 28.5 L35 28.5 L35 30 L29 30 Z" fill="#d3cec4"/>
+      <path d="M40 28.1 L46 27.3 L46 28.8 L40 29.6 Z" fill="#d3cec4"/>
+      <path d="M5 30 A27 8 0 0 0 59 30 L59 33 A27 8 0 0 1 5 33 Z" fill="#f2c037"/>
+      <path d="M5 30.5 A27 8 0 0 0 59 30.5" fill="none" stroke="#ffe58a" stroke-width="1"/>
+      <path d="M5 30 A27 8 0 0 0 59 30 M5 33 A27 8 0 0 0 59 33" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+      <path d="M7.5 45.4 L7.5 41.4 Q9.5 38.9 11.5 41.4 L11.5 45.4 Z" fill="#5d5a5e"/>
+      <path d="M14 47.4 L14 43.4 Q16 40.9 18 43.4 L18 47.4 Z" fill="#5d5a5e"/>
+      <path d="M20 48.4 L20 44.4 Q22 41.9 24 44.4 L24 48.4 Z" fill="#5d5a5e"/>
+      <path d="M40 48.4 L40 44.4 Q42 41.9 44 44.4 L44 48.4 Z" fill="#5d5a5e"/>
+      <path d="M46 47.4 L46 43.4 Q48 40.9 50 43.4 L50 47.4 Z" fill="#5d5a5e"/>
+      <path d="M52.5 45.4 L52.5 41.4 Q54.5 38.9 56.5 41.4 L56.5 45.4 Z" fill="#5d5a5e"/>
+    </g>
+    <path d="M5 19.5 A27 8 0 0 0 11 24.5 L11 29 A27 8 0 0 0 17 30.7 L17 26.2 A27 8 0 0 0 25 27.2 L25 31.7 A27 8 0 0 0 28 31.9 L28 27.4 A27 8 0 0 0 36 27.4 L36 31.9 A27 8 0 0 0 39 31.7 L39 27.2 A27 8 0 0 0 47 26.2 L47 30.7 A27 8 0 0 0 53 29 L53 24.5 A27 8 0 0 0 59 19.5 L59 24 L59 40 A27 8 0 0 1 5 40 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+  <!-- Symbole : bouclier bleu frappé d'un arc bandé et de sa flèche -->
+  <g transform="translate(32 41.5)" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="0" cy="0" r="8" fill="#2f5fb3"/>
+    <path d="M5.5 -5.8 A8 8 0 0 1 0 8 A8 8 0 0 0 5.5 -5.8 Z" fill="#1f3f7a"/>
+    <circle cx="0" cy="0" r="8.4" fill="none" stroke="#f2c037" stroke-width="2.6"/>
+    <path d="M-3.5 -6 L-3.5 6" fill="none" stroke="#f5efdc" stroke-width="1"/>
+    <path d="M-3.5 -6 Q6 0 -3.5 6" fill="none" stroke="#2b1f1a" stroke-width="3.5"/>
+    <path d="M-3.5 -6 Q6 0 -3.5 6" fill="none" stroke="#d9a25f" stroke-width="1.8"/>
+    <path d="M-6 0 L4 0" fill="none" stroke="#f5efdc" stroke-width="1.5"/>
+    <path d="M7.5 0 L3.5 -2.5 L3.5 2.5 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+</svg>

@@ -2,11 +2,14 @@
 # L'écran de référence fait 1280x720 unités ; 1 case de placement = 64 unités.
 # L'outil produit le PNG au double (2 pixels par unité).
 # Format : dossier  taille [taille ...]   (le dossier est celui sous art/svg/)
+# Planche d'animation : taille d'une case, puis « *colonnesxlignes ». 48x48*6x2 = 6 images par
+# action, 2 actions, soit un fichier de 288x96. Voir « Animations » dans art/STYLE.md.
 
-tours        64x96  32x32
-monstres     32x32  48x48  64x64  128x128
+tours        64x96  32x32  64x96*6x1
+monstres     32x32  48x48  64x64  128x128  48x48*6x2  64x64*6x2  96x96*6x2
+unites       48x48*6x2
 heros        64x64  128x128
 cartes       64x64  128x128  192x128  1280x720
-projectiles  16x16  32x32
-effets       32x32  64x64
+projectiles  16x16  32x32  32x32*6x1
+effets       32x32  64x64  64x64*6x1
 interface    48x48  64x64  96x96  128x128

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <title>Boulet de mortier en fer</title>
+  <!-- Idée : bille de fonte lourde ; gris moyen pour ne pas se fondre dans son contour. -->
+  <defs>
+    <clipPath id="c-boulet"><circle cx="8" cy="8" r="5.6"/></clipPath>
+  </defs>
+  <circle cx="8" cy="8" r="5.6" fill="#46423e"/>
+  <g clip-path="url(#c-boulet)">
+    <circle cx="7" cy="7" r="5" fill="#6b655e"/>
+    <!-- couture de fonderie -->
+    <path d="M9.6,2 Q12,8 9.6,14" fill="none" stroke="#2e2b29" stroke-width="1"/>
+    <circle cx="6.2" cy="6.2" r="2.1" fill="#c2baad"/>
+  </g>
+  <circle cx="8" cy="8" r="5.6" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+</svg>

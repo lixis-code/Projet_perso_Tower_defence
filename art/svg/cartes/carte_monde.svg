@@ -1,0 +1,497 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>Carte du monde du royaume sur parchemin sépia : mer à l'ouest, prairie et château au sud-ouest, marais au centre, crypte au nord, neiges au nord-est, lande volcanique à l'est</title>
+  <!-- Idée : le relevé d'arpenteur du royaume, une seule rivière née des neiges du nord-est
+       qui traverse le marais et se jette dans la mer de l'ouest, reliant toutes les régions
+       du jeu par des chemins pointillés. Géographie propre au jeu (charte « Univers »),
+       aucune côte, aucun lieu, aucun emblème repris d'une carte existante ; pas de texte. -->
+
+  <defs>
+    <!-- Montagne en chevron : face éclairée claire, face droite hachurée -->
+    <g id="mont">
+      <path fill="#cfae78" d="M-32,0 C-24,-12 -14,-30 -4,-42 C-1,-45 2,-45 4,-42 C14,-28 24,-12 32,0 Z"/>
+      <path fill="#a07d4f" opacity="0.6" d="M0,-44 C2,-45 3,-44 4,-42 C14,-28 24,-12 32,0 L6,0 C8,-12 4,-28 0,-44 Z"/>
+      <g fill="none" stroke="#2b1f1a" stroke-opacity="0.5" stroke-width="1" stroke-linecap="round">
+        <path d="M0,-44 C4,-28 8,-12 6,0"/>
+        <path d="M10,-4 L19,-13 M15,-3 L23,-11 M9,-12 L16,-20 M7,-21 L12,-27 M21,-3 L26,-8"/>
+      </g>
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M-32,0 C-24,-12 -14,-30 -4,-42 C-1,-45 2,-45 4,-42 C14,-28 24,-12 32,0"/>
+    </g>
+    <!-- Calotte de neige posée sur une montagne -->
+    <g id="neige">
+      <path fill="#ecd7a6" d="M-4,-42 C-1,-45 2,-45 4,-42 L12,-31 L7,-28 L3,-32 L-1,-26 L-5,-31 L-12,-29 Z"/>
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.55" stroke-width="1" stroke-linejoin="round" d="M12,-31 L7,-28 L3,-32 L-1,-26 L-5,-31 L-12,-29"/>
+    </g>
+    <!-- Arbre en bosse, pour les forêts serrées -->
+    <g id="arbre">
+      <path fill="#a07d4f" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1.5" stroke-linejoin="round" d="M-8,-2 C-11,-4 -10,-10 -6,-11 C-6,-16 1,-18 3,-14 C7,-15 10,-11 8,-7 C11,-5 9,0 5,-1 C2,1 -4,1 -8,-2 Z"/>
+      <path fill="#6e5233" opacity="0.45" d="M8,-7 C10,-5 9,-1 5,-1 C2,0 -3,0 -7,-2 C-2,-2 3,-3 8,-7 Z"/>
+      <ellipse fill="#ecd7a6" opacity="0.5" cx="-3" cy="-11" rx="2.5" ry="1.6"/>
+    </g>
+    <!-- Sapin enneigé -->
+    <g id="sapin">
+      <path fill="#a07d4f" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1.5" stroke-linejoin="round" d="M0,-18 L5,-11 L3,-11 L8,-4 L5,-4 L10,2 L-10,2 L-5,-4 L-8,-4 L-3,-11 L-5,-11 Z"/>
+      <path fill="#ecd7a6" d="M0,-16 L3,-12 L-3,-12 Z M-6,-4 L-2,-6 L2,-4 L6,-4 L4,-6 L-4,-6 Z"/>
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round" d="M0,2 L0,5"/>
+    </g>
+    <!-- Arbre mort (marais, crypte) -->
+    <g id="arbre_mort">
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M0,0 L0,-12 M0,-6 L-5,-11 L-7,-11 M0,-9 L4,-14 M2,-11 L5,-11"/>
+    </g>
+    <!-- Maison miniature -->
+    <g id="maison">
+      <g stroke="#2b1f1a" stroke-opacity="0.75" stroke-width="1.2" stroke-linejoin="round">
+        <rect fill="#ecd7a6" x="-5" y="-7" width="10" height="7"/>
+        <path fill="#a07d4f" d="M-7,-6 L0,-13 L7,-6 Z"/>
+      </g>
+      <rect fill="#6e5233" x="-1" y="-4" width="2.5" height="4"/>
+    </g>
+    <!-- Champ cultivé en hachures parallèles -->
+    <g id="champ">
+      <polygon fill="#ecd7a6" opacity="0.55" points="-20,-8 16,-10 20,8 -16,10"/>
+      <g fill="none" stroke="#6e5233" stroke-opacity="0.6" stroke-width="1" stroke-linecap="round">
+        <polygon points="-20,-8 16,-10 20,8 -16,10"/>
+        <path d="M-18,-3 L17,-5 M-17,2 L18,0 M-16,6 L19,4"/>
+      </g>
+    </g>
+    <!-- Colline basse -->
+    <g id="colline">
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round" d="M-14,0 C-9,-9 9,-9 14,0 M5,-3 L8,-1 M8,-5 L11,-2"/>
+    </g>
+    <!-- Vague en petits arcs -->
+    <g id="vague">
+      <path fill="none" stroke="#6e5233" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round" d="M-8,0 Q-4,-4 0,0 Q4,-4 8,0"/>
+    </g>
+    <!-- Roseaux du marais -->
+    <g id="roseau">
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.6" stroke-width="1" stroke-linecap="round" d="M0,0 L-3,-6 M0,0 L0,-8 M0,0 L3,-6"/>
+      <ellipse fill="#6e5233" cx="0" cy="-8" rx="1" ry="2"/>
+    </g>
+    <!-- Mare du marais -->
+    <g id="mare">
+      <ellipse fill="#a07d4f" opacity="0.7" stroke="#2b1f1a" stroke-opacity="0.5" stroke-width="1" cx="0" cy="0" rx="11" ry="4"/>
+      <path fill="none" stroke="#6e5233" stroke-width="1" stroke-linecap="round" d="M-5,0 L3,0"/>
+    </g>
+    <!-- Tiret de terrain marécageux -->
+    <g id="tiret">
+      <path fill="none" stroke="#6e5233" stroke-opacity="0.6" stroke-width="1" stroke-linecap="round" d="M0,0 L9,0 M3,3 L8,3"/>
+    </g>
+    <!-- Pierre tombale et croix -->
+    <g id="tombe">
+      <path fill="#ecd7a6" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1" d="M-3,0 L-3,-5 C-3,-8 3,-8 3,-5 L3,0 Z"/>
+    </g>
+    <g id="croix">
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round" d="M0,0 L0,-8 M-3,-5.5 L3,-5.5"/>
+    </g>
+    <!-- Ruine : pan de mur et colonne brisée -->
+    <g id="ruine">
+      <g fill="#ecd7a6" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1.2" stroke-linejoin="round">
+        <path d="M-10,0 L-10,-8 L-7,-10 L-6,-6 L-3,-7 L-3,0 Z"/>
+        <path d="M3,0 L3,-11 L6,-9 L7,0 Z"/>
+      </g>
+      <g fill="#a07d4f">
+        <circle cx="10" cy="-1" r="1.5"/>
+        <circle cx="0" cy="-1" r="1.2"/>
+      </g>
+    </g>
+    <!-- Rocher -->
+    <g id="rocher">
+      <path fill="#a07d4f" stroke="#2b1f1a" stroke-opacity="0.7" stroke-width="1.2" stroke-linejoin="round" d="M-6,0 C-7,-4 -3,-7 0,-6 C4,-7 7,-3 6,0 Z"/>
+    </g>
+    <!-- Fissure de la lande -->
+    <g id="fissure">
+      <path fill="none" stroke="#6e5233" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M0,0 L6,4 L4,9 L10,14 L8,20 M6,4 L11,3"/>
+    </g>
+    <!-- Pont de planches -->
+    <g id="pont">
+      <rect fill="#ecd7a6" stroke="#2b1f1a" stroke-opacity="0.8" stroke-width="1.2" x="-10" y="-4" width="20" height="8"/>
+      <path fill="none" stroke="#2b1f1a" stroke-opacity="0.6" stroke-width="1" d="M-4,-4 L-4,4 M2,-4 L2,4"/>
+    </g>
+  </defs>
+
+  <!-- Fond de parchemin -->
+  <rect fill="#cfae78" x="0" y="0" width="1280" height="720"/>
+  <!-- Taches et usure du papier -->
+  <g fill="#ecd7a6" opacity="0.15">
+    <ellipse cx="640" cy="560" rx="200" ry="60"/>
+    <ellipse cx="420" cy="330" rx="120" ry="45"/>
+    <ellipse cx="860" cy="470" rx="90" ry="30"/>
+  </g>
+  <g fill="#a07d4f" opacity="0.15">
+    <ellipse cx="900" cy="640" rx="90" ry="28"/>
+    <ellipse cx="720" cy="140" rx="70" ry="22"/>
+    <ellipse cx="300" cy="650" rx="60" ry="20"/>
+  </g>
+
+  <!-- Teintes des régions -->
+  <g fill="#ecd7a6" opacity="0.55">
+    <path d="M820,140 C850,100 950,100 1040,105 C1120,100 1220,110 1260,140 C1275,200 1270,300 1250,335 C1200,355 1100,350 1020,345 C950,345 880,330 850,300 C820,270 800,190 820,140 Z"/>
+  </g>
+  <g fill="#a07d4f" opacity="0.45">
+    <path d="M960,380 C1000,350 1080,360 1140,350 C1200,345 1260,370 1265,420 C1270,480 1265,560 1230,600 C1180,630 1060,620 1000,600 C950,580 930,520 945,470 C950,430 940,400 960,380 Z"/>
+  </g>
+  <g fill="#a07d4f" opacity="0.3">
+    <path d="M560,360 C590,335 650,340 700,345 C750,340 790,360 780,400 C770,440 720,450 680,445 C640,455 580,450 560,425 C540,405 540,380 560,360 Z"/>
+  </g>
+
+  <!-- Mer de l'ouest : plus sombre, côte à l'encre doublée de lignes d'eau -->
+  <g fill="#a07d4f" opacity="0.7">
+    <path d="M0,0 L470,0 C450,40 400,60 380,95 C360,130 300,130 270,165 C240,200 260,240 220,270 C180,300 150,290 130,330 C110,370 120,410 80,440 C50,465 20,470 0,480 Z"/>
+  </g>
+  <g fill="none" stroke="#6e5233" stroke-width="1" stroke-linecap="round">
+    <path opacity="0.6" transform="translate(-9,5)" d="M470,0 C450,40 400,60 380,95 C360,130 300,130 270,165 C240,200 260,240 220,270 C180,300 150,290 130,330 C110,370 120,410 80,440 C50,465 20,470 0,480"/>
+    <path opacity="0.35" transform="translate(-19,10)" d="M470,0 C450,40 400,60 380,95 C360,130 300,130 270,165 C240,200 260,240 220,270 C180,300 150,290 130,330 C110,370 120,410 80,440 C50,465 20,470 0,480"/>
+  </g>
+  <g fill="none" stroke="#2b1f1a" stroke-opacity="0.75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M470,0 C450,40 400,60 380,95 C360,130 300,130 270,165 C240,200 260,240 220,270 C180,300 150,290 130,330 C110,370 120,410 80,440 C50,465 20,470 0,480"/>
+  </g>
+  <!-- Îlot aux ruines -->
+  <g stroke="#2b1f1a" stroke-opacity="0.75" stroke-width="2" stroke-linejoin="round">
+    <path fill="#cfae78" d="M95,160 C92,140 115,128 135,132 C158,130 172,145 168,160 C165,175 140,180 120,177 C104,176 97,170 95,160 Z"/>
+  </g>
+  <use href="#ruine" transform="translate(132,166)"/>
+  <!-- Vagues -->
+  <use href="#vague" transform="translate(40,60)"/>
+  <use href="#vague" transform="translate(170,40)"/>
+  <use href="#vague" transform="translate(300,50)"/>
+  <use href="#vague" transform="translate(400,25)"/>
+  <use href="#vague" transform="translate(250,105)"/>
+  <use href="#vague" transform="translate(50,205)"/>
+  <use href="#vague" transform="translate(195,225)"/>
+  <use href="#vague" transform="translate(30,320)"/>
+  <use href="#vague" transform="translate(95,280)"/>
+  <use href="#vague" transform="translate(40,420)"/>
+  <use href="#vague" transform="translate(215,140)"/>
+  <use href="#vague" transform="translate(60,110)"/>
+
+  <!-- Rivière : née entre les sommets enneigés, traverse le marais, se jette dans la mer -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#2b1f1a" stroke-opacity="0.6" stroke-width="10" d="M905,250 C880,280 840,290 800,305 C760,320 740,350 700,370 C660,390 620,400 580,385 C540,370 520,350 480,350 C440,350 420,380 380,370 C340,360 330,320 290,315 C250,310 230,300 190,292"/>
+    <path stroke="#a07d4f" stroke-width="7" d="M905,250 C880,280 840,290 800,305 C760,320 740,350 700,370 C660,390 620,400 580,385 C540,370 520,350 480,350 C440,350 420,380 380,370 C340,360 330,320 290,315 C250,310 230,300 190,292"/>
+    <path stroke="#ecd7a6" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="6 10" d="M905,250 C880,280 840,290 800,305 C760,320 740,350 700,370 C660,390 620,400 580,385 C540,370 520,350 480,350 C440,350 420,380 380,370 C340,360 330,320 290,315 C250,310 230,300 190,292"/>
+  </g>
+
+  <!-- Chemins en pointillés reliant les régions -->
+  <g fill="none" stroke="#6e5233" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 7">
+    <path d="M365,478 C400,450 450,410 470,375 C478,362 480,355 480,350 C482,320 440,280 395,258"/>
+    <path d="M440,410 C520,430 600,470 680,470 C760,470 820,440 880,450 C940,460 980,470 1040,480"/>
+    <path d="M680,470 C670,440 648,415 640,391 C632,365 612,300 608,248"/>
+    <path d="M630,215 C700,235 790,280 858,283 C905,286 940,300 968,304"/>
+  </g>
+  <!-- Ponts sur la rivière -->
+  <use href="#pont" transform="translate(480,350) rotate(85)"/>
+  <use href="#pont" transform="translate(640,391) rotate(-70)"/>
+  <use href="#pont" transform="translate(858,283) rotate(5)"/>
+
+  <!-- Montagnes du nord, derrière la crypte -->
+  <use href="#mont" transform="translate(585,105) scale(0.8)"/>
+  <use href="#mont" transform="translate(700,105) scale(0.8)"/>
+  <use href="#mont" transform="translate(640,115) scale(0.9)"/>
+  <use href="#mont" transform="translate(530,122) scale(0.7)"/>
+  <use href="#mont" transform="translate(755,125) scale(0.75)"/>
+  <use href="#mont" transform="translate(680,150) scale(0.7)"/>
+  <use href="#mont" transform="translate(560,152) scale(0.65)"/>
+
+  <!-- Neiges du nord-est : sommets enneigés -->
+  <use href="#mont" transform="translate(905,140) scale(0.85)"/>
+  <use href="#neige" transform="translate(905,140) scale(0.85)"/>
+  <use href="#mont" transform="translate(1015,150) scale(0.85)"/>
+  <use href="#neige" transform="translate(1015,150) scale(0.85)"/>
+  <use href="#mont" transform="translate(850,162) scale(0.9)"/>
+  <use href="#neige" transform="translate(850,162) scale(0.9)"/>
+  <use href="#mont" transform="translate(960,168) scale(1)"/>
+  <use href="#neige" transform="translate(960,168) scale(1)"/>
+  <use href="#mont" transform="translate(1070,178) scale(0.9)"/>
+  <use href="#neige" transform="translate(1070,178) scale(0.9)"/>
+  <use href="#mont" transform="translate(1175,182) scale(0.9)"/>
+  <use href="#neige" transform="translate(1175,182) scale(0.9)"/>
+  <use href="#mont" transform="translate(1120,205) scale(1)"/>
+  <use href="#neige" transform="translate(1120,205) scale(1)"/>
+  <use href="#mont" transform="translate(880,218) scale(1)"/>
+  <use href="#neige" transform="translate(880,218) scale(1)"/>
+  <use href="#mont" transform="translate(1000,218) scale(1.05)"/>
+  <use href="#neige" transform="translate(1000,218) scale(1.05)"/>
+  <use href="#mont" transform="translate(1222,218) scale(0.85)"/>
+  <use href="#neige" transform="translate(1222,218) scale(0.85)"/>
+  <use href="#mont" transform="translate(942,230) scale(0.85)"/>
+  <use href="#neige" transform="translate(942,230) scale(0.85)"/>
+  <use href="#mont" transform="translate(1060,240) scale(1)"/>
+  <use href="#neige" transform="translate(1060,240) scale(1)"/>
+  <use href="#mont" transform="translate(1160,255) scale(1)"/>
+  <use href="#neige" transform="translate(1160,255) scale(1)"/>
+  <!-- Sapins et hameau des neiges -->
+  <use href="#sapin" transform="translate(1105,272)"/>
+  <use href="#sapin" transform="translate(1210,280)"/>
+  <use href="#sapin" transform="translate(1230,296)"/>
+  <use href="#sapin" transform="translate(920,300)"/>
+  <use href="#sapin" transform="translate(1030,288)"/>
+  <use href="#sapin" transform="translate(1048,298)"/>
+  <use href="#sapin" transform="translate(1120,300)"/>
+  <use href="#sapin" transform="translate(1138,290)"/>
+  <use href="#sapin" transform="translate(1190,306)"/>
+  <use href="#sapin" transform="translate(905,322)"/>
+  <use href="#sapin" transform="translate(1010,322)"/>
+  <use href="#sapin" transform="translate(1030,332)"/>
+  <use href="#sapin" transform="translate(1062,326)"/>
+  <use href="#sapin" transform="translate(1160,326)"/>
+  <use href="#maison" transform="translate(968,304)"/>
+  <use href="#maison" transform="translate(986,310)"/>
+  <use href="#maison" transform="translate(974,322)"/>
+
+  <!-- Crypte des squelettes : mausolée, tombes, arbres morts -->
+  <use href="#arbre_mort" transform="translate(555,192)"/>
+  <use href="#arbre_mort" transform="translate(668,192)"/>
+  <g transform="translate(610,226) scale(1.3)">
+    <g stroke="#2b1f1a" stroke-opacity="0.8" stroke-width="1.3" stroke-linejoin="round">
+      <rect fill="#ecd7a6" x="-14" y="-14" width="28" height="14"/>
+      <path fill="#a07d4f" d="M-17,-14 L0,-25 L17,-14 Z"/>
+      <path fill="#6e5233" d="M-4,0 L-4,-7 C-4,-11 4,-11 4,-7 L4,0 Z"/>
+    </g>
+    <rect fill="#a07d4f" opacity="0.6" x="8" y="-13" width="5" height="12"/>
+    <path fill="none" stroke="#2b1f1a" stroke-opacity="0.6" stroke-width="1" d="M-9,-13 L-9,0 M9,-13 L9,0 M-6,-18 L0,-21 L6,-18"/>
+  </g>
+  <use href="#arbre_mort" transform="translate(545,220)"/>
+  <use href="#arbre_mort" transform="translate(682,224)"/>
+  <use href="#croix" transform="translate(566,240)"/>
+  <use href="#tombe" transform="translate(580,236)"/>
+  <use href="#tombe" transform="translate(642,236)"/>
+  <use href="#croix" transform="translate(656,240)"/>
+  <use href="#tombe" transform="translate(590,250)"/>
+  <use href="#croix" transform="translate(630,252)"/>
+  <use href="#tombe" transform="translate(664,254)"/>
+
+  <!-- Forêt de la côte nord-ouest et village de pêcheurs -->
+  <use href="#arbre" transform="translate(410,150)"/>
+  <use href="#arbre" transform="translate(426,150)"/>
+  <use href="#arbre" transform="translate(442,150)"/>
+  <use href="#arbre" transform="translate(400,161)"/>
+  <use href="#arbre" transform="translate(418,161)"/>
+  <use href="#arbre" transform="translate(434,161)"/>
+  <use href="#arbre" transform="translate(450,161)"/>
+  <use href="#arbre" transform="translate(466,161)"/>
+  <use href="#arbre" transform="translate(393,172)"/>
+  <use href="#arbre" transform="translate(409,172)"/>
+  <use href="#arbre" transform="translate(425,172)"/>
+  <use href="#arbre" transform="translate(441,172)"/>
+  <use href="#arbre" transform="translate(458,172)"/>
+  <use href="#arbre" transform="translate(474,172)"/>
+  <use href="#arbre" transform="translate(402,183)"/>
+  <use href="#arbre" transform="translate(418,183)"/>
+  <use href="#arbre" transform="translate(434,183)"/>
+  <use href="#arbre" transform="translate(450,183)"/>
+  <use href="#arbre" transform="translate(466,183)"/>
+  <use href="#arbre" transform="translate(412,194)"/>
+  <use href="#arbre" transform="translate(428,194)"/>
+  <use href="#arbre" transform="translate(444,194)"/>
+  <use href="#maison" transform="translate(372,246)"/>
+  <use href="#maison" transform="translate(388,252)"/>
+  <use href="#maison" transform="translate(362,260)"/>
+  <use href="#maison" transform="translate(380,265)"/>
+
+  <!-- Marais des créatures : tirets, mares, roseaux, arbres morts -->
+  <use href="#tiret" transform="translate(570,395)"/>
+  <use href="#tiret" transform="translate(610,425)"/>
+  <use href="#tiret" transform="translate(660,350)"/>
+  <use href="#tiret" transform="translate(725,410)"/>
+  <use href="#tiret" transform="translate(745,365)"/>
+  <use href="#tiret" transform="translate(690,435)"/>
+  <use href="#tiret" transform="translate(585,360)"/>
+  <use href="#mare" transform="translate(588,425)"/>
+  <use href="#mare" transform="translate(712,428) scale(1.2)"/>
+  <use href="#mare" transform="translate(752,395)"/>
+  <use href="#roseau" transform="translate(570,412)"/>
+  <use href="#roseau" transform="translate(602,414)"/>
+  <use href="#roseau" transform="translate(624,438)"/>
+  <use href="#roseau" transform="translate(697,414)"/>
+  <use href="#roseau" transform="translate(728,444)"/>
+  <use href="#roseau" transform="translate(766,416)"/>
+  <use href="#roseau" transform="translate(690,356)"/>
+  <use href="#roseau" transform="translate(655,362)"/>
+  <use href="#roseau" transform="translate(575,378)"/>
+  <use href="#roseau" transform="translate(735,356)"/>
+  <use href="#arbre_mort" transform="translate(612,368)"/>
+  <use href="#arbre_mort" transform="translate(760,380)"/>
+  <use href="#arbre_mort" transform="translate(570,446)"/>
+
+  <!-- Forêt entre le marais et la lande, ruines à sa lisière -->
+  <use href="#arbre" transform="translate(790,372)"/>
+  <use href="#arbre" transform="translate(806,372)"/>
+  <use href="#arbre" transform="translate(822,372)"/>
+  <use href="#arbre" transform="translate(776,383)"/>
+  <use href="#arbre" transform="translate(792,383)"/>
+  <use href="#arbre" transform="translate(808,383)"/>
+  <use href="#arbre" transform="translate(824,383)"/>
+  <use href="#arbre" transform="translate(840,383)"/>
+  <use href="#arbre" transform="translate(770,394)"/>
+  <use href="#arbre" transform="translate(786,394)"/>
+  <use href="#arbre" transform="translate(802,394)"/>
+  <use href="#arbre" transform="translate(818,394)"/>
+  <use href="#arbre" transform="translate(834,394)"/>
+  <use href="#arbre" transform="translate(850,394)"/>
+  <use href="#arbre" transform="translate(778,405)"/>
+  <use href="#arbre" transform="translate(794,405)"/>
+  <use href="#arbre" transform="translate(810,405)"/>
+  <use href="#arbre" transform="translate(826,405)"/>
+  <use href="#arbre" transform="translate(842,405)"/>
+  <use href="#arbre" transform="translate(790,416)"/>
+  <use href="#arbre" transform="translate(806,416)"/>
+  <use href="#arbre" transform="translate(822,416)"/>
+  <use href="#ruine" transform="translate(895,420)"/>
+
+  <!-- Lande volcanique de l'est : collines sombres, fissures, rochers, volcan -->
+  <use href="#mont" transform="translate(1000,432) scale(0.55)"/>
+  <use href="#mont" transform="translate(1228,448) scale(0.55)"/>
+  <use href="#fissure" transform="translate(985,455)"/>
+  <use href="#fissure" transform="translate(1215,470)"/>
+  <use href="#fissure" transform="translate(1040,535)"/>
+  <use href="#fissure" transform="translate(1175,540)"/>
+  <g transform="translate(1115,495)">
+    <!-- fumée -->
+    <g fill="#cfae78" stroke="#2b1f1a" stroke-opacity="0.5" stroke-width="1.5">
+      <circle cx="-2" cy="-108" r="11"/>
+      <circle cx="8" cy="-94" r="9"/>
+      <circle cx="-4" cy="-83" r="7"/>
+    </g>
+    <!-- cône -->
+    <path fill="#a07d4f" d="M-70,0 C-50,-20 -35,-50 -18,-72 L18,-72 C35,-50 50,-20 70,0 Z"/>
+    <path fill="#6e5233" opacity="0.4" d="M18,-72 C35,-50 50,-20 70,0 L20,0 C26,-25 24,-50 18,-72 Z"/>
+    <!-- coulées et hachures -->
+    <g fill="none" stroke="#6e5233" stroke-width="3" stroke-linecap="round">
+      <path d="M-6,-68 C-10,-55 -4,-45 -12,-30 C-16,-20 -10,-10 -14,-2"/>
+      <path d="M8,-68 C12,-52 6,-42 14,-26"/>
+    </g>
+    <g fill="none" stroke="#2b1f1a" stroke-opacity="0.5" stroke-width="1" stroke-linecap="round">
+      <path d="M30,-6 L44,-18 M38,-5 L52,-16 M26,-20 L36,-30 M24,-36 L31,-44 M50,-4 L58,-10"/>
+    </g>
+    <path fill="none" stroke="#2b1f1a" stroke-opacity="0.75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M-70,0 C-50,-20 -35,-50 -18,-72 L18,-72 C35,-50 50,-20 70,0"/>
+    <ellipse fill="#6e5233" stroke="#2b1f1a" stroke-opacity="0.75" stroke-width="1.5" cx="0" cy="-72" rx="18" ry="5"/>
+  </g>
+  <use href="#mont" transform="translate(1005,548) scale(0.55)"/>
+  <use href="#mont" transform="translate(1198,552) scale(0.55)"/>
+  <use href="#rocher" transform="translate(1060,505)"/>
+  <use href="#rocher" transform="translate(1165,505)"/>
+  <use href="#rocher" transform="translate(975,505)"/>
+  <use href="#rocher" transform="translate(1240,520)"/>
+  <use href="#rocher" transform="translate(1110,560)"/>
+
+  <!-- Prairie du royaume : champs, collines, villages, bosquet -->
+  <use href="#colline" transform="translate(178,405)"/>
+  <use href="#colline" transform="translate(510,495)"/>
+  <use href="#colline" transform="translate(300,595)"/>
+  <use href="#colline" transform="translate(330,570)"/>
+  <use href="#champ" transform="translate(232,430) rotate(-6)"/>
+  <use href="#champ" transform="translate(278,424) rotate(-4)"/>
+  <use href="#champ" transform="translate(262,458) rotate(3)"/>
+  <use href="#champ" transform="translate(420,540) rotate(-4)"/>
+  <use href="#champ" transform="translate(465,534) rotate(6)"/>
+  <use href="#champ" transform="translate(445,568) rotate(-2)"/>
+  <use href="#maison" transform="translate(200,472)"/>
+  <use href="#maison" transform="translate(215,478)"/>
+  <use href="#maison" transform="translate(205,490)"/>
+  <use href="#maison" transform="translate(402,600)"/>
+  <use href="#maison" transform="translate(418,604)"/>
+  <use href="#maison" transform="translate(410,616)"/>
+  <use href="#ruine" transform="translate(310,385)"/>
+  <!-- bosquet ouest -->
+  <use href="#arbre" transform="translate(175,505)"/>
+  <use href="#arbre" transform="translate(191,505)"/>
+  <use href="#arbre" transform="translate(207,505)"/>
+  <use href="#arbre" transform="translate(166,516)"/>
+  <use href="#arbre" transform="translate(182,516)"/>
+  <use href="#arbre" transform="translate(198,516)"/>
+  <use href="#arbre" transform="translate(214,516)"/>
+  <use href="#arbre" transform="translate(160,527)"/>
+  <use href="#arbre" transform="translate(176,527)"/>
+  <use href="#arbre" transform="translate(192,527)"/>
+  <use href="#arbre" transform="translate(208,527)"/>
+  <use href="#arbre" transform="translate(224,527)"/>
+  <use href="#arbre" transform="translate(168,538)"/>
+  <use href="#arbre" transform="translate(184,538)"/>
+  <use href="#arbre" transform="translate(200,538)"/>
+  <use href="#arbre" transform="translate(216,538)"/>
+  <use href="#arbre" transform="translate(178,549)"/>
+  <use href="#arbre" transform="translate(194,549)"/>
+  <use href="#arbre" transform="translate(210,549)"/>
+  <!-- grande forêt du sud, entre la prairie et le marais -->
+  <use href="#arbre" transform="translate(520,525)"/>
+  <use href="#arbre" transform="translate(538,525)"/>
+  <use href="#arbre" transform="translate(556,525)"/>
+  <use href="#arbre" transform="translate(574,525)"/>
+  <use href="#arbre" transform="translate(592,525)"/>
+  <use href="#arbre" transform="translate(512,537)"/>
+  <use href="#arbre" transform="translate(529,537)"/>
+  <use href="#arbre" transform="translate(547,537)"/>
+  <use href="#arbre" transform="translate(565,537)"/>
+  <use href="#arbre" transform="translate(583,537)"/>
+  <use href="#arbre" transform="translate(601,537)"/>
+  <use href="#arbre" transform="translate(618,537)"/>
+  <use href="#arbre" transform="translate(505,549)"/>
+  <use href="#arbre" transform="translate(522,549)"/>
+  <use href="#arbre" transform="translate(540,549)"/>
+  <use href="#arbre" transform="translate(558,549)"/>
+  <use href="#arbre" transform="translate(576,549)"/>
+  <use href="#arbre" transform="translate(594,549)"/>
+  <use href="#arbre" transform="translate(611,549)"/>
+  <use href="#arbre" transform="translate(628,549)"/>
+  <use href="#arbre" transform="translate(515,561)"/>
+  <use href="#arbre" transform="translate(533,561)"/>
+  <use href="#arbre" transform="translate(551,561)"/>
+  <use href="#arbre" transform="translate(569,561)"/>
+  <use href="#arbre" transform="translate(587,561)"/>
+  <use href="#arbre" transform="translate(605,561)"/>
+  <use href="#arbre" transform="translate(622,561)"/>
+  <use href="#arbre" transform="translate(527,573)"/>
+  <use href="#arbre" transform="translate(545,573)"/>
+  <use href="#arbre" transform="translate(563,573)"/>
+  <use href="#arbre" transform="translate(581,573)"/>
+  <use href="#arbre" transform="translate(599,573)"/>
+
+  <!-- Château du royaume, bannière au soleil à huit rayons -->
+  <g transform="translate(330,495)">
+    <g stroke="#2b1f1a" stroke-opacity="0.8" stroke-width="1.5" stroke-linejoin="round">
+      <!-- mât et bannière -->
+      <path fill="none" stroke-linecap="round" d="M0,-60 L0,-86"/>
+      <path fill="#ecd7a6" d="M0,-86 L30,-86 L25,-76 L30,-66 L0,-66 Z"/>
+      <!-- donjon -->
+      <rect fill="#ecd7a6" x="-12" y="-48" width="24" height="48"/>
+      <path fill="#a07d4f" d="M-15,-47 L0,-61 L15,-47 Z"/>
+      <!-- courtine crénelée -->
+      <path fill="#ecd7a6" d="M-30,0 L-30,-26 L-25,-26 L-25,-23 L-20,-23 L-20,-26 L-15,-26 L-15,-23 L15,-23 L15,-26 L20,-26 L20,-23 L25,-23 L25,-26 L30,-26 L30,0 Z"/>
+      <!-- tours d'angle -->
+      <rect fill="#ecd7a6" x="-42" y="-34" width="14" height="34"/>
+      <rect fill="#ecd7a6" x="28" y="-34" width="14" height="34"/>
+      <path fill="#a07d4f" d="M-45,-33 L-35,-46 L-25,-33 Z"/>
+      <path fill="#a07d4f" d="M25,-33 L35,-46 L45,-33 Z"/>
+      <!-- porte -->
+      <path fill="#6e5233" d="M-6,0 L-6,-9 C-6,-15 6,-15 6,-9 L6,0 Z"/>
+    </g>
+    <!-- ombres propres côté droit -->
+    <g fill="#a07d4f" opacity="0.6">
+      <rect x="6" y="-46" width="5" height="22"/>
+      <rect x="36" y="-32" width="5" height="31"/>
+      <rect x="-34" y="-32" width="5" height="31"/>
+    </g>
+    <!-- fenêtres -->
+    <g fill="#6e5233">
+      <rect x="-3" y="-40" width="3" height="5"/>
+      <rect x="-37" y="-26" width="3" height="5"/>
+      <rect x="33" y="-26" width="3" height="5"/>
+    </g>
+    <!-- soleil à huit rayons à l'encre -->
+    <circle fill="#2b1f1a" opacity="0.75" cx="12" cy="-76" r="3.2"/>
+    <g fill="none" stroke="#2b1f1a" stroke-opacity="0.75" stroke-width="1.3" stroke-linecap="round">
+      <path d="M12,-81 L12,-84 M12,-71 L12,-68 M7,-76 L4,-76 M17,-76 L20,-76 M8.5,-79.5 L6.3,-81.7 M15.5,-79.5 L17.7,-81.7 M8.5,-72.5 L6.3,-70.3 M15.5,-72.5 L17.7,-70.3"/>
+    </g>
+  </g>
+
+  <!-- Vignette : bords du parchemin assombris -->
+  <g fill="none" stroke="#6e5233">
+    <rect opacity="0.07" stroke-width="300" x="0" y="0" width="1280" height="720"/>
+    <rect opacity="0.07" stroke-width="250" x="0" y="0" width="1280" height="720"/>
+    <rect opacity="0.07" stroke-width="200" x="0" y="0" width="1280" height="720"/>
+    <rect opacity="0.07" stroke-width="150" x="0" y="0" width="1280" height="720"/>
+    <rect opacity="0.07" stroke-width="110" x="0" y="0" width="1280" height="720"/>
+    <rect opacity="0.07" stroke-width="70" x="0" y="0" width="1280" height="720"/>
+    <rect opacity="0.07" stroke-width="36" x="0" y="0" width="1280" height="720"/>
+    <rect opacity="0.07" stroke-width="14" x="0" y="0" width="1280" height="720"/>
+  </g>
+</svg>

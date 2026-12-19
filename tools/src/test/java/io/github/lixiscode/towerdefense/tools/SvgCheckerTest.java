@@ -75,6 +75,9 @@ class SvgCheckerTest {
             + " viewBox=\"0 0 32 32\"/>", "monstres"), "entiers sans unité");
         assertError(checker.check("<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\""
             + " viewBox=\"0 0 64 64\"/>", "monstres"), "comme width et height");
+        assertError(checker.check("<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"99999999999\" height=\"32\""
+            + " viewBox=\"0 0 99999999999 32\"/>", "monstres"), "trop grands");
+        assertError(checker.check(svg(32, 32, ""), "inconnue"), "permises : aucune");
     }
 
     @Test

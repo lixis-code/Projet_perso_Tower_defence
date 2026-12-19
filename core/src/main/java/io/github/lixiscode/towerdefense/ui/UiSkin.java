@@ -1,13 +1,11 @@
 package io.github.lixiscode.towerdefense.ui;
 
-import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.Pixmap;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.graphics.g2d.NinePatch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
-import com.badlogic.gdx.graphics.g2d.freetype.FreeTypeFontGenerator;
 import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
@@ -17,153 +15,233 @@ import com.badlogic.gdx.scenes.scene2d.utils.NinePatchDrawable;
 import com.badlogic.gdx.scenes.scene2d.utils.TextureRegionDrawable;
 
 /**
- * Construit le style de l'interface. Le menu principal utilise les images de assets/textures
- * (produites par tools:art) ; les panneaux des autres écrans sont encore dessinés par code.
- * Les textures dessinées par code le sont en double résolution puis affichées à moitié, pour des bords nets.
- * Les couches successives d'une forme se superposent : les couleurs pleines doivent rester opaques.
- * Le Skin possède toutes les textures et polices : un seul {@code skin.dispose()} libère tout.
+ * Construit le style de toute l'interface : polices, styles de texte, panneaux et boutons.
+ * <p>
+ * Le menu principal utilise les images de {@code assets/textures} (produites par {@code tools:art}) ;
+ * les panneaux des autres écrans sont encore dessinés par code, en double résolution puis affichés à
+ * moitié pour des bords nets. Une image ou une police manquante est remplacée sans faire planter le jeu
+ * (voir {@link TextureLoader} et {@link FontFactory}).
+ * <p>
+ * Le Skin renvoyé possède toutes les textures et polices : un seul {@code skin.dispose()} libère tout.
  */
 public final class UiSkin {
+    /** Diamètre des boutons ronds du haut du menu, en unités d'interface. */
     public static final float TOP_BUTTON_SIZE = 60f;
+    /** Diamètre des boutons ronds du bas du menu, en unités d'interface. */
     public static final float MENU_BUTTON_SIZE = 84f;
+    /** Côté des icônes de monnaie dans les compteurs, en unités d'interface. */
     public static final float CURRENCY_ICON_SIZE = 30f;
 
-    /** Lilita One, police libre (SIL OFL 1.1, voir assets/fonts/OFL.txt). */
-    private static final String FONT_FILE = "fonts/LilitaOne-Regular.ttf";
-    /** Caractères français absents de la liste par défaut (Latin-1). */
-    private static final String EXTRA_CHARS = "œŒ’‘“”…€–—";
-    private static final Color SHADOW = new Color(0f, 0f, 0f, 0.35f);
+    /** Style de texte courant, crème. */
+    public static final String TEXT_DEFAULT = "default";
+    /** Style de texte secondaire, gris chaud. */
+    public static final String TEXT_MUTED = "muted";
+    /** Style des montants des compteurs d'argent. */
+    public static final String TEXT_AMOUNT = "amount";
+    /** Style des grands titres, en or. */
+    public static final String TEXT_TITLE = "title";
+    /** Style des noms écrits sous les boutons du menu. */
+    public static final String TEXT_CAPTION = "caption";
 
+    /** Plaque de fer étirable, fond des compteurs d'argent. */
+    public static final String DRAWABLE_PLAQUE = "plaque";
+    /** Icône de la pièce d'or. */
+    public static final String DRAWABLE_GOLD = "gold";
+    /** Icône de la gemme. */
+    public static final String DRAWABLE_GEMS = "gems";
+    /** Style de la bannière d'un niveau pas encore gagné. */
+    public static final String STYLE_LEVEL_TO_PLAY = "drapeau_niveau";
+    /** Style de la bannière d'un niveau gagné. */
+    public static final String STYLE_LEVEL_WON = "drapeau_niveau_gagne";
+    /** Étoile obtenue. */
+    public static final String DRAWABLE_STAR = "etoile";
+    /** Étoile pas encore obtenue. */
+    public static final String DRAWABLE_STAR_EMPTY = "etoile_vide";
+    /** Fond du menu principal, une carte du monde sur parchemin ; absent du skin si l'image manque. */
+    public static final String DRAWABLE_MENU_BACKGROUND = "carte_monde";
+
+    /** Côté de la texture des panneaux dessinés par code, en pixels. */
     private static final int PANEL_TEXTURE = 64;
+    /** Rayon des coins des panneaux dessinés par code, en pixels de texture. */
     private static final int PANEL_RADIUS = 14;
+    /** Épaisseur de la bordure des panneaux dessinés par code, en pixels de texture. */
     private static final int PANEL_BORDER = 3;
-    /** Largeur, en unités du SVG, des bords de la plaque qui ne s'étirent pas. */
+    /** Largeur, en unités du SVG, des bords de la plaque de fer qui ne s'étirent pas. */
     private static final int PLAQUE_BORDER = 16;
+    /** La plaque est dessinée en 64 unités, rendue en 2x, et affichée aux trois quarts : 0,75 / 2. */
+    private static final float PLAQUE_SCALE = 0.375f;
 
-    /** Boutons ronds du menu, dessinés dans art/svg/interface et rendus par tools:art. */
-    private static final String[] MENU_BUTTONS = {
+    /** Boutons faits d'une seule image, dessinés dans art/svg/interface ; chaque nom sert aussi de nom de style. */
+    private static final String[] IMAGE_BUTTONS = {
         "bouton_quitter", "bouton_parametres", "bouton_succes", "bouton_boutique", "bouton_defis",
-        "bouton_ameliorations", "bouton_hall_heros", "bouton_encyclopedie",
+        "bouton_ameliorations", "bouton_hall_heros", "bouton_encyclopedie", STYLE_LEVEL_TO_PLAY, STYLE_LEVEL_WON,
     };
+    /** Teinte d'un bouton-image survolé. */
     private static final Color OVER_TINT = new Color(0.9f, 0.9f, 0.9f, 1f);
+    /** Teinte d'un bouton-image enfoncé. */
     private static final Color DOWN_TINT = new Color(0.7f, 0.7f, 0.7f, 1f);
 
+    /** Classe utilitaire : aucune instance. */
     private UiSkin() {}
 
+    /**
+     * Crée le skin complet de l'interface. À appeler une seule fois, après le démarrage de libGDX.
+     *
+     * @return le skin, à libérer par l'appelant
+     */
     public static Skin create() {
         Skin skin = new Skin();
-
-        FreeTypeFontGenerator generator = new FreeTypeFontGenerator(Gdx.files.internal(FONT_FILE));
-        BitmapFont font = font(generator, 18);
-        BitmapFont buttonFont = font(generator, 22);
-        BitmapFont amountFont = font(generator, 24);
-        BitmapFont titleFont = font(generator, 48);
-        BitmapFont captionFont = font(generator, 19);
-        generator.dispose();
-        skin.add("default", font);
-        skin.add("button", buttonFont);
-        skin.add("amount", amountFont);
-        skin.add("title", titleFont);
-        skin.add("caption", captionFont);
-
-        skin.add("default", new Label.LabelStyle(font, Palette.TEXT));
-        skin.add("muted", new Label.LabelStyle(font, Palette.TEXT_MUTED));
-        skin.add("amount", new Label.LabelStyle(amountFont, Palette.TEXT));
-        skin.add("title", new Label.LabelStyle(titleFont, Palette.TITLE));
-        skin.add("caption", new Label.LabelStyle(captionFont, Palette.TEXT));
-
-        skin.add("panel", panel(skin, Palette.PANEL, Palette.BORDER), Drawable.class);
-
-        TextButton.TextButtonStyle menu = new TextButton.TextButtonStyle();
-        menu.up = panel(skin, Palette.BUTTON, Palette.BORDER);
-        menu.over = panel(skin, Palette.BUTTON_OVER, Palette.BORDER);
-        menu.down = panel(skin, Palette.BUTTON_DOWN, Palette.BORDER);
-        menu.font = buttonFont;
-        menu.fontColor = Palette.TEXT;
-        skin.add("default", menu);
-
-        for (String id : MENU_BUTTONS) {
+        BitmapFont buttonFont = addFonts(skin);
+        addTextButtonStyle(skin, buttonFont);
+        for (String id : IMAGE_BUTTONS) {
             skin.add(id, imageButton(skin, id), Button.ButtonStyle.class);
         }
-
-        skin.add("plaque", plaque(skin), Drawable.class);
-        skin.add("gold", image(skin, "interface/icone_or"), Drawable.class);
-        skin.add("gems", image(skin, "interface/icone_gemme"), Drawable.class);
+        skin.add(DRAWABLE_PLAQUE, plaque(skin), Drawable.class);
+        skin.add(DRAWABLE_GOLD, image(skin, "interface/icone_or"), Drawable.class);
+        skin.add(DRAWABLE_GEMS, image(skin, "interface/icone_gemme"), Drawable.class);
+        skin.add(DRAWABLE_STAR, image(skin, "interface/etoile"), Drawable.class);
+        skin.add(DRAWABLE_STAR_EMPTY, image(skin, "interface/etoile_vide"), Drawable.class);
+        addOptionalImage(skin, DRAWABLE_MENU_BACKGROUND, "cartes/carte_monde");
         return skin;
     }
 
     /**
-     * Police du jeu à une taille donnée en unités d'interface : lettres blanches, que la couleur du texte teinte,
-     * avec un contour encre et une ombre portée vers le bas, comme les images. Générée en double résolution.
+     * Crée les polices et les styles de texte.
+     *
+     * @param skin skin à compléter
+     * @return la police des boutons texte, utilisée ensuite par leur style
      */
-    private static BitmapFont font(FreeTypeFontGenerator generator, int size) {
-        FreeTypeFontGenerator.FreeTypeFontParameter parameter = new FreeTypeFontGenerator.FreeTypeFontParameter();
-        parameter.size = size * 2;
-        parameter.color = Color.WHITE;
-        parameter.borderColor = Palette.INK;
-        // Contour et ombre fins sur les petites tailles : plus épais, ils soudent le point des i à leur jambage.
-        parameter.borderWidth = size < 30 ? 1.5f : size / 12f;
-        parameter.spaceX = 1;
-        parameter.borderStraight = false;
-        parameter.shadowColor = SHADOW;
-        parameter.shadowOffsetX = 0;
-        parameter.shadowOffsetY = size < 30 ? 1 : Math.round(size / 7f);
-        parameter.characters = FreeTypeFontGenerator.DEFAULT_CHARS + EXTRA_CHARS;
-        parameter.minFilter = Texture.TextureFilter.Linear;
-        parameter.magFilter = Texture.TextureFilter.Linear;
-        BitmapFont font = generator.generateFont(parameter);
-        font.getData().setScale(0.5f);
-        font.setUseIntegerPositions(false);
-        return font;
+    private static BitmapFont addFonts(Skin skin) {
+        FontFactory fonts = new FontFactory();
+        try {
+            BitmapFont font = fonts.create(18);
+            addTextStyle(skin, TEXT_DEFAULT, font, Palette.TEXT);
+            skin.add(TEXT_MUTED, new Label.LabelStyle(font, Palette.TEXT_MUTED));
+            addTextStyle(skin, TEXT_AMOUNT, fonts.create(24), Palette.TEXT);
+            addTextStyle(skin, TEXT_TITLE, fonts.create(48), Palette.TITLE);
+            addTextStyle(skin, TEXT_CAPTION, fonts.create(19), Palette.TEXT);
+            BitmapFont buttonFont = fonts.create(22);
+            skin.add("button", buttonFont);
+            return buttonFont;
+        } finally {
+            fonts.dispose();
+        }
     }
 
-    private static Drawable panel(Skin skin, Color fill, Color border) {
+    /**
+     * Enregistre une police et le style de texte du même nom.
+     *
+     * @param skin  skin à compléter
+     * @param name  nom de la police et du style
+     * @param font  police à utiliser
+     * @param color couleur du texte
+     */
+    private static void addTextStyle(Skin skin, String name, BitmapFont font, Color color) {
+        skin.add(name, font);
+        skin.add(name, new Label.LabelStyle(font, color));
+    }
+
+    /**
+     * Enregistre le style par défaut des boutons texte, comme « Retour », en panneaux dessinés par code.
+     *
+     * @param skin skin à compléter
+     * @param font police des boutons
+     */
+    private static void addTextButtonStyle(Skin skin, BitmapFont font) {
+        skin.add("panel", panel(skin, Palette.PANEL), Drawable.class);
+        TextButton.TextButtonStyle style = new TextButton.TextButtonStyle();
+        style.up = panel(skin, Palette.BUTTON);
+        style.over = panel(skin, Palette.BUTTON_OVER);
+        style.down = panel(skin, Palette.BUTTON_DOWN);
+        style.font = font;
+        style.fontColor = Palette.TEXT;
+        skin.add("default", style);
+    }
+
+    /**
+     * Dessine par code un panneau arrondi bordé, étirable.
+     *
+     * @param skin skin qui possédera la texture
+     * @param fill couleur de fond ; la bordure est toujours {@link Palette#BORDER}
+     * @return le panneau étirable, avec ses marges intérieures
+     */
+    private static Drawable panel(Skin skin, Color fill) {
         Pixmap pixmap = new Pixmap(PANEL_TEXTURE, PANEL_TEXTURE, Pixmap.Format.RGBA8888);
-        ShapePainter.paintPixels(pixmap, Shapes.roundedRect(PANEL_TEXTURE, PANEL_TEXTURE, 0, PANEL_RADIUS), border);
-        ShapePainter.paintPixels(pixmap, Shapes.roundedRect(PANEL_TEXTURE, PANEL_TEXTURE, PANEL_BORDER, PANEL_RADIUS - PANEL_BORDER), fill);
-        Texture texture = toTexture(skin, pixmap);
+        ShapePainter.paintPixels(pixmap, Shapes.roundedRect(PANEL_TEXTURE, PANEL_TEXTURE, 0, PANEL_RADIUS), Palette.BORDER);
+        ShapePainter.paintPixels(pixmap,
+            Shapes.roundedRect(PANEL_TEXTURE, PANEL_TEXTURE, PANEL_BORDER, PANEL_RADIUS - PANEL_BORDER), fill);
         int split = PANEL_RADIUS + 2;
-        NinePatchDrawable drawable = new NinePatchDrawable(new NinePatch(texture, split, split, split, split));
-        drawable.setLeftWidth(16);
-        drawable.setRightWidth(16);
-        drawable.setTopHeight(10);
-        drawable.setBottomHeight(10);
-        return drawable;
+        NinePatch patch = new NinePatch(TextureLoader.fromPixmap(skin, pixmap), split, split, split, split);
+        return withPadding(new NinePatchDrawable(patch), 16, 16, 10, 10);
     }
 
-    /** Plaque de fer étirable : les bords gardent leur taille, le centre s'étire. */
+    /**
+     * Charge la plaque de fer étirable des compteurs : ses bords gardent leur taille, son centre s'étire.
+     * Si l'image manque, un panneau dessiné par code la remplace.
+     *
+     * @param skin skin qui possédera la texture
+     * @return la plaque étirable, avec ses marges intérieures
+     */
     private static Drawable plaque(Skin skin) {
-        Texture texture = load(skin, "interface/plaque");
+        Texture texture = TextureLoader.tryLoad(skin, "interface/plaque");
+        if (texture == null) return panel(skin, Palette.PANEL);
         int split = PLAQUE_BORDER * 2;
         NinePatch patch = new NinePatch(texture, split, split, split, split);
-        // Le PNG est en double résolution, et la plaque est affichée aux trois quarts de sa taille dessinée.
-        patch.scale(0.375f, 0.375f);
-        NinePatchDrawable drawable = new NinePatchDrawable(patch);
-        drawable.setLeftWidth(14);
-        drawable.setRightWidth(15);
-        drawable.setTopHeight(9);
-        drawable.setBottomHeight(9);
+        patch.scale(PLAQUE_SCALE, PLAQUE_SCALE);
+        return withPadding(new NinePatchDrawable(patch), 14, 15, 9, 9);
+    }
+
+    /**
+     * Fixe les marges intérieures d'un panneau étirable, en unités d'interface.
+     *
+     * @param drawable panneau à régler
+     * @param left     marge gauche
+     * @param right    marge droite
+     * @param top      marge haute
+     * @param bottom   marge basse
+     * @return le même panneau, pour enchaîner
+     */
+    private static Drawable withPadding(NinePatchDrawable drawable, float left, float right, float top, float bottom) {
+        drawable.setLeftWidth(left);
+        drawable.setRightWidth(right);
+        drawable.setTopHeight(top);
+        drawable.setBottomHeight(bottom);
         return drawable;
     }
 
-    /** Image de assets/textures, à sa taille dans le jeu (les PNG sont en double résolution). */
+    /**
+     * Charge une image de {@code assets/textures} à sa taille dans le jeu : les PNG sont en double résolution.
+     *
+     * @param skin skin qui possédera la texture
+     * @param path chemin sous {@code textures/}, sans l'extension
+     * @return l'image, ou un carré de remplacement si elle manque
+     */
     private static TextureRegionDrawable image(Skin skin, String path) {
-        Texture texture = load(skin, path);
+        Texture texture = TextureLoader.loadOrPlaceholder(skin, path);
         TextureRegionDrawable drawable = new TextureRegionDrawable(new TextureRegion(texture));
         drawable.setMinSize(texture.getWidth() / 2f, texture.getHeight() / 2f);
         return drawable;
     }
 
-    /** Les mipmaps gardent l'image nette quand elle est affichée plus petite que sa taille réelle. */
-    private static Texture load(Skin skin, String path) {
-        Texture texture = new Texture(Gdx.files.internal("textures/" + path + ".png"), true);
-        texture.setFilter(Texture.TextureFilter.MipMapLinearLinear, Texture.TextureFilter.Linear);
-        skin.add("texture-" + path, texture);
-        return texture;
+    /**
+     * Enregistre une image dont l'absence ne gêne pas, comme un fond : si elle manque, rien n'est
+     * enregistré (l'erreur est journalisée) et l'écran s'affiche sans elle, plutôt qu'avec un carré rouge.
+     *
+     * @param skin skin à compléter
+     * @param name nom de l'image dans le skin
+     * @param path chemin sous {@code textures/}, sans l'extension
+     */
+    private static void addOptionalImage(Skin skin, String name, String path) {
+        Texture texture = TextureLoader.tryLoad(skin, path);
+        if (texture != null) skin.add(name, new TextureRegionDrawable(new TextureRegion(texture)), Drawable.class);
     }
 
     /**
-     * Bouton fait d'une seule image : assombrie au survol, plus encore à l'appui.
+     * Crée le style d'un bouton fait d'une seule image : assombrie au survol, plus encore à l'appui.
+     *
+     * @param skin skin qui possédera la texture
+     * @param id   nom du PNG sous {@code textures/interface/}
+     * @return le style du bouton
      */
     private static Button.ButtonStyle imageButton(Skin skin, String id) {
         TextureRegionDrawable image = image(skin, "interface/" + id);
@@ -172,13 +250,5 @@ public final class UiSkin {
         style.over = image.tint(OVER_TINT);
         style.down = image.tint(DOWN_TINT);
         return style;
-    }
-
-    private static Texture toTexture(Skin skin, Pixmap pixmap) {
-        Texture texture = new Texture(pixmap);
-        pixmap.dispose();
-        texture.setFilter(Texture.TextureFilter.Linear, Texture.TextureFilter.Linear);
-        skin.add("texture-" + System.identityHashCode(texture), texture);
-        return texture;
     }
 }

@@ -1,0 +1,571 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="192" viewBox="0 0 576 192">
+  <title>Troll des marais animé : pas pesant (ligne 1) et frappe des deux poings (ligne 2)</title>
+  <desc>Signe distinctif : bosse où poussent des champignons violets, bras si longs que les poings frôlent le sol. Image 4 de la ligne 2 : les poings s'écrasent.</desc>
+
+  <defs>
+    <!-- jambes courtes : hanche, genou, cheville en (0,0) -->
+    <path id="cuisse" d="M-5.13,-1.9 Q0,-5.7 5.13,-1.9 Q5.7,3.8 4.18,8.55 L-4.18,8.55 Q-6.08,3.8 -5.13,-1.9 Z"/>
+    <path id="cuisse-ombre" d="M1.52,-3.8 Q4.75,-2.85 5.13,-1.9 Q5.7,3.8 4.18,8.55 L0.95,8.55 Q2.85,2.85 1.52,-3.8 Z"/>
+    <g id="cuisse-av"><use href="#cuisse" fill="#457a2e"/><use href="#cuisse-ombre" fill="#2f5a24"/></g>
+    <g id="cuisse-ar"><use href="#cuisse" fill="#2f5a24"/><use href="#cuisse-ombre" fill="#1f3d1a"/></g>
+    <path id="tibia" d="M-3.99,-1.9 L3.99,-1.9 L4.37,7.22 L-4.37,7.22 Z"/>
+    <path id="tibia-ombre" d="M1.52,-1.9 L3.99,-1.9 L4.37,7.22 L1.52,7.22 Z"/>
+    <g id="tibia-av"><use href="#tibia" fill="#457a2e"/><use href="#tibia-ombre" fill="#2f5a24"/></g>
+    <g id="tibia-ar"><use href="#tibia" fill="#2f5a24"/><use href="#tibia-ombre" fill="#1f3d1a"/></g>
+    <path id="pied" d="M-4.75,-2.47 Q1.9,-4.75 7.6,-0.95 Q9.88,0.95 9.12,2.85 L-4.75,2.85 Q-6.08,0 -4.75,-2.47 Z"/>
+    <path id="pied-ombre" d="M-5.32,0.95 L9.5,0.95 L9.12,2.85 L-4.75,2.85 Z"/>
+    <g id="pied-av"><use href="#pied" fill="#457a2e"/><use href="#pied-ombre" fill="#2f5a24"/></g>
+    <g id="pied-ar"><use href="#pied" fill="#2f5a24"/><use href="#pied-ombre" fill="#1f3d1a"/></g>
+    <path id="ongles" d="M4.37,2.47 L4.75,1.33 M7.41,2.28 L7.6,1.14" fill="none" stroke="#d9d0b8" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- torse voûté et bosse aux champignons : bassin en (0,0) -->
+    <path id="torse-forme" d="M-11.4,1.9 Q-18.05,-7.6 -16.15,-19 Q-14.25,-31.35 -1.9,-33.25 Q11.4,-34.2 15.2,-22.8 Q17.67,-11.4 11.4,1.9 Q0,5.7 -11.4,1.9 Z"/>
+    <clipPath id="clip-torse"><path d="M-11.4,1.9 Q-18.05,-7.6 -16.15,-19 Q-14.25,-31.35 -1.9,-33.25 Q11.4,-34.2 15.2,-22.8 Q17.67,-11.4 11.4,1.9 Q0,5.7 -11.4,1.9 Z"/></clipPath>
+    <g id="torse">
+      <g transform="translate(-15 -22) rotate(-52) scale(0.9)"><path d="M-1.71,-3.8 L1.71,-3.8 L2.28,2.85 L-2.28,2.85 Z" fill="#d9d0b8" stroke="#2b1f1a" stroke-width="2.22" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-6.65,-2.85 Q-6.08,-10.45 0,-10.45 Q6.08,-10.45 6.65,-2.85 Q0,-0.57 -6.65,-2.85 Z" fill="#9a4fd0" stroke="#2b1f1a" stroke-width="2.22" stroke-linejoin="round" stroke-linecap="round"/><path d="M1.9,-9.88 Q5.7,-8.55 5.89,-3.23 Q3.8,-2.28 1.52,-2.09 Q3.8,-5.7 1.9,-9.88 Z" fill="#6a2f99"/>
+      <circle cx="-2.47" cy="-6.65" r="1.42" fill="#c890f0"/><circle cx="0.95" cy="-4.56" r="1.04" fill="#c890f0"/></g>
+      <g transform="translate(3 -32) rotate(14) scale(0.8)"><path d="M-1.71,-3.8 L1.71,-3.8 L2.28,2.85 L-2.28,2.85 Z" fill="#d9d0b8" stroke="#2b1f1a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-6.65,-2.85 Q-6.08,-10.45 0,-10.45 Q6.08,-10.45 6.65,-2.85 Q0,-0.57 -6.65,-2.85 Z" fill="#9a4fd0" stroke="#2b1f1a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M1.9,-9.88 Q5.7,-8.55 5.89,-3.23 Q3.8,-2.28 1.52,-2.09 Q3.8,-5.7 1.9,-9.88 Z" fill="#6a2f99"/>
+      <circle cx="-2.47" cy="-6.65" r="1.42" fill="#c890f0"/><circle cx="0.95" cy="-4.56" r="1.04" fill="#c890f0"/></g>
+      <g transform="translate(-7 -31) rotate(-18) scale(1.3)"><path d="M-1.71,-3.8 L1.71,-3.8 L2.28,2.85 L-2.28,2.85 Z" fill="#d9d0b8" stroke="#2b1f1a" stroke-width="1.54" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-6.65,-2.85 Q-6.08,-10.45 0,-10.45 Q6.08,-10.45 6.65,-2.85 Q0,-0.57 -6.65,-2.85 Z" fill="#9a4fd0" stroke="#2b1f1a" stroke-width="1.54" stroke-linejoin="round" stroke-linecap="round"/><path d="M1.9,-9.88 Q5.7,-8.55 5.89,-3.23 Q3.8,-2.28 1.52,-2.09 Q3.8,-5.7 1.9,-9.88 Z" fill="#6a2f99"/>
+      <circle cx="-2.47" cy="-6.65" r="1.42" fill="#c890f0"/><circle cx="0.95" cy="-4.56" r="1.04" fill="#c890f0"/></g>
+      <use href="#torse-forme" fill="#457a2e"/>
+      <g clip-path="url(#clip-torse)">
+        <path d="M8.55,-34.2 Q14.25,-15.2 1.9,5.7 L19,5.7 L19,-34.2 Z" fill="#2f5a24"/><path d="M-14.25,-13.3 Q-14.63,-26.6 -4.75,-30.97 Q-8.55,-22.8 -8.93,-12.35 Z" fill="#5e9a2a"/>
+        <path d="M-2.85,-13.3 Q3.8,-18.05 10.45,-12.35 Q12.35,-3.8 7.6,3.8 L-3.8,3.8 Q-5.7,-5.7 -2.85,-13.3 Z" fill="#5e9a2a"/><path d="M8.55,-13.3 Q12.35,-3.8 7.6,3.8 L13.3,3.8 L13.3,-13.3 Z" fill="#457a2e"/>
+      </g>
+      <use href="#torse-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-12.73,-0.95 Q0,3.8 12.73,-1.52 L13.87,3.8 L8.55,3.23 L7.6,8.55 L2.85,4.75 L-0.95,9.88 L-4.37,4.75 L-9.12,7.6 L-9.88,2.85 L-13.87,3.42 Z" fill="#8a5530" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-11.78,0.95 Q-5.7,3.23 0,2.85" fill="none" stroke="#b5783f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-2.85,4.75 L-1.33,7.22 M4.75,4.37 L6.08,6.08" fill="none" stroke="#5a3420" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3.23,-7.6 L4.37,-6.65 M-11.4,-18.05 L-9.5,-16.72 M-12.73,-14.63 L-10.83,-13.68" fill="none" stroke="#2f5a24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-10.45" cy="-8.55" r="1.33" fill="#2f5a24"/>
+    </g>
+    <!-- tête basse au gros nez : cou en (0,0) -->
+    <path id="tete-forme" d="M-8.17,-4.75 Q-8.17,-13.3 0.95,-13.3 Q9.5,-12.92 10.45,-5.7 Q11.97,4.18 3.8,6.27 Q-7.6,6.65 -8.17,-4.75 Z"/>
+    <clipPath id="clip-tete"><path d="M-8.17,-4.75 Q-8.17,-13.3 0.95,-13.3 Q9.5,-12.92 10.45,-5.7 Q11.97,4.18 3.8,6.27 Q-7.6,6.65 -8.17,-4.75 Z"/></clipPath>
+    <g id="tete">
+      <path d="M-4.75,-11.4 Q-7.6,-16.15 -11.4,-15.2 M-0.95,-12.35 Q-1.9,-18.05 -5.7,-19 M2.85,-12.35 Q3.8,-17.1 1.9,-19.95" fill="none" stroke="#2b1f1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="#tete-forme" fill="#457a2e"/>
+      <g clip-path="url(#clip-tete)">
+        <path d="M-8.55,0.95 Q1.9,5.7 12.35,-1.9 L12.35,7.6 L-8.55,7.6 Z" fill="#2f5a24"/><path d="M-6.27,-4.75 Q-5.7,-11.02 0,-11.4" fill="none" stroke="#5e9a2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <use href="#tete-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-2.85,-7.41 L3.42,-5.7 L10.07,-7.98" fill="none" stroke="#2b1f1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1.33" cy="-3.42" rx="2.09" ry="1.71" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="8.55" cy="-4.18" rx="1.52" ry="1.52" fill="#ffd76a" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M1.71,-3.23 L1.9,-3.23 M8.93,-3.99 L9.03,-3.99" fill="none" stroke="#2b1f1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-2.47,3.23 Q3.8,5.13 10.45,2.47" fill="none" stroke="#2b1f1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-1.33,3.61 L2.28,4.18 L0,-0.57 Z M8.17,3.42 L10.83,2.47 L10.26,-0.76 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M4.18,-4.37 Q12.92,-4.18 13.68,0.38 Q11.78,3.8 6.08,2.47 Q2.47,0.57 4.18,-4.37 Z" fill="#5e9a2a" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M6.65,2.28 Q11.4,3.23 13.11,0.38 Q9.5,1.52 6.65,0.95 Z" fill="#457a2e"/>
+    </g>
+    <path id="oreille-forme" d="M1.9,-2.85 Q-5.7,-6.65 -10.45,-4.18 Q-7.6,-2.47 -9.12,-0.38 Q-3.8,3.8 1.9,2.85 Z"/>
+    <clipPath id="clip-oreille"><path d="M1.9,-2.85 Q-5.7,-6.65 -10.45,-4.18 Q-7.6,-2.47 -9.12,-0.38 Q-3.8,3.8 1.9,2.85 Z"/></clipPath>
+    <g id="oreille">
+      <use href="#oreille-forme" fill="#5e9a2a"/>
+      <g clip-path="url(#clip-oreille)">
+        <path d="M0.95,0 Q-3.8,-3.23 -7.6,-3.23 Q-6.65,1.9 1.9,2.85 Z" fill="#2f5a24"/>
+      </g>
+      <use href="#oreille-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <!-- très longs bras : épaule, coude, poignet en (0,0) -->
+    <path id="bras" d="M-5.32,-1.9 Q0,-6.65 5.32,-1.9 Q6.08,5.7 3.99,15.58 L-3.99,15.58 Q-6.27,5.7 -5.32,-1.9 Z"/>
+    <path id="bras-ombre" d="M1.9,-4.37 Q4.75,-2.85 5.32,-1.9 Q6.08,5.7 3.99,15.58 L1.33,15.58 Q3.42,5.7 1.9,-4.37 Z"/>
+    <g id="bras-av"><use href="#bras" fill="#5e9a2a"/><use href="#bras-ombre" fill="#457a2e"/></g>
+    <g id="bras-ar"><use href="#bras" fill="#2f5a24"/><use href="#bras-ombre" fill="#1f3d1a"/></g>
+    <path id="avant-bras" d="M-3.99,-1.52 L3.99,-1.52 Q7.03,5.7 5.7,14.25 L-5.7,14.25 Q-7.03,5.7 -3.99,-1.52 Z"/>
+    <path id="avant-bras-ombre" d="M1.52,-1.52 L3.99,-1.52 Q7.03,5.7 5.7,14.25 L2.47,14.25 Q4.18,5.7 1.52,-1.52 Z"/>
+    <g id="avant-bras-av"><use href="#avant-bras" fill="#5e9a2a"/><use href="#avant-bras-ombre" fill="#457a2e"/></g>
+    <g id="avant-bras-ar"><use href="#avant-bras" fill="#2f5a24"/><use href="#avant-bras-ombre" fill="#1f3d1a"/></g>
+    <path id="poing-av-forme" d="M-7.03,-3.23 Q-3.8,-6.08 2.85,-5.51 Q8.17,-4.75 8.17,0.57 Q8.17,6.65 1.9,7.03 Q-4.75,7.6 -7.03,3.8 Q-8.17,0 -7.03,-3.23 Z"/>
+    <clipPath id="clip-poing-av"><path d="M-7.03,-3.23 Q-3.8,-6.08 2.85,-5.51 Q8.17,-4.75 8.17,0.57 Q8.17,6.65 1.9,7.03 Q-4.75,7.6 -7.03,3.8 Q-8.17,0 -7.03,-3.23 Z"/></clipPath>
+    <g id="poing-av">
+      <use href="#poing-av-forme" fill="#5e9a2a"/>
+      <g clip-path="url(#clip-poing-av)">
+        <path d="M-7.6,3.8 Q1.9,4.75 4.75,-5.7 L9.5,-5.7 L9.5,8.55 L-7.6,8.55 Z" fill="#457a2e"/>
+      </g>
+      <use href="#poing-av-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-2.47,6.65 L-2.09,2.47 M1.52,6.65 L1.9,2.47 M5.13,5.51 L5.13,2.09" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path id="poing-ar-forme" d="M-7.03,-3.23 Q-3.8,-6.08 2.85,-5.51 Q8.17,-4.75 8.17,0.57 Q8.17,6.65 1.9,7.03 Q-4.75,7.6 -7.03,3.8 Q-8.17,0 -7.03,-3.23 Z"/>
+    <clipPath id="clip-poing-ar"><path d="M-7.03,-3.23 Q-3.8,-6.08 2.85,-5.51 Q8.17,-4.75 8.17,0.57 Q8.17,6.65 1.9,7.03 Q-4.75,7.6 -7.03,3.8 Q-8.17,0 -7.03,-3.23 Z"/></clipPath>
+    <g id="poing-ar">
+      <use href="#poing-ar-forme" fill="#457a2e"/>
+      <g clip-path="url(#clip-poing-ar)">
+        <path d="M-7.6,3.8 Q1.9,4.75 4.75,-5.7 L9.5,-5.7 L9.5,8.55 L-7.6,8.55 Z" fill="#2f5a24"/>
+      </g>
+      <use href="#poing-ar-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-2.47,6.65 L-2.09,2.47 M1.52,6.65 L1.9,2.47 M5.13,5.51 L5.13,2.09" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- choc au sol : éclats, fissures, poussière ; point d'impact en (0,0) -->
+    <g id="choc"><path d="M-12.35,0.95 L-16.15,-5.7 L-9.12,-3.8 L-8.55,-11.4 L-3.42,-5.7 L0,-13.3 L3.23,-5.7 L8.55,-11.4 L8.93,-3.8 L13.3,-5.7 L11.4,0.95 Z" fill="#f6f1e4"/><path d="M-9.5,0.95 L-10.45,-2.85 L-6.27,-1.9 L-4.75,-6.65 L-1.33,-2.85 L0.95,-7.6 L2.85,-2.85 L6.65,-5.7 L6.65,-1.52 L9.5,0.95 Z" fill="#ffd76a"/></g>
+    <path id="fissures" d="M-11.4,1.33 L-6.65,-0.38 L-1.9,1.33 L3.8,-0.19 L10.45,1.52 M-6.65,-0.38 L-8.55,2.47 M3.8,-0.19 L5.7,2.66" fill="none" stroke="#2b1f1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="poussiere" fill="#f2e0b0" stroke="#9b7a4a" stroke-width="1.4"><circle cx="-11.4" cy="-2.47" r="3.8"/><circle cx="8.55" cy="-2.28" r="3.42"/><circle cx="-6.65" cy="-5.13" r="2.85"/></g>
+
+    <!-- Ombre portée, fixe dans toutes les cases -->
+    <ellipse id="ombre" cx="51" cy="86" rx="26" ry="4.2" fill="#000000" opacity="0.25"/>
+  </defs>
+
+  <!-- Ligne 1 : marche -->
+  <g id="marche-1" transform="translate(0 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(56.5 46.5) rotate(-6)"/>
+      <use href="#avant-bras" transform="translate(58 61.6) rotate(-49.8)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(56.5 46.5) rotate(-6)"/>
+    <use href="#avant-bras-ar" transform="translate(58 61.6) rotate(-49.8)"/>
+    <use href="#poing-ar" transform="translate(68.9 70.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(39.5 70.6) rotate(-20.4)"/>
+      <use href="#tibia" transform="translate(42.3 78.3) rotate(84.6)"/>
+      <use href="#pied" transform="translate(34.7 79) rotate(34)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(39.5 70.6) rotate(-20.4)"/>
+    <use href="#tibia-ar" transform="translate(42.3 78.3) rotate(84.6)"/>
+    <use href="#pied-ar" transform="translate(34.7 79) rotate(34)"/>
+    <use href="#ongles" transform="translate(34.7 79) rotate(34)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(50.9 71) rotate(-59.1)"/>
+      <use href="#tibia" transform="translate(57.8 75.2) rotate(-4.7)"/>
+      <use href="#pied" transform="translate(58.5 82.8) rotate(-12)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(50.9 71) rotate(-59.1)"/>
+    <use href="#tibia-av" transform="translate(57.8 75.2) rotate(-4.7)"/>
+    <use href="#pied-av" transform="translate(58.5 82.8) rotate(-12)"/>
+    <use href="#ongles" transform="translate(58.5 82.8) rotate(-12)"/>
+    <use href="#torse" transform="translate(45.1 69.8) rotate(2)"/>
+    <use href="#tete" transform="translate(55 47.3) rotate(0.8)"/>
+    <use href="#oreille" transform="translate(48.1 43.4) rotate(0.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(35.6 44.8) rotate(18)"/>
+      <use href="#avant-bras" transform="translate(30.9 59.2) rotate(24.5)"/>
+    </g>
+    <use href="#bras-av" transform="translate(35.6 44.8) rotate(18)"/>
+    <use href="#avant-bras-av" transform="translate(30.9 59.2) rotate(24.5)"/>
+    <use href="#poing-av" transform="translate(24.9 72.2) rotate(14)"/>
+  </g>
+  <g id="marche-2" transform="translate(96 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(59.4 44.1) rotate(-7.8)"/>
+      <use href="#avant-bras" transform="translate(61.4 59.1) rotate(-14.4)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(59.4 44.1) rotate(-7.8)"/>
+    <use href="#avant-bras-ar" transform="translate(61.4 59.1) rotate(-14.4)"/>
+    <use href="#poing-ar" transform="translate(65 73)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(40.7 67) rotate(-64.2)"/>
+      <use href="#tibia" transform="translate(48.1 70.5) rotate(30.6)"/>
+      <use href="#pied" transform="translate(44.2 77.1) rotate(10)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(40.7 67) rotate(-64.2)"/>
+    <use href="#tibia-ar" transform="translate(48.1 70.5) rotate(30.6)"/>
+    <use href="#pied-ar" transform="translate(44.2 77.1) rotate(10)"/>
+    <use href="#ongles" transform="translate(44.2 77.1) rotate(10)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(52.1 68.1) rotate(-6.1)"/>
+      <use href="#tibia" transform="translate(52.9 76.3) rotate(31.4)"/>
+      <use href="#pied" transform="translate(49 82.8)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(52.1 68.1) rotate(-6.1)"/>
+    <use href="#tibia-av" transform="translate(52.9 76.3) rotate(31.4)"/>
+    <use href="#pied-av" transform="translate(49 82.8)"/>
+    <use href="#ongles" transform="translate(49 82.8)"/>
+    <use href="#torse" transform="translate(46.5 66.6) rotate(6)"/>
+    <use href="#tete" transform="translate(58 44.9) rotate(-1.6)"/>
+    <use href="#oreille" transform="translate(50.8 41.3) rotate(-9.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(38.7 41) rotate(14.2)"/>
+      <use href="#avant-bras" transform="translate(35 55.7) rotate(20.7)"/>
+    </g>
+    <use href="#bras-av" transform="translate(38.7 41) rotate(14.2)"/>
+    <use href="#avant-bras-av" transform="translate(35 55.7) rotate(20.7)"/>
+    <use href="#poing-av" transform="translate(29.9 69) rotate(8)"/>
+  </g>
+  <g id="marche-3" transform="translate(192 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(61.5 46.5) rotate(20.6)"/>
+      <use href="#avant-bras" transform="translate(56.1 60.7) rotate(-13.3)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(61.5 46.5) rotate(20.6)"/>
+    <use href="#avant-bras-ar" transform="translate(56.1 60.7) rotate(-13.3)"/>
+    <use href="#poing-ar" transform="translate(59.4 74.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(41.6 68.3) rotate(-57.1)"/>
+      <use href="#tibia" transform="translate(48.5 72.8) rotate(-48.2)"/>
+      <use href="#pied" transform="translate(54.2 77.9) rotate(-18)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(41.6 68.3) rotate(-57.1)"/>
+    <use href="#tibia-ar" transform="translate(48.5 72.8) rotate(-48.2)"/>
+    <use href="#pied-ar" transform="translate(54.2 77.9) rotate(-18)"/>
+    <use href="#ongles" transform="translate(54.2 77.9) rotate(-18)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(52.9 70.1) rotate(44.5)"/>
+      <use href="#tibia" transform="translate(47.1 76) rotate(53.4)"/>
+      <use href="#pied" transform="translate(41.1 80.5) rotate(14)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(52.9 70.1) rotate(44.5)"/>
+    <use href="#tibia-av" transform="translate(47.1 76) rotate(53.4)"/>
+    <use href="#pied-av" transform="translate(41.1 80.5) rotate(14)"/>
+    <use href="#ongles" transform="translate(41.1 80.5) rotate(14)"/>
+    <use href="#torse" transform="translate(47.4 68.3) rotate(9)"/>
+    <use href="#tete" transform="translate(60 47.2) rotate(0.6)"/>
+    <use href="#oreille" transform="translate(53 43.3) rotate(6.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(41 42.3) rotate(3.9)"/>
+      <use href="#avant-bras" transform="translate(39.9 57.5) rotate(10.5)"/>
+    </g>
+    <use href="#bras-av" transform="translate(41 42.3) rotate(3.9)"/>
+    <use href="#avant-bras-av" transform="translate(39.9 57.5) rotate(10.5)"/>
+    <use href="#poing-av" transform="translate(37.4 71.5)"/>
+  </g>
+  <g id="marche-4" transform="translate(288 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(56.5 46.5) rotate(23.5)"/>
+      <use href="#avant-bras" transform="translate(50.4 60.4) rotate(-5.8)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(56.5 46.5) rotate(23.5)"/>
+    <use href="#avant-bras-ar" transform="translate(50.4 60.4) rotate(-5.8)"/>
+    <use href="#poing-ar" transform="translate(51.8 74.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(39.5 70.6) rotate(-61.7)"/>
+      <use href="#tibia" transform="translate(46.6 74.5) rotate(-52.8)"/>
+      <use href="#pied" transform="translate(52.7 79.1) rotate(-12)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(39.5 70.6) rotate(-61.7)"/>
+    <use href="#tibia-ar" transform="translate(46.6 74.5) rotate(-52.8)"/>
+    <use href="#pied-ar" transform="translate(52.7 79.1) rotate(-12)"/>
+    <use href="#ongles" transform="translate(52.7 79.1) rotate(-12)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(50.9 71) rotate(59.4)"/>
+      <use href="#tibia" transform="translate(43.8 75.2) rotate(68.3)"/>
+      <use href="#pied" transform="translate(36.7 77.9) rotate(34)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(50.9 71) rotate(59.4)"/>
+    <use href="#tibia-av" transform="translate(43.8 75.2) rotate(68.3)"/>
+    <use href="#pied-av" transform="translate(36.7 77.9) rotate(34)"/>
+    <use href="#ongles" transform="translate(36.7 77.9) rotate(34)"/>
+    <use href="#torse" transform="translate(45.1 69.8) rotate(2)"/>
+    <use href="#tete" transform="translate(55 47.3) rotate(2.8)"/>
+    <use href="#oreille" transform="translate(48.2 43.2) rotate(12.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(35.6 44.8) rotate(-22.6)"/>
+      <use href="#avant-bras" transform="translate(41.4 58.8) rotate(-16.1)"/>
+    </g>
+    <use href="#bras-av" transform="translate(35.6 44.8) rotate(-22.6)"/>
+    <use href="#avant-bras-av" transform="translate(41.4 58.8) rotate(-16.1)"/>
+    <use href="#poing-av" transform="translate(45.3 72.5) rotate(-12)"/>
+  </g>
+  <g id="marche-5" transform="translate(384 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(59.4 44.1) rotate(6.7)"/>
+      <use href="#avant-bras" transform="translate(57.6 59.2) rotate(0.2)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(59.4 44.1) rotate(6.7)"/>
+    <use href="#avant-bras-ar" transform="translate(57.6 59.2) rotate(0.2)"/>
+    <use href="#poing-ar" transform="translate(57.5 73.5)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(40.7 67) rotate(-31.8)"/>
+      <use href="#tibia" transform="translate(45.1 73.9) rotate(-22.9)"/>
+      <use href="#pied" transform="translate(48 80.9)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(40.7 67) rotate(-31.8)"/>
+    <use href="#tibia-ar" transform="translate(45.1 73.9) rotate(-22.9)"/>
+    <use href="#pied-ar" transform="translate(48 80.9)"/>
+    <use href="#ongles" transform="translate(48 80.9)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(52.1 68.1) rotate(2)"/>
+      <use href="#tibia" transform="translate(51.8 76.3) rotate(84.4)"/>
+      <use href="#pied" transform="translate(44.2 77.1) rotate(10)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(52.1 68.1) rotate(2)"/>
+    <use href="#tibia-av" transform="translate(51.8 76.3) rotate(84.4)"/>
+    <use href="#pied-av" transform="translate(44.2 77.1) rotate(10)"/>
+    <use href="#ongles" transform="translate(44.2 77.1) rotate(10)"/>
+    <use href="#torse" transform="translate(46.5 66.6) rotate(6)"/>
+    <use href="#tete" transform="translate(58 44.9) rotate(-0.6)"/>
+    <use href="#oreille" transform="translate(50.9 41.2) rotate(-4.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(38.7 41) rotate(-9.1)"/>
+      <use href="#avant-bras" transform="translate(41.1 56) rotate(-2.6)"/>
+    </g>
+    <use href="#bras-av" transform="translate(38.7 41) rotate(-9.1)"/>
+    <use href="#avant-bras-av" transform="translate(41.1 56) rotate(-2.6)"/>
+    <use href="#poing-av" transform="translate(41.7 70.2) rotate(-6)"/>
+  </g>
+  <g id="marche-6" transform="translate(480 0)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(61.5 46.5) rotate(18.1)"/>
+      <use href="#avant-bras" transform="translate(56.7 60.9) rotate(-40.8)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(61.5 46.5) rotate(18.1)"/>
+    <use href="#avant-bras-ar" transform="translate(56.7 60.9) rotate(-40.8)"/>
+    <use href="#poing-ar" transform="translate(66 71.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(41.6 68.3) rotate(-7.8)"/>
+      <use href="#tibia" transform="translate(42.8 76.5) rotate(34)"/>
+      <use href="#pied" transform="translate(38.5 82.8) rotate(14)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(41.6 68.3) rotate(-7.8)"/>
+    <use href="#tibia-ar" transform="translate(42.8 76.5) rotate(34)"/>
+    <use href="#pied-ar" transform="translate(38.5 82.8) rotate(14)"/>
+    <use href="#ongles" transform="translate(38.5 82.8) rotate(14)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(52.9 70.1) rotate(-68.4)"/>
+      <use href="#tibia" transform="translate(60.5 73.2) rotate(40.2)"/>
+      <use href="#pied" transform="translate(55.6 79) rotate(-18)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(52.9 70.1) rotate(-68.4)"/>
+    <use href="#tibia-av" transform="translate(60.5 73.2) rotate(40.2)"/>
+    <use href="#pied-av" transform="translate(55.6 79) rotate(-18)"/>
+    <use href="#ongles" transform="translate(55.6 79) rotate(-18)"/>
+    <use href="#torse" transform="translate(47.4 68.3) rotate(9)"/>
+    <use href="#tete" transform="translate(60 47.2) rotate(1.6)"/>
+    <use href="#oreille" transform="translate(53.1 43.2) rotate(5.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(41 42.3) rotate(13.3)"/>
+      <use href="#avant-bras" transform="translate(37.5 57.1) rotate(19.8)"/>
+    </g>
+    <use href="#bras-av" transform="translate(41 42.3) rotate(13.3)"/>
+    <use href="#avant-bras-av" transform="translate(37.5 57.1) rotate(19.8)"/>
+    <use href="#poing-av" transform="translate(32.7 70.5) rotate(6)"/>
+  </g>
+
+  <!-- Ligne 2 : poings -->
+  <g id="poings-1" transform="translate(0 96)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(55.6 44.2) rotate(-10.9)"/>
+      <use href="#avant-bras" transform="translate(58.5 59.1) rotate(-17.4)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(55.6 44.2) rotate(-10.9)"/>
+    <use href="#avant-bras-ar" transform="translate(58.5 59.1) rotate(-17.4)"/>
+    <use href="#poing-ar" transform="translate(62.7 72.7)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(39.5 68.9) rotate(-23.2)"/>
+      <use href="#tibia" transform="translate(42.7 76.4) rotate(33.2)"/>
+      <use href="#pied" transform="translate(38.5 82.8)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(39.5 68.9) rotate(-23.2)"/>
+    <use href="#tibia-ar" transform="translate(42.7 76.4) rotate(33.2)"/>
+    <use href="#pied-ar" transform="translate(38.5 82.8)"/>
+    <use href="#ongles" transform="translate(38.5 82.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(50.9 68.9) rotate(-36.7)"/>
+      <use href="#tibia" transform="translate(55.7 75.5) rotate(15.5)"/>
+      <use href="#pied" transform="translate(53.7 82.8)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(50.9 68.9) rotate(-36.7)"/>
+    <use href="#tibia-av" transform="translate(55.7 75.5) rotate(15.5)"/>
+    <use href="#pied-av" transform="translate(53.7 82.8)"/>
+    <use href="#ongles" transform="translate(53.7 82.8)"/>
+    <use href="#torse" transform="translate(45.1 68)"/>
+    <use href="#tete" transform="translate(54.3 45.1)"/>
+    <use href="#oreille" transform="translate(47.2 41.4)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(34.7 43.2)"/>
+      <use href="#avant-bras" transform="translate(34.7 58.5) rotate(6.5)"/>
+    </g>
+    <use href="#bras-av" transform="translate(34.7 43.2)"/>
+    <use href="#avant-bras-av" transform="translate(34.7 58.5) rotate(6.5)"/>
+    <use href="#poing-av" transform="translate(33.1 72.6)"/>
+  </g>
+  <g id="poings-2" transform="translate(96 96)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(51 46.4) rotate(30.4)"/>
+      <use href="#avant-bras" transform="translate(43.3 59.5) rotate(-82.7)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(51 46.4) rotate(30.4)"/>
+    <use href="#avant-bras-ar" transform="translate(43.3 59.5) rotate(-82.7)"/>
+    <use href="#poing-ar" transform="translate(57.5 61.3)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(36.7 72.1) rotate(-49.9)"/>
+      <use href="#tibia" transform="translate(43 77.5) rotate(45.1)"/>
+      <use href="#pied" transform="translate(37.5 82.8)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(36.7 72.1) rotate(-49.9)"/>
+    <use href="#tibia-ar" transform="translate(43 77.5) rotate(45.1)"/>
+    <use href="#pied-ar" transform="translate(37.5 82.8)"/>
+    <use href="#ongles" transform="translate(37.5 82.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(48.1 71.4) rotate(-61.9)"/>
+      <use href="#tibia" transform="translate(55.2 75.2) rotate(4.6)"/>
+      <use href="#pied" transform="translate(54.6 82.8)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(48.1 71.4) rotate(-61.9)"/>
+    <use href="#tibia-av" transform="translate(55.2 75.2) rotate(4.6)"/>
+    <use href="#pied-av" transform="translate(54.6 82.8)"/>
+    <use href="#ongles" transform="translate(54.6 82.8)"/>
+    <use href="#torse" transform="translate(42.3 70.8) rotate(-4)"/>
+    <use href="#tete" transform="translate(49.8 47.4) rotate(2.4)"/>
+    <use href="#oreille" transform="translate(43 43.3) rotate(12.4)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(30.1 46.9) rotate(-46)"/>
+      <use href="#avant-bras" transform="translate(41.1 57.4) rotate(66.2)"/>
+    </g>
+    <use href="#bras-av" transform="translate(30.1 46.9) rotate(-46)"/>
+    <use href="#avant-bras-av" transform="translate(41.1 57.4) rotate(66.2)"/>
+    <use href="#poing-av" transform="translate(28.1 63.2)"/>
+  </g>
+  <g id="poings-3" transform="translate(192 96)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(35.2 69.5) rotate(-33.3)"/>
+      <use href="#tibia" transform="translate(39.6 76.3) rotate(31.9)"/>
+      <use href="#pied" transform="translate(35.6 82.8)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(35.2 69.5) rotate(-33.3)"/>
+    <use href="#tibia-ar" transform="translate(39.6 76.3) rotate(31.9)"/>
+    <use href="#pied-ar" transform="translate(35.6 82.8)"/>
+    <use href="#ongles" transform="translate(35.6 82.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(46.1 66.3) rotate(-39.2)"/>
+      <use href="#tibia" transform="translate(51.3 72.7) rotate(-30.3)"/>
+      <use href="#pied" transform="translate(55.1 79.3) rotate(-18)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(46.1 66.3) rotate(-39.2)"/>
+    <use href="#tibia-av" transform="translate(51.3 72.7) rotate(-30.3)"/>
+    <use href="#pied-av" transform="translate(55.1 79.3) rotate(-18)"/>
+    <use href="#ongles" transform="translate(55.1 79.3) rotate(-18)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(43.5 40.1) rotate(-211.7)"/>
+      <use href="#avant-bras" transform="translate(35.6 27.2) rotate(-132.4)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(43.5 40.1) rotate(-211.7)"/>
+    <use href="#avant-bras-ar" transform="translate(35.6 27.2) rotate(-132.4)"/>
+    <use href="#poing-ar" transform="translate(46.1 17.6) rotate(160)"/>
+    <use href="#torse" transform="translate(40.4 67) rotate(-16) scale(0.95 1.05)"/>
+    <use href="#tete" transform="translate(42.6 41.4) rotate(7.6)"/>
+    <use href="#oreille" transform="translate(36.1 36.8) rotate(25.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(23.2 45) rotate(-212.3)"/>
+      <use href="#avant-bras" transform="translate(15.1 32.1) rotate(-144.8)"/>
+    </g>
+    <use href="#bras-av" transform="translate(23.2 45) rotate(-212.3)"/>
+    <use href="#avant-bras-av" transform="translate(15.1 32.1) rotate(-144.8)"/>
+    <use href="#poing-av" transform="translate(23.3 20.5) rotate(160)"/>
+  </g>
+  <g id="poings-4" transform="translate(288 96)">
+    <use href="#ombre"/>
+    <use href="#fissures" transform="translate(71.8 87) scale(1.30 1.30)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(65 63.6) rotate(12)"/>
+      <use href="#avant-bras" transform="translate(61.9 78.4) rotate(-105.7)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(65 63.6) rotate(12)"/>
+    <use href="#avant-bras-ar" transform="translate(61.9 78.4) rotate(-105.7)"/>
+    <use href="#poing-ar" transform="translate(75.5 74.6)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(41.5 74.9) rotate(14.6)"/>
+      <use href="#tibia" transform="translate(39.5 82.8) rotate(89.9)"/>
+      <use href="#pied" transform="translate(31.9 82.8) rotate(16)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(41.5 74.9) rotate(14.6)"/>
+    <use href="#tibia-ar" transform="translate(39.5 82.8) rotate(89.9)"/>
+    <use href="#pied-ar" transform="translate(31.9 82.8) rotate(16)"/>
+    <use href="#ongles" transform="translate(31.9 82.8) rotate(16)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(51.8 79.8) rotate(-118.6)"/>
+      <use href="#tibia" transform="translate(58.9 75.9) rotate(26)"/>
+      <use href="#pied" transform="translate(55.6 82.8)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(51.8 79.8) rotate(-118.6)"/>
+    <use href="#tibia-av" transform="translate(58.9 75.9) rotate(26)"/>
+    <use href="#pied-av" transform="translate(55.6 82.8)"/>
+    <use href="#ongles" transform="translate(55.6 82.8)"/>
+    <use href="#torse" transform="translate(47 76.5) rotate(26) scale(1.18 0.82)"/>
+    <use href="#tete" transform="translate(63.5 65.6) rotate(-1.6)"/>
+    <use href="#oreille" transform="translate(56.3 62) rotate(-25.6)"/>
+    <use href="#choc" transform="translate(82.2 86) scale(0.62 0.80)"/>
+    <use href="#choc" transform="translate(53.7 87) scale(0.60 0.50)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(46.6 53.7) rotate(-33.8)"/>
+      <use href="#avant-bras" transform="translate(55 66.3) rotate(-40.3)"/>
+    </g>
+    <use href="#bras-av" transform="translate(46.6 53.7) rotate(-33.8)"/>
+    <use href="#avant-bras-av" transform="translate(55 66.3) rotate(-40.3)"/>
+    <use href="#poing-av" transform="translate(64.2 77.3)"/>
+  </g>
+  <g id="poings-5" transform="translate(384 96)">
+    <use href="#ombre"/>
+    <use href="#fissures" transform="translate(71.8 87) scale(1.30 1.30)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(63.3 57.3) rotate(16.7)"/>
+      <use href="#avant-bras" transform="translate(58.9 71.8) rotate(-75)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(63.3 57.3) rotate(16.7)"/>
+    <use href="#avant-bras-ar" transform="translate(58.9 71.8) rotate(-75)"/>
+    <use href="#poing-ar" transform="translate(72.7 75.5)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(40.4 73) rotate(-5.2)"/>
+      <use href="#tibia" transform="translate(41.2 81.2) rotate(77.4)"/>
+      <use href="#pied" transform="translate(33.8 82.8) rotate(8)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(40.4 73) rotate(-5.2)"/>
+    <use href="#tibia-ar" transform="translate(41.2 81.2) rotate(77.4)"/>
+    <use href="#pied-ar" transform="translate(33.8 82.8) rotate(8)"/>
+    <use href="#ongles" transform="translate(33.8 82.8) rotate(8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(51.1 76.9) rotate(-95.3)"/>
+      <use href="#tibia" transform="translate(59.3 76.1) rotate(28.8)"/>
+      <use href="#pied" transform="translate(55.6 82.8)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(51.1 76.9) rotate(-95.3)"/>
+    <use href="#tibia-av" transform="translate(59.3 76.1) rotate(28.8)"/>
+    <use href="#pied-av" transform="translate(55.6 82.8)"/>
+    <use href="#ongles" transform="translate(55.6 82.8)"/>
+    <use href="#torse" transform="translate(46.1 74) rotate(20) scale(1.09 0.91)"/>
+    <use href="#tete" transform="translate(61.8 58.6) rotate(2)"/>
+    <use href="#oreille" transform="translate(54.8 54.6) rotate(-8)"/>
+    <use href="#poussiere" transform="translate(80.3 85)"/>
+    <use href="#poussiere" transform="translate(53.7 87) scale(0.80 0.80)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(44 49.3) rotate(-27.7)"/>
+      <use href="#avant-bras" transform="translate(51 62.8) rotate(-34.2)"/>
+    </g>
+    <use href="#bras-av" transform="translate(44 49.3) rotate(-27.7)"/>
+    <use href="#avant-bras-av" transform="translate(51 62.8) rotate(-34.2)"/>
+    <use href="#poing-av" transform="translate(59 74.6)"/>
+  </g>
+  <g id="poings-6" transform="translate(480 96)">
+    <use href="#ombre"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(57.1 47.3) rotate(3.4)"/>
+      <use href="#avant-bras" transform="translate(56.2 62.5) rotate(-49.5)"/>
+    </g>
+    <use href="#bras-ar" transform="translate(57.1 47.3) rotate(3.4)"/>
+    <use href="#avant-bras-ar" transform="translate(56.2 62.5) rotate(-49.5)"/>
+    <use href="#poing-ar" transform="translate(67 71.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(38.4 70.2) rotate(-31.4)"/>
+      <use href="#tibia" transform="translate(42.7 77.2) rotate(42.6)"/>
+      <use href="#pied" transform="translate(37.5 82.8)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(38.4 70.2) rotate(-31.4)"/>
+    <use href="#tibia-ar" transform="translate(42.7 77.2) rotate(42.6)"/>
+    <use href="#pied-ar" transform="translate(37.5 82.8)"/>
+    <use href="#ongles" transform="translate(37.5 82.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(49.8 71.4) rotate(-59.9)"/>
+      <use href="#tibia" transform="translate(56.8 75.5) rotate(16.7)"/>
+      <use href="#pied" transform="translate(54.6 82.8)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(49.8 71.4) rotate(-59.9)"/>
+    <use href="#tibia-av" transform="translate(56.8 75.5) rotate(16.7)"/>
+    <use href="#pied-av" transform="translate(54.6 82.8)"/>
+    <use href="#ongles" transform="translate(54.6 82.8)"/>
+    <use href="#torse" transform="translate(44.2 69.8) rotate(6)"/>
+    <use href="#tete" transform="translate(55.7 48.1) rotate(2.4)"/>
+    <use href="#oreille" transform="translate(48.8 44) rotate(2.4)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#bras" transform="translate(36.4 44.2) rotate(-17.6)"/>
+      <use href="#avant-bras" transform="translate(41 58.6) rotate(-11)"/>
+    </g>
+    <use href="#bras-av" transform="translate(36.4 44.2) rotate(-17.6)"/>
+    <use href="#avant-bras-av" transform="translate(41 58.6) rotate(-11)"/>
+    <use href="#poing-av" transform="translate(43.7 72.7)"/>
+  </g>
+</svg>

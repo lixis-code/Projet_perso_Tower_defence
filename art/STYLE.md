@@ -123,6 +123,29 @@ C'est ce qui rend le jeu lisible d'un coup d'œil. À respecter partout :
   `assets/textures/<categorie>/` à 2 pixels par unité, et des planches d'aperçu dans
   `art/apercu/`.
 
+## Animations
+
+Une animation est une **planche** : un seul SVG découpé en cases égales, 6 images par ligne, une
+ligne par action. Le jeu joue les images de gauche à droite.
+
+- Chaque pièce du personnage (tête, torse, bras, jambe, arme) est dessinée **une fois** dans
+  `<defs>`, puis posée dans chaque case par `<use>` avec sa propre position et sa rotation. On
+  n'écrit pas six fois le même dessin, et le personnage reste identique d'une image à l'autre.
+- **Ligne 1**, en boucle : déplacement (monstres, gardes) ou attente (archers et mages, qui ne
+  quittent pas leur tour). L'image 6 doit s'enchaîner avec l'image 1.
+- **Ligne 2** : attaque, tir ou soin. L'image 1 part de la pose de repos, 2 et 3 préparent le
+  geste (élan bien lisible), **l'image 4 est l'instant du coup ou du tir**, 5 et 6 reviennent au
+  repos. Le jeu applique les dégâts ou crée le projectile à l'image 4.
+- Les mouvements sont francs et exagérés : à la taille réelle, un écart de moins de 2 unités ne
+  se voit pas. Le corps participe (bascule, rebond, écrasement), pas seulement le bras.
+- Les pieds restent au même point d'ancrage dans toutes les cases : (24, 42) en 48x48, (32, 56)
+  en 64x64, (48, 86) en 96x96. L'ombre portée ne bouge pas, sauf pour un monstre volant, dont
+  le corps monte et descend au-dessus d'une ombre fixe.
+- Au moins 1 unité vide sur chaque bord de case, même en pleine extension : l'outil refuse une
+  case vide ou un dessin qui touche le bord.
+- Le projectile n'est pas dessiné une fois parti : c'est une texture à part.
+- `art/apercu/animations.html` joue toutes les planches ; l'outil la refait à chaque rendu.
+
 ## Règles par catégorie
 
 ### Tours (`tours`, 64x96)
@@ -136,9 +159,18 @@ C'est ce qui rend le jeu lisible d'un coup d'œil. À respecter partout :
   bandes de fer et de rivets.
 - Une tour se reconnaît à sa silhouette et à son symbole (arc, cristal, canon, chaudron), pas
   seulement à sa couleur.
-- Niveaux `_n1`, `_n2`, `_n3` : même plan au sol et même symbole. Le n1 est en bois et pierre
-  brute ; le n2 ajoute de la pierre taillée, du fer et une bannière ; le n3 ajoute de l'or, des
-  pointes ou ornements, et un sommet plus haut.
+- Niveaux `_n1`, `_n2`, `_n3` : même plan au sol et même symbole, mais une matière dominante qui
+  change pour qu'on reconnaisse le niveau d'un coup d'œil. Le n1 est surtout en bois ; le n2 mêle
+  pierre et bois cerclés de fer ; le n3 est entièrement en pierre taillée, garni d'or, avec un
+  sommet plus haut.
+- Les cinq tours : `tour_archer`, `mortier`, `tour_mage_noir` (dégâts), `tour_mage_blanc`
+  (affaiblit les ennemis) et `poste_garde` (déploie des gardes, n'attaque pas).
+- **Occupants** : les archers (1, 2 puis 3 selon le niveau) et le mage ne sont pas dessinés sur la
+  tour, le jeu les pose sur sa plateforme. Le sommet reste donc ouvert et dégagé. Pour qu'ils
+  soient bien *dans* la tour, `<tour>_nX_avant` (64x96, même cadrage) redessine seulement le
+  parapet avant : le jeu affiche la tour, les occupants, puis ce parapet.
+- Tir du mortier : `mortier_nX_tir`, planche 64x96 de 6 images sur une ligne. La tour entière y
+  figure, seuls la bouche à feu, la flamme et la fumée bougent.
 - Arme qui pivote : `<tour>_arme` en 32x32, vue de dessus, pointant vers la droite (angle 0),
   avec le centre de rotation au centre de l'image.
 
@@ -147,10 +179,22 @@ C'est ce qui rend le jeu lisible d'un coup d'œil. À respecter partout :
   partie du cadre : un gobelin de base mesure environ 24 unités dans un cadre de 32.
 - Vus de trois quarts en léger surplomb, tournés vers la droite ; le jeu les retourne pour la
   gauche. Les pieds sont dans le dernier sixième de l'image, avec l'ombre portée dessous.
-- Animation de marche facultative : `<monstre>_marche_0` et `_marche_1`, au même cadrage. Seuls
-  les jambes et un léger rebond changent. Le sprite fixe s'appelle `<monstre>`.
+- Fichier : `<monstre>_anim`, une planche de deux lignes (déplacement, attaque ; soin pour un
+  soigneur). La première image sert de sprite fixe. La case est plus grande que le monstre, pour
+  laisser de la place aux gestes : 48x48 pour les petits, 64x64 pour les moyens, 96x96 pour les
+  grands.
+- Hauteurs du corps, pour des tailles relatives crédibles : gobelin 24, chauve-souris 20 (ailes
+  de 36 d'envergure), chaman gobelin 28, loup 26 (et 42 de long), hobgobelin 36, orc 42, troll 64.
 - Plus un monstre est fort, plus il est grand, massif et chargé d'accents de camp (armure,
   cornes, crânes).
+
+### Unités alliées (`unites`)
+- Planches 48x48 de deux lignes, tournées vers la droite : `archer_anim`, `mage_noir_anim`,
+  `mage_blanc_anim` (attente, tir) et `garde_n1_anim`, `_n2_`, `_n3_` (marche, attaque).
+- Hauteurs : archer 24 et pas plus de 16 de large au repos (trois tiennent sur une tour), mages
+  28, gardes 28.
+- Mêmes proportions de figurine que les monstres, au camp allié : tissu `allie-*`, garnitures
+  `or-*`. Plus simples qu'un héros : ce sont des soldats anonymes.
 
 ### Héros (`heros`)
 - Sprite de jeu en 64x64, avec les mêmes conventions que les monstres : tourné vers la droite,

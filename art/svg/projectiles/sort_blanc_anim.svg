@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="32" viewBox="0 0 192 32">
+  <title>Sort du mage blanc, perle de brume claire à ruban ondulant, vol en boucle</title>
+  <!-- Idée : une perle de brume qui alourdit sa cible ; tout est rond, la spirale tourne d'un
+       tour complet en six images et le ruban ondule sur la même période. Tête fixe en (20,16). -->
+  <defs>
+    <path id="spirale" d="M0.4,0.6 Q-1.8,0.6 -1.6,-1.2 Q-1,-3.4 1.6,-2.8 Q4.2,-1.6 3,1.6 Q1.4,4.2 -1.8,3.6"/>
+    <g id="perle">
+      <circle cx="20" cy="16" r="6.4" fill="#c3dce8" stroke="#8fb3c7" stroke-width="1.6"/>
+      <circle cx="19.2" cy="15.2" r="5" fill="#eef7fb"/>
+    </g>
+    <!-- une position du ruban par image -->
+    <path id="r1" d="M20,10 Q12,11 4,12 Q12,21 20,22 Z"/>
+    <path id="r2" d="M20,10 Q12,13.6 4,14 Q12,23.6 20,22 Z"/>
+    <path id="r3" d="M20,10 Q12,13.6 4,18 Q12,23.6 20,22 Z"/>
+    <path id="r4" d="M20,10 Q12,11 4,20 Q12,21 20,22 Z"/>
+    <path id="r5" d="M20,10 Q12,8.4 4,18 Q12,18.4 20,22 Z"/>
+    <path id="r6" d="M20,10 Q12,8.4 4,14 Q12,18.4 20,22 Z"/>
+  </defs>
+
+  <g id="image-1">
+    <circle cx="20" cy="16" r="8.6" fill="#b2e6f0" opacity="0.6"/>
+    <use href="#r1" fill="#b2e6f0" stroke="#8fb3c7" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M18,13 Q12,13.4 7.5,13.2 Q12,18 18,18.4 Z" fill="#eef7fb"/>
+    <circle cx="7" cy="20.5" r="2" fill="#f5efdc" stroke="#8fb3c7" stroke-width="1"/>
+    <use href="#perle"/>
+    <use href="#spirale" transform="translate(20,16)" fill="none" stroke="#6cc3dc" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g id="image-2" transform="translate(32,0)">
+    <circle cx="20" cy="16" r="9.4" fill="#b2e6f0" opacity="0.6"/>
+    <use href="#r2" fill="#b2e6f0" stroke="#8fb3c7" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M18,13 Q12,15.6 7.5,15.2 Q12,20 18,18.6 Z" fill="#eef7fb"/>
+    <circle cx="9.5" cy="10" r="2.4" fill="#f5efdc" stroke="#8fb3c7" stroke-width="1"/>
+    <use href="#perle"/>
+    <use href="#spirale" transform="translate(20,16) rotate(60)" fill="none" stroke="#6cc3dc" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g id="image-3" transform="translate(64,0)">
+    <circle cx="20" cy="16" r="10.2" fill="#b2e6f0" opacity="0.5"/>
+    <use href="#r3" fill="#b2e6f0" stroke="#8fb3c7" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M18,13.4 Q12,16 7.5,18.4 Q12,20.8 18,19 Z" fill="#eef7fb"/>
+    <circle cx="6" cy="11.5" r="2" fill="#f5efdc" stroke="#8fb3c7" stroke-width="1"/>
+    <use href="#perle"/>
+    <use href="#spirale" transform="translate(20,16) rotate(120)" fill="none" stroke="#6cc3dc" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g id="image-4" transform="translate(96,0)">
+    <circle cx="20" cy="16" r="11" fill="#b2e6f0" opacity="0.4"/>
+    <use href="#r4" fill="#b2e6f0" stroke="#8fb3c7" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M18,13.6 Q12,14 7.5,18.8 Q12,18.6 18,19 Z" fill="#eef7fb"/>
+    <circle cx="7" cy="11.5" r="2" fill="#f5efdc" stroke="#8fb3c7" stroke-width="1"/>
+    <use href="#perle"/>
+    <use href="#spirale" transform="translate(20,16) rotate(180)" fill="none" stroke="#6cc3dc" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g id="image-5" transform="translate(128,0)">
+    <circle cx="20" cy="16" r="10.2" fill="#b2e6f0" opacity="0.5"/>
+    <use href="#r5" fill="#b2e6f0" stroke="#8fb3c7" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M18,13.4 Q12,11.8 7.5,16.4 Q12,16 18,18.6 Z" fill="#eef7fb"/>
+    <circle cx="9.5" cy="22" r="2.4" fill="#f5efdc" stroke="#8fb3c7" stroke-width="1"/>
+    <use href="#perle"/>
+    <use href="#spirale" transform="translate(20,16) rotate(240)" fill="none" stroke="#6cc3dc" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g id="image-6" transform="translate(160,0)">
+    <circle cx="20" cy="16" r="9.4" fill="#b2e6f0" opacity="0.6"/>
+    <use href="#r6" fill="#b2e6f0" stroke="#8fb3c7" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M18,13 Q12,11.2 7.5,13.6 Q12,16 18,18.4 Z" fill="#eef7fb"/>
+    <circle cx="6" cy="20.5" r="2" fill="#f5efdc" stroke="#8fb3c7" stroke-width="1"/>
+    <use href="#perle"/>
+    <use href="#spirale" transform="translate(20,16) rotate(300)" fill="none" stroke="#6cc3dc" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+</svg>

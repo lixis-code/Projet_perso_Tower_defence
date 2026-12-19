@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+  <title>Tour d'archer, niveau 2 : galerie de pieux avant seule, à poser devant les archers</title>
+
+  <!-- Galerie : face avant en pieux pointus, débordant au-dessus du corps -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 28 L8 28.7 L11 33 L14 31 L17 34.6 L20 32.2 L23 35.5 L26 32.8 L29 36 L32 33 L35 36 L38 32.8 L41 35.5 L44 32.2 L47 34.6 L50 31 L53 33 L56 28.7 L59 28 L59 44 A27 8 0 0 1 5 44 Z" fill="#b5783f"/>
+    <!-- ombre propre, côté droit -->
+    <path d="M44 32.2 L47 34.6 L50 31 L53 33 L56 28.7 L59 28 L59 44 A27 8 0 0 1 44 50.8 Z" fill="#8a5530"/>
+    <!-- lumière, côté gauche -->
+    <path d="M5 28 L8 28.7 L11 33 L11 49.3 A27 8 0 0 1 5 44 Z" fill="#d9a25f"/>
+    <!-- joints entre les pieux et veinures -->
+    <g fill="none" stroke="#5a3420" stroke-width="1">
+      <path d="M11 33 L11 49.3"/>
+      <path d="M17 34.6 L17 50.8"/>
+      <path d="M23 35.5 L23 51.6"/>
+      <path d="M29 36 L29 52"/>
+      <path d="M35 36 L35 52"/>
+      <path d="M41 35.5 L41 51.6"/>
+      <path d="M47 34.6 L47 50.8"/>
+      <path d="M53 33 L53 49.3"/>
+      <path d="M14 35 L14 39"/>
+      <path d="M20 37 L19.5 40"/>
+      <path d="M50 35 L50.5 38.5"/>
+    </g>
+    <!-- cerclage de fer et rivets -->
+    <path d="M5 39 A27 8 0 0 0 59 39 L59 42 A27 8 0 0 1 5 42 Z" fill="#6b655e"/>
+    <path d="M5 39 A27 8 0 0 0 59 39" fill="none" stroke="#958d82" stroke-width="1"/>
+    <g fill="#c2baad">
+      <circle cx="8" cy="43" r="1"/>
+      <circle cx="16" cy="45.8" r="1"/>
+      <circle cx="48" cy="45.8" r="1"/>
+      <circle cx="56" cy="43" r="1"/>
+    </g>
+    <!-- contour de silhouette de la galerie -->
+    <path d="M5 28 L8 28.7 L11 33 L14 31 L17 34.6 L20 32.2 L23 35.5 L26 32.8 L29 36 L32 33 L35 36 L38 32.8 L41 35.5 L44 32.2 L47 34.6 L50 31 L53 33 L56 28.7 L59 28 L59 44 A27 8 0 0 1 5 44 Z" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Symbole : bouclier bleu frappé d'un arc bandé et de sa flèche -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="32" cy="44" r="8" fill="#2f5fb3"/>
+    <path d="M37.5 38.2 A8 8 0 0 1 32 52 A8 8 0 0 0 37.5 38.2 Z" fill="#1f3f7a"/>
+    <path d="M26 40 A8 8 0 0 1 30 36.3" fill="none" stroke="#5b8ee0" stroke-width="2"/>
+    <!-- corde -->
+    <path d="M28.5 38 L28.5 50" fill="none" stroke="#f5efdc" stroke-width="1"/>
+    <!-- branche de l'arc, cernée -->
+    <path d="M28.5 38 Q38 44 28.5 50" fill="none" stroke="#2b1f1a" stroke-width="3.5"/>
+    <path d="M28.5 38 Q38 44 28.5 50" fill="none" stroke="#d9a25f" stroke-width="1.8"/>
+    <!-- flèche -->
+    <path d="M26 44 L36 44" fill="none" stroke="#f5efdc" stroke-width="1.5"/>
+    <path d="M39.5 44 L35.5 41.5 L35.5 46.5 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="32" cy="44" r="8" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+</svg>
