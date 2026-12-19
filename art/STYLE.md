@@ -136,6 +136,10 @@ ligne par action. Le jeu joue les images de gauche à droite.
 - **Ligne 2** : attaque, tir ou soin. L'image 1 part de la pose de repos, 2 et 3 préparent le
   geste (élan bien lisible), **l'image 4 est l'instant du coup ou du tir**, 5 et 6 reviennent au
   repos. Le jeu applique les dégâts ou crée le projectile à l'image 4.
+- **Ligne 3**, jouée une seule fois : mort (monstres et gardes ; archers et mages ne meurent pas).
+  1 = le coup reçu, 2 à 4 = la chute, 5 = le corps touche le sol avec un petit rebond ou un nuage
+  de poussière, 6 = corps immobile au sol, que le jeu fait ensuite disparaître en fondu. Ton léger :
+  ni sang ni blessure. La chute est propre à chaque personnage.
 - Les mouvements sont francs et exagérés : à la taille réelle, un écart de moins de 2 unités ne
   se voit pas. Le corps participe (bascule, rebond, écrasement), pas seulement le bras.
 - Les pieds restent au même point d'ancrage dans toutes les cases : (24, 42) en 48x48, (32, 56)
@@ -179,8 +183,8 @@ ligne par action. Le jeu joue les images de gauche à droite.
   partie du cadre : un gobelin de base mesure environ 24 unités dans un cadre de 32.
 - Vus de trois quarts en léger surplomb, tournés vers la droite ; le jeu les retourne pour la
   gauche. Les pieds sont dans le dernier sixième de l'image, avec l'ombre portée dessous.
-- Fichier : `<monstre>_anim`, une planche de deux lignes (déplacement, attaque ; soin pour un
-  soigneur). La première image sert de sprite fixe. La case est plus grande que le monstre, pour
+- Fichier : `<monstre>_anim`, une planche de trois lignes (déplacement, attaque ou soin pour un
+  soigneur, mort). La première image sert de sprite fixe. La case est plus grande que le monstre, pour
   laisser de la place aux gestes : 48x48 pour les petits, 64x64 pour les moyens, 96x96 pour les
   grands.
 - Hauteurs du corps, pour des tailles relatives crédibles : gobelin 24, chauve-souris 20 (ailes
@@ -189,8 +193,8 @@ ligne par action. Le jeu joue les images de gauche à droite.
   cornes, crânes).
 
 ### Unités alliées (`unites`)
-- Planches 48x48 de deux lignes, tournées vers la droite : `archer_anim`, `mage_noir_anim`,
-  `mage_blanc_anim` (attente, tir) et `garde_n1_anim`, `_n2_`, `_n3_` (marche, attaque).
+- Planches 48x48 tournées vers la droite : `archer_anim`, `mage_noir_anim`, `mage_blanc_anim`
+  (attente, tir) et `garde_n1_anim`, `_n2_`, `_n3_` (marche, attaque, mort).
 - Hauteurs : archer 24 et pas plus de 16 de large au repos (trois tiennent sur une tour), mages
   28, gardes 28.
 - Mêmes proportions de figurine que les monstres, au camp allié : tissu `allie-*`, garnitures

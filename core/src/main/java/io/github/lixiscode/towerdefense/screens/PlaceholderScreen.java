@@ -4,6 +4,7 @@ import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import io.github.lixiscode.towerdefense.Main;
+import io.github.lixiscode.towerdefense.ui.Clicks;
 import io.github.lixiscode.towerdefense.ui.UiSkin;
 
 /** Écran provisoire pour une section pas encore faite, avec un retour au menu. */
@@ -24,10 +25,9 @@ public class PlaceholderScreen extends BaseScreen {
         Table root = createRoot();
         root.add(new Label(title == null ? "" : title, skin, UiSkin.TEXT_TITLE)).padBottom(16f).row();
         root.add(new Label("Bientôt disponible", skin, UiSkin.TEXT_MUTED)).padBottom(48f).row();
-
         TextButton back = new TextButton("Retour", skin);
         back.setName("Retour");
-        onClick(back, this::onBack);
+        Clicks.onClick(back, this::onBack);
         root.add(back).size(BACK_WIDTH, BACK_HEIGHT);
     }
 

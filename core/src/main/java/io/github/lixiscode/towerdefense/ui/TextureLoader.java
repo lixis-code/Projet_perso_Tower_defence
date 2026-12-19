@@ -16,6 +16,9 @@ import io.github.lixiscode.towerdefense.log.GameLog;
  * l'appelant reçoit {@code null} pour choisir son remplaçant, ou un carré de remplacement bien visible.
  */
 final class TextureLoader {
+    /** Pixels de texture par unité d'affichage : les PNG sont en double résolution. */
+    static final float PIXELS_PER_UNIT = 2f;
+
     private static final String TAG = "Textures";
     /** Dossier des PNG produits par {@code tools:art}, relatif aux assets. */
     private static final String TEXTURE_DIR = "textures/";

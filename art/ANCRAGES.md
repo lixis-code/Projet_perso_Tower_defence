@@ -23,6 +23,8 @@ Ordre d'affichage : tour, occupants dans l'ordre du tableau, puis `_avant`.
 | Départ du sort du mage noir | (36, 34) |
 | Départ du sort du mage blanc | (38, 25) |
 
+Les gardes et les monstres ont une ligne 3 (mort), jouée une fois puis effacée en fondu.
+
 Marche des gardes : avancer d'environ 3 unités par image, sinon les pieds glissent.
 
 ## Projectiles
@@ -43,3 +45,7 @@ image pour que les pieds ne glissent pas : vitesse = pas x images par seconde.
 | Orc | 64 | 6,2 |
 | Troll | 96 | 10 |
 | Chauve-souris | 48 | vole, libre ; viser 20 unités au-dessus du sol |
+
+## Décors, emplacements et bannières
+
+Leurs points d'ancrage sont lus par le jeu dans `assets/data/ancrages.json` (y compté depuis le haut, comme dans les SVG). Tout nouveau décor posé sur une carte doit y être ajouté.

@@ -60,6 +60,39 @@ public final class UiSkin {
     /** Fond du menu principal, une carte du monde sur parchemin ; absent du skin si l'image manque. */
     public static final String DRAWABLE_MENU_BACKGROUND = "carte_monde";
 
+    /** Style des prix et du compte à rebours, blanc pour être teinté. */
+    public static final String TEXT_PRICE = "price";
+    /** Panneau uni dessiné par code. */
+    public static final String DRAWABLE_PANEL = "panel";
+    /** Anneau des menus en cercle. */
+    public static final String DRAWABLE_MENU_RING = "anneau_menu";
+    /** Icône des vies et des points de vie. */
+    public static final String ICON_LIVES = "icone_vie";
+    /** Icône des vagues. */
+    public static final String ICON_WAVE = "icone_vague";
+    /** Icône des dégâts. */
+    public static final String ICON_DAMAGE = "icone_degats";
+    /** Icône de la cadence. */
+    public static final String ICON_RATE = "icone_cadence";
+    /** Icône de la portée. */
+    public static final String ICON_RANGE = "icone_portee";
+    /** Icône de l'armure. */
+    public static final String ICON_ARMOR = "icone_armure";
+    /** Style du bouton rond vide, où l'on pose une image. */
+    public static final String STYLE_ROUND = "bouton_rond";
+    /** Style de l'encoche verte de validation. */
+    public static final String STYLE_CONFIRM = "bouton_valider";
+    /** Style du bouton d'amélioration d'une tour. */
+    public static final String STYLE_UPGRADE = "bouton_monter_niveau";
+    /** Style du bouton de vente. */
+    public static final String STYLE_SELL = "bouton_vendre";
+    /** Style du bouton de ralliement des gardes. */
+    public static final String STYLE_RALLY = "bouton_ralliement";
+    /** Style du bouton de lancement d'une vague. */
+    public static final String STYLE_WAVE = "bouton_vague";
+    /** Style du bouton de retour. */
+    public static final String STYLE_BACK = "bouton_retour";
+
     /** Côté de la texture des panneaux dessinés par code, en pixels. */
     private static final int PANEL_TEXTURE = 64;
     /** Rayon des coins des panneaux dessinés par code, en pixels de texture. */
@@ -75,6 +108,12 @@ public final class UiSkin {
     private static final String[] IMAGE_BUTTONS = {
         "bouton_quitter", "bouton_parametres", "bouton_succes", "bouton_boutique", "bouton_defis",
         "bouton_ameliorations", "bouton_hall_heros", "bouton_encyclopedie", STYLE_LEVEL_TO_PLAY, STYLE_LEVEL_WON,
+        STYLE_ROUND, STYLE_CONFIRM, STYLE_UPGRADE, STYLE_SELL, STYLE_RALLY, STYLE_WAVE, STYLE_BACK,
+    };
+    /** Images simples de art/svg/interface, enregistrées sous leur propre nom. */
+    private static final String[] IMAGES = {
+        DRAWABLE_STAR, DRAWABLE_STAR_EMPTY, DRAWABLE_MENU_RING, ICON_LIVES, ICON_WAVE, ICON_DAMAGE, ICON_RATE, ICON_RANGE,
+        ICON_ARMOR,
     };
     /** Teinte d'un bouton-image survolé. */
     private static final Color OVER_TINT = new Color(0.9f, 0.9f, 0.9f, 1f);
@@ -99,8 +138,9 @@ public final class UiSkin {
         skin.add(DRAWABLE_PLAQUE, plaque(skin), Drawable.class);
         skin.add(DRAWABLE_GOLD, image(skin, "interface/icone_or"), Drawable.class);
         skin.add(DRAWABLE_GEMS, image(skin, "interface/icone_gemme"), Drawable.class);
-        skin.add(DRAWABLE_STAR, image(skin, "interface/etoile"), Drawable.class);
-        skin.add(DRAWABLE_STAR_EMPTY, image(skin, "interface/etoile_vide"), Drawable.class);
+        for (String id : IMAGES) {
+            skin.add(id, image(skin, "interface/" + id), Drawable.class);
+        }
         addOptionalImage(skin, DRAWABLE_MENU_BACKGROUND, "cartes/carte_monde");
         return skin;
     }
@@ -120,6 +160,7 @@ public final class UiSkin {
             addTextStyle(skin, TEXT_AMOUNT, fonts.create(24), Palette.TEXT);
             addTextStyle(skin, TEXT_TITLE, fonts.create(48), Palette.TITLE);
             addTextStyle(skin, TEXT_CAPTION, fonts.create(19), Palette.TEXT);
+            addTextStyle(skin, TEXT_PRICE, fonts.create(20), Color.WHITE);
             BitmapFont buttonFont = fonts.create(22);
             skin.add("button", buttonFont);
             return buttonFont;
@@ -148,7 +189,7 @@ public final class UiSkin {
      * @param font police des boutons
      */
     private static void addTextButtonStyle(Skin skin, BitmapFont font) {
-        skin.add("panel", panel(skin, Palette.PANEL), Drawable.class);
+        skin.add(DRAWABLE_PANEL, panel(skin, Palette.PANEL), Drawable.class);
         TextButton.TextButtonStyle style = new TextButton.TextButtonStyle();
         style.up = panel(skin, Palette.BUTTON);
         style.over = panel(skin, Palette.BUTTON_OVER);
@@ -219,7 +260,8 @@ public final class UiSkin {
     private static TextureRegionDrawable image(Skin skin, String path) {
         Texture texture = TextureLoader.loadOrPlaceholder(skin, path);
         TextureRegionDrawable drawable = new TextureRegionDrawable(new TextureRegion(texture));
-        drawable.setMinSize(texture.getWidth() / 2f, texture.getHeight() / 2f);
+        drawable.setMinSize(texture.getWidth() / TextureLoader.PIXELS_PER_UNIT,
+            texture.getHeight() / TextureLoader.PIXELS_PER_UNIT);
         return drawable;
     }
 

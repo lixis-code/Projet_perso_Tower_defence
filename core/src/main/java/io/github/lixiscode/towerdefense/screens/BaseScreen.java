@@ -4,17 +4,14 @@ import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input;
 import com.badlogic.gdx.InputAdapter;
 import com.badlogic.gdx.InputMultiplexer;
+import com.badlogic.gdx.InputProcessor;
 import com.badlogic.gdx.ScreenAdapter;
-import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
-import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
-import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.ScreenUtils;
 import com.badlogic.gdx.utils.viewport.ExtendViewport;
 import io.github.lixiscode.towerdefense.Main;
-import io.github.lixiscode.towerdefense.log.GameLog;
 import io.github.lixiscode.towerdefense.ui.Palette;
 import java.util.Objects;
 
@@ -22,7 +19,7 @@ import java.util.Objects;
  * Écran d'interface : une scène Scene2D en 1280 × 720 unités, étendue pour remplir tout l'écran.
  * Sur un écran plus large ou plus haut, les éléments ancrés aux bords suivent les bords.
  * <p>
- * Fournit aux écrans les outils communs : table racine, clic sur un bouton, touche retour.
+ * Fournit aux écrans les outils communs : table racine, touche retour.
  */
 public abstract class BaseScreen extends ScreenAdapter {
     /** Largeur minimale de la scène, en unités d'interface. */
@@ -54,6 +51,25 @@ public abstract class BaseScreen extends ScreenAdapter {
     /** Réagit à la touche Échap au clavier ou au bouton retour sur Android. Par défaut, ne fait rien. */
     protected void onBack() {}
 
+    /** Dessine ce qui va sous l'interface, après l'effacement de l'écran. Par défaut, rien. */
+    protected void drawBehindInterface() {}
+
+    /**
+     * Fait avancer ce qui vit sous l'interface. Par défaut, rien.
+     *
+     * @param delta temps écoulé depuis l'image précédente, en secondes
+     */
+    protected void update(float delta) {}
+
+    /**
+     * Donne ce qui reçoit les clics que l'interface n'a pas pris. Par défaut, rien ne les reçoit.
+     *
+     * @return le récepteur
+     */
+    protected InputProcessor inputBehindInterface() {
+        return new InputAdapter();
+    }
+
     /**
      * Crée la table qui occupe tout l'écran et l'ajoute à la scène.
      *
@@ -66,28 +82,7 @@ public abstract class BaseScreen extends ScreenAdapter {
         return root;
     }
 
-    /**
-     * Branche une action sur le clic d'un bouton. Une erreur dans l'action est journalisée au lieu de
-     * faire planter le jeu.
-     *
-     * @param button bouton à écouter
-     * @param action action à lancer à chaque clic
-     */
-    protected static void onClick(Button button, Runnable action) {
-        Objects.requireNonNull(action, "Action manquante");
-        button.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                try {
-                    action.run();
-                } catch (RuntimeException e) {
-                    GameLog.error("Interface", "Erreur pendant le clic sur « " + button.getName() + " ».", e);
-                }
-            }
-        });
-    }
-
-    /** Donne la main à cet écran : clics et touches vont à sa scène, puis à la touche retour. */
+    /** Donne la main à cet écran : clics et touches vont à sa scène, à ce qui est dessous, puis à la touche retour. */
     @Override
     public void show() {
         InputAdapter keys = new InputAdapter() {
@@ -100,7 +95,7 @@ public abstract class BaseScreen extends ScreenAdapter {
                 return false;
             }
         };
-        Gdx.input.setInputProcessor(new InputMultiplexer(stage, keys));
+        Gdx.input.setInputProcessor(new InputMultiplexer(stage, inputBehindInterface(), keys));
     }
 
     /** Retire la main à cet écran quand un autre le remplace. */
@@ -122,14 +117,17 @@ public abstract class BaseScreen extends ScreenAdapter {
     }
 
     /**
-     * Efface l'écran, fait avancer puis dessine la scène.
+     * Efface l'écran, fait avancer la scène, puis la dessine par-dessus le fond propre à l'écran.
      *
      * @param delta temps écoulé depuis l'image précédente, en secondes
      */
     @Override
     public void render(float delta) {
         ScreenUtils.clear(Palette.BACKGROUND);
+        update(delta);
         stage.act(Math.min(delta, MAX_DELTA));
+        drawBehindInterface();
+        stage.getViewport().apply();
         stage.draw();
     }
 

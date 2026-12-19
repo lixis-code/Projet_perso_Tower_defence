@@ -7,6 +7,7 @@ import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import io.github.lixiscode.towerdefense.log.GameLog;
 import io.github.lixiscode.towerdefense.model.Wallet;
+import io.github.lixiscode.towerdefense.screens.LevelScreen;
 import io.github.lixiscode.towerdefense.screens.MainMenuScreen;
 import io.github.lixiscode.towerdefense.screens.PlaceholderScreen;
 import io.github.lixiscode.towerdefense.ui.UiSkin;
@@ -70,6 +71,15 @@ public class Main extends Game {
     /** Ouvre le menu principal. */
     public void showMainMenu() {
         changeScreen(() -> new MainMenuScreen(this));
+    }
+
+    /**
+     * Ouvre un niveau. Si son fichier manque ou est incorrect, l'écran actuel reste affiché.
+     *
+     * @param number numéro du niveau (1 ou plus)
+     */
+    public void showLevel(int number) {
+        changeScreen(() -> new LevelScreen(this, number));
     }
 
     /**

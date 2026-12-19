@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Icône des dégâts : épée courte à lame large, garde d'or</title>
+  <!-- Idée : glaive trapu de fantassin du royaume, pointe en haut à droite, lame très large pour rester
+       lisible à 24 pixels. -->
+  <defs>
+    <path id="lame" d="M18,29 L18,9 L24,2 L30,9 L30,29 Z"/>
+    <clipPath id="c-lame"><use href="#lame"/></clipPath>
+  </defs>
+  <g transform="rotate(45 24 24) translate(0 -1)" stroke-linejoin="round">
+    <rect x="21" y="32" width="6" height="11" fill="#8a5530" stroke="#2b1f1a" stroke-width="2"/>
+    <circle cx="24" cy="44" r="3.8" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+    <use href="#lame" fill="#c2baad"/>
+    <g clip-path="url(#c-lame)">
+      <rect x="24" y="0" width="8" height="30" fill="#958d82"/>
+      <rect x="18" y="0" width="3.2" height="30" fill="#f6f1e4"/>
+    </g>
+    <use href="#lame" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+    <rect x="12" y="28" width="24" height="6.5" rx="3" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+    <path d="M27,32.2 L33,32.2" stroke="#c98a1c" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M15,30.4 L21,30.4" stroke="#ffe58a" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

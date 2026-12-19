@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bouton de partie : retour au menu, flèche crème vers la gauche</title>
+  <!-- ===== Anneau commun aux boutons du menu ===== -->
+  <defs>
+    <circle id="anneau-bord" cx="48" cy="48" r="44"/>
+    <circle id="disque" cx="48" cy="48" r="34"/>
+    <clipPath id="c-anneau"><use href="#anneau-bord"/></clipPath>
+    <clipPath id="c-disque"><use href="#disque"/></clipPath>
+  </defs>
+
+  <!-- Anneau de fer : ombre propre (bas-droit) puis base décalée vers le haut-gauche -->
+  <g>
+    <use href="#anneau-bord" fill="#46423e"/>
+    <g clip-path="url(#c-anneau)">
+      <circle cx="46.5" cy="46.5" r="43.5" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut-gauche et éclat -->
+    <path d="M10.4,57.5 A39,39 0 0 1 38.5,10.2" fill="none" stroke="#958d82" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17.5,26.5 A38,38 0 0 1 27,16.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22.5" cy="20.5" r="1.4" fill="#f6f1e4"/>
+    <!-- contour extérieur -->
+    <use href="#anneau-bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="84.96" cy="63.31" r="2"/>
+    <circle cx="63.31" cy="84.96" r="2"/>
+    <circle cx="32.69" cy="84.96" r="2"/>
+    <circle cx="11.04" cy="63.31" r="2"/>
+    <circle cx="11.04" cy="32.69" r="2"/>
+    <circle cx="32.69" cy="11.04" r="2"/>
+    <circle cx="63.31" cy="11.04" r="2"/>
+    <circle cx="84.96" cy="32.69" r="2"/>
+  </g>
+
+  <!-- Liseré d'or entre l'anneau et la cuvette -->
+  <g fill="none">
+    <circle cx="48" cy="48" r="36.2" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="48" cy="48" r="35" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette sombre : ombre du rebord en haut à gauche (creux), fond fer-2 -->
+  <g>
+    <use href="#disque" fill="#2e2b29"/>
+    <g clip-path="url(#c-disque)">
+      <circle cx="50.5" cy="50.5" r="33" fill="#46423e"/>
+    </g>
+    <use href="#disque" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- ===== Fin de l'anneau commun ===== -->
+
+  <!-- Idée : flèche trapue couleur d'os clair ; crème pour ne pas se confondre avec la flèche d'or du niveau. -->
+  <defs>
+    <path id="fleche" d="M23,48 L46,26 L46,39 L70,39 L70,57 L46,57 L46,70 Z"/>
+    <clipPath id="c-fleche"><use href="#fleche"/></clipPath>
+  </defs>
+  <use href="#fleche" fill="#2b1f1a" stroke="#2b1f1a" stroke-width="5" stroke-linejoin="round"/>
+  <use href="#fleche" fill="#f5efdc"/>
+  <g clip-path="url(#c-fleche)">
+    <path d="M23,48 L41,57 L41,51 L65,51 L65,39 L72,39 L72,59 L48,59 L48,74 Z" fill="#d9d0b8"/>
+  </g>
+</svg>

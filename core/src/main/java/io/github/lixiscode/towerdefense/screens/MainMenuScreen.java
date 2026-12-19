@@ -7,11 +7,12 @@ import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
-import com.badlogic.gdx.utils.Align;
 import com.badlogic.gdx.utils.Scaling;
 import io.github.lixiscode.towerdefense.Main;
 import io.github.lixiscode.towerdefense.model.Currency;
 import io.github.lixiscode.towerdefense.model.Wallet;
+import io.github.lixiscode.towerdefense.ui.Clicks;
+import io.github.lixiscode.towerdefense.ui.Counter;
 import io.github.lixiscode.towerdefense.ui.LevelFlag;
 import io.github.lixiscode.towerdefense.ui.UiSkin;
 import java.util.EnumMap;
@@ -35,7 +36,7 @@ public class MainMenuScreen extends BaseScreen {
     private static final float GEMS_PANEL_WIDTH = 142f;
 
     /** Montant affiché pour chaque monnaie. */
-    private final Map<Currency, Label> amounts = new EnumMap<>(Currency.class);
+    private final Map<Currency, Counter> amounts = new EnumMap<>(Currency.class);
 
     /**
      * Construit le menu principal.
@@ -84,7 +85,7 @@ public class MainMenuScreen extends BaseScreen {
 
     /**
      * Pose au centre le drapeau d'un premier niveau pas encore gagné, pour juger l'image.
-     * Provisoire : il ira sur la carte quand les niveaux existeront.
+     * Provisoire : sa place sur la carte du monde reste à choisir.
      *
      * @return le drapeau
      */
@@ -93,7 +94,7 @@ public class MainMenuScreen extends BaseScreen {
     }
 
     /**
-     * Crée le drapeau d'un niveau ; le clic ouvre pour l'instant un écran d'attente.
+     * Crée le drapeau d'un niveau ; le clic ouvre ce niveau.
      *
      * @param number numéro du niveau
      * @param won    vrai si le niveau est gagné
@@ -102,8 +103,7 @@ public class MainMenuScreen extends BaseScreen {
      */
     private LevelFlag levelFlag(int number, boolean won, int stars) {
         LevelFlag flag = new LevelFlag(skin, number, won, stars);
-        String title = "Niveau " + number;
-        onClick(flag.banner(), () -> game.showPlaceholder(title));
+        Clicks.onClick(flag.banner(), () -> game.showLevel(number));
         return flag;
     }
 
@@ -127,29 +127,22 @@ public class MainMenuScreen extends BaseScreen {
     /** Met les compteurs à jour avec le contenu du porte-monnaie. */
     private void refreshWallet() {
         Wallet wallet = game.getWallet();
-        for (Map.Entry<Currency, Label> entry : amounts.entrySet()) {
+        for (Map.Entry<Currency, Counter> entry : amounts.entrySet()) {
             entry.getValue().setText(Wallet.format(wallet.get(entry.getKey())));
         }
     }
 
     /**
-     * Construit le compteur d'une monnaie : icône à gauche, montant aligné à droite, sur une plaque de fer.
+     * Construit le compteur d'une monnaie.
      *
      * @param currency monnaie affichée
      * @param icon     nom de son icône dans le skin
      * @return le compteur
      */
-    private Table currencyPanel(Currency currency, String icon) {
-        Label amount = new Label("", skin, UiSkin.TEXT_AMOUNT);
-        amount.setAlignment(Align.right);
-        amounts.put(currency, amount);
-
-        Table panel = new Table();
-        panel.setBackground(skin.getDrawable(UiSkin.DRAWABLE_PLAQUE));
-        panel.add(new Image(skin.getDrawable(icon))).size(UiSkin.CURRENCY_ICON_SIZE).padRight(9f);
-        panel.add(amount).growX();
-        panel.setName(icon);
-        return panel;
+    private Counter currencyPanel(Currency currency, String icon) {
+        Counter counter = new Counter(skin, icon);
+        amounts.put(currency, counter);
+        return counter;
     }
 
     /**
@@ -162,22 +155,7 @@ public class MainMenuScreen extends BaseScreen {
      * @return la cellule du bouton, pour régler ses marges
      */
     private Cell<Button> addTopButton(Table top, String style, String name, Runnable action) {
-        return top.add(imageButton(style, name, action)).size(UiSkin.TOP_BUTTON_SIZE);
-    }
-
-    /**
-     * Crée un bouton fait d'une seule image.
-     *
-     * @param style  nom du style du bouton dans le skin
-     * @param name   nom du bouton, pour le journal et les tests
-     * @param action action du clic
-     * @return le bouton
-     */
-    private Button imageButton(String style, String name, Runnable action) {
-        Button button = new Button(skin, style);
-        button.setName(name);
-        onClick(button, action);
-        return button;
+        return top.add(Clicks.imageButton(skin, style, name, action)).size(UiSkin.TOP_BUTTON_SIZE);
     }
 
     /**
@@ -189,7 +167,7 @@ public class MainMenuScreen extends BaseScreen {
      */
     private Table menuButton(String style, String title) {
         Table column = new Table();
-        column.add(imageButton(style, title, () -> game.showPlaceholder(title))).size(UiSkin.MENU_BUTTON_SIZE).row();
+        column.add(Clicks.imageButton(skin, style, title, () -> game.showPlaceholder(title))).size(UiSkin.MENU_BUTTON_SIZE).row();
         column.add(new Label(title, skin, UiSkin.TEXT_CAPTION)).padTop(3f);
         return column;
     }

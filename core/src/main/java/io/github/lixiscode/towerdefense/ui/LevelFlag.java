@@ -1,7 +1,6 @@
 package io.github.lixiscode.towerdefense.ui;
 
 import com.badlogic.gdx.scenes.scene2d.ui.Button;
-import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
@@ -43,7 +42,7 @@ public class LevelFlag extends Table {
         banner = new Button(skin, won ? UiSkin.STYLE_LEVEL_WON : UiSkin.STYLE_LEVEL_TO_PLAY);
         banner.setName("Niveau " + number);
         if (won) {
-            add(starRow(skin, stars)).padBottom(-STAR_OVERLAP).row();
+            add(new StarRow(skin, stars, STAR_SIZE)).padBottom(-STAR_OVERLAP).row();
         } else {
             add().height(STAR_SIZE - STAR_OVERLAP).row(); // garde les bannières alignées
         }
@@ -58,21 +57,5 @@ public class LevelFlag extends Table {
      */
     public Button banner() {
         return banner;
-    }
-
-    /**
-     * Construit la rangée d'étoiles : pleines pour celles obtenues, vides pour les autres.
-     *
-     * @param skin  skin de l'interface
-     * @param stars nombre d'étoiles obtenues
-     * @return la rangée
-     */
-    private static Table starRow(Skin skin, int stars) {
-        Table row = new Table();
-        for (int i = 0; i < MAX_STARS; i++) {
-            String star = i < stars ? UiSkin.DRAWABLE_STAR : UiSkin.DRAWABLE_STAR_EMPTY;
-            row.add(new Image(skin.getDrawable(star))).size(STAR_SIZE);
-        }
-        return row;
     }
 }

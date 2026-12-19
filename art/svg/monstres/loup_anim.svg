@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="128" viewBox="0 0 384 128">
-  <title>Loup des ronces animé : galop (ligne 1), bond et morsure (ligne 2)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="192" viewBox="0 0 384 192">
+  <title>Loup des ronces animé : galop (ligne 1), bond et morsure (ligne 2), roulé-boulé sur ses ronces (ligne 3)</title>
   <desc>Signe distinctif : crinière de grandes épines de ronce violettes le long de l'échine. Image 4 de la ligne 2 : la morsure.</desc>
 
   <defs>
@@ -74,6 +74,11 @@
       </g>
       <use href="#oreille-forme" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
     </g>
+    <!-- œil en croix, dans le repère de la tête -->
+    <g id="yeux-ko"><path d="M2.52,-4.2 L8.06,-1.68 L3.86,0.34 Z" fill="#958d82"/><path d="M3.7,-3.36 L6.55,-0.67 M6.55,-3.36 L3.7,-0.67" fill="none" stroke="#2b1f1a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <path id="langue" d="M0,0 Q2.02,2.52 1.18,5.38 Q-0.5,6.22 -1.34,4.7 Q-1.18,2.52 -2.02,0.5 Z" fill="#f2806a" stroke="#2b1f1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- poussière de la chute : centre en (0,0) -->
+    <g id="nuage" fill="#f2e0b0" stroke="#9b7a4a" stroke-width="1"><circle cx="-2.02" cy="-1.34" r="1.68"/><circle cx="1.85" cy="-1.18" r="1.51"/><circle cx="0" cy="-2.35" r="1.85"/></g>
 
     <!-- Ombre portée, fixe dans toutes les cases -->
     <ellipse id="ombre" cx="33" cy="56" rx="16" ry="2.6" fill="#000000" opacity="0.25"/>
@@ -645,5 +650,300 @@
     <use href="#machoire" transform="translate(43.5 40.7) rotate(6)"/>
     <use href="#tete" transform="translate(40.3 38.5) rotate(4)"/>
     <use href="#oreille" transform="translate(40.9 34.7) rotate(-2)"/>
+  </g>
+
+  <!-- Ligne 3 : mort -->
+  <g id="mort-1" transform="translate(0 128)">
+    <use href="#ombre"/>
+    <use href="#queue" transform="translate(19.2 39.3) rotate(12)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(23.5 42.1) rotate(14)"/>
+      <use href="#tibia" transform="translate(21.9 48.5) rotate(-20.9)"/>
+      <use href="#pied" transform="translate(24.3 54.8)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(23.5 42.1) rotate(14)"/>
+    <use href="#tibia-ar" transform="translate(21.9 48.5) rotate(-20.9)"/>
+    <use href="#pied-ar" transform="translate(24.3 54.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(36.7 40.7) rotate(-40)"/>
+      <use href="#tibia" transform="translate(40.8 45.6) rotate(3.4)"/>
+      <use href="#pied" transform="translate(40.4 52.3)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(36.7 40.7) rotate(-40)"/>
+    <use href="#tibia-ar" transform="translate(40.8 45.6) rotate(3.4)"/>
+    <use href="#pied-ar" transform="translate(40.4 52.3)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#croupe" transform="translate(27.8 40.9) rotate(-4)"/>
+      <use href="#poitrail" transform="translate(27.8 40.9) rotate(-12)"/>
+    </g>
+    <use href="#croupe-av" transform="translate(27.8 40.9) rotate(-4)"/>
+    <use href="#poitrail-av" transform="translate(27.8 40.9) rotate(-12)"/>
+    <use href="#reflet-dos" transform="translate(27.8 40.9) rotate(-8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(21.5 42.1) rotate(-1.3)"/>
+      <use href="#tibia" transform="translate(21.7 48.9) rotate(-27.8)"/>
+      <use href="#pied" transform="translate(24.8 54.8)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(21.5 42.1) rotate(-1.3)"/>
+    <use href="#tibia-av" transform="translate(21.7 48.9) rotate(-27.8)"/>
+    <use href="#pied-av" transform="translate(24.8 54.8)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(34.7 41.1) rotate(-71.3)"/>
+      <use href="#tibia" transform="translate(40.7 43.1) rotate(10.4)"/>
+      <use href="#pied" transform="translate(39.6 49.8) rotate(10)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(34.7 41.1) rotate(-71.3)"/>
+    <use href="#tibia-av" transform="translate(40.7 43.1) rotate(10.4)"/>
+    <use href="#pied-av" transform="translate(39.6 49.8) rotate(10)"/>
+    <use href="#ronces" transform="translate(28.7 35.5) rotate(-12.9)"/>
+    <use href="#machoire" transform="translate(39.6 35.3) rotate(-4)"/>
+    <use href="#tete" transform="translate(35.7 35.3) rotate(-30)"/>
+    <use href="#oreille" transform="translate(34.1 31.7) rotate(-36)"/>
+  </g>
+  <g id="mort-2" transform="translate(64 128)">
+    <use href="#ombre"/>
+    <use href="#queue" transform="translate(25.7 39.3) rotate(40)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(28.5 43.6) rotate(66.5)"/>
+      <use href="#tibia" transform="translate(22.3 46.3) rotate(-0.5)"/>
+      <use href="#pied" transform="translate(22.3 53) rotate(50)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(28.5 43.6) rotate(66.5)"/>
+    <use href="#tibia-ar" transform="translate(22.3 46.3) rotate(-0.5)"/>
+    <use href="#pied-ar" transform="translate(22.3 53) rotate(50)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(39.4 50.3) rotate(32.2)"/>
+      <use href="#tibia" transform="translate(35.9 55.7) rotate(126.3)"/>
+      <use href="#pied" transform="translate(30.6 51.7) rotate(92)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(39.4 50.3) rotate(32.2)"/>
+    <use href="#tibia-ar" transform="translate(35.9 55.7) rotate(126.3)"/>
+    <use href="#pied-ar" transform="translate(30.6 51.7) rotate(92)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#croupe" transform="translate(32.8 44.2) rotate(20)"/>
+      <use href="#poitrail" transform="translate(32.8 44.2) rotate(32)"/>
+    </g>
+    <use href="#croupe-av" transform="translate(32.8 44.2) rotate(20)"/>
+    <use href="#poitrail-av" transform="translate(32.8 44.2) rotate(32)"/>
+    <use href="#reflet-dos" transform="translate(32.8 44.2) rotate(26)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(26.5 42.8) rotate(80)"/>
+      <use href="#tibia" transform="translate(19.9 44) rotate(20.5)"/>
+      <use href="#pied" transform="translate(17.6 50.3) rotate(60)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(26.5 42.8) rotate(80)"/>
+    <use href="#tibia-av" transform="translate(19.9 44) rotate(20.5)"/>
+    <use href="#pied-av" transform="translate(17.6 50.3) rotate(60)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(37.6 49.2) rotate(10.7)"/>
+      <use href="#tibia" transform="translate(36.5 55.5) rotate(108.1)"/>
+      <use href="#pied" transform="translate(30.1 53.4) rotate(82)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(37.6 49.2) rotate(10.7)"/>
+    <use href="#tibia-av" transform="translate(36.5 55.5) rotate(108.1)"/>
+    <use href="#pied-av" transform="translate(30.1 53.4) rotate(82)"/>
+    <use href="#ronces" transform="translate(37.2 41) rotate(32)"/>
+    <use href="#machoire" transform="translate(43.4 49.4) rotate(50)"/>
+    <use href="#tete" transform="translate(42.4 45.7) rotate(44)"/>
+    <use href="#yeux-ko" transform="translate(42.4 45.7) rotate(44)"/>
+    <use href="#oreille" transform="translate(45.4 43.1) rotate(38)"/>
+    <use href="#nuage" transform="translate(47.1 56)"/>
+  </g>
+  <g id="mort-3" transform="translate(128 128)">
+    <use href="#ombre"/>
+    <use href="#queue" transform="translate(36.1 29.2) rotate(122)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(33 33.2) rotate(133.4)"/>
+      <use href="#tibia" transform="translate(28.1 28.5) rotate(50.6)"/>
+      <use href="#pied" transform="translate(22.9 32.7) rotate(122)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(33 33.2) rotate(133.4)"/>
+    <use href="#tibia-ar" transform="translate(28.1 28.5) rotate(50.6)"/>
+    <use href="#pied-ar" transform="translate(22.9 32.7) rotate(122)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(29.9 45.6) rotate(69.5)"/>
+      <use href="#tibia" transform="translate(23.9 47.9) rotate(136.6)"/>
+      <use href="#pied" transform="translate(19.3 43) rotate(124)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(29.9 45.6) rotate(69.5)"/>
+    <use href="#tibia-ar" transform="translate(23.9 47.9) rotate(136.6)"/>
+    <use href="#pied-ar" transform="translate(19.3 43) rotate(124)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#croupe" transform="translate(33.7 37.5) rotate(92)"/>
+      <use href="#poitrail" transform="translate(33.7 37.5) rotate(104)"/>
+    </g>
+    <use href="#croupe-av" transform="translate(33.7 37.5) rotate(92)"/>
+    <use href="#poitrail-av" transform="translate(33.7 37.5) rotate(104)"/>
+    <use href="#reflet-dos" transform="translate(33.7 37.5) rotate(98)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(33.1 31.1) rotate(151.6)"/>
+      <use href="#tibia" transform="translate(29.9 25.2) rotate(85.5)"/>
+      <use href="#pied" transform="translate(23.2 25.8) rotate(132)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(33.1 31.1) rotate(151.6)"/>
+    <use href="#tibia-av" transform="translate(29.9 25.2) rotate(85.5)"/>
+    <use href="#pied-av" transform="translate(23.2 25.8) rotate(132)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(30.4 43.7) rotate(46.8)"/>
+      <use href="#tibia" transform="translate(25.8 48) rotate(114)"/>
+      <use href="#pied" transform="translate(19.7 45.2) rotate(114)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(30.4 43.7) rotate(46.8)"/>
+    <use href="#tibia-av" transform="translate(25.8 48) rotate(114)"/>
+    <use href="#pied-av" transform="translate(19.7 45.2) rotate(114)"/>
+    <use href="#ronces" transform="translate(38 40.7) rotate(104)"/>
+    <use href="#machoire" transform="translate(31.5 48) rotate(144)"/>
+    <use href="#tete" transform="translate(35.3 47.1) rotate(136)"/>
+    <use href="#yeux-ko" transform="translate(35.3 47.1) rotate(136)"/>
+    <use href="#oreille" transform="translate(37.7 50.1) rotate(130)"/>
+  </g>
+  <g id="mort-4" transform="translate(192 128)">
+    <use href="#ombre"/>
+    <use href="#queue" transform="translate(41.2 36.9) rotate(160)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(36.2 36.3) rotate(193.5)"/>
+      <use href="#tibia" transform="translate(37.8 29.8) rotate(124)"/>
+      <use href="#pied" transform="translate(32.2 26) rotate(170)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(36.2 36.3) rotate(193.5)"/>
+    <use href="#tibia-ar" transform="translate(37.8 29.8) rotate(124)"/>
+    <use href="#pied-ar" transform="translate(32.2 26) rotate(170)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(23.9 39.7) rotate(139.1)"/>
+      <use href="#tibia" transform="translate(19.7 34.8) rotate(-168.5)"/>
+      <use href="#pied" transform="translate(21.1 28.3) rotate(166)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(23.9 39.7) rotate(139.1)"/>
+    <use href="#tibia-ar" transform="translate(19.7 34.8) rotate(-168.5)"/>
+    <use href="#pied-ar" transform="translate(21.1 28.3) rotate(166)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#croupe" transform="translate(32.8 39.2) rotate(150)"/>
+      <use href="#poitrail" transform="translate(32.8 39.2) rotate(166)"/>
+    </g>
+    <use href="#croupe-av" transform="translate(32.8 39.2) rotate(150)"/>
+    <use href="#poitrail-av" transform="translate(32.8 39.2) rotate(166)"/>
+    <use href="#reflet-dos" transform="translate(32.8 39.2) rotate(158)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(38 35.3) rotate(-142.2)"/>
+      <use href="#tibia" transform="translate(42.1 30) rotate(154.2)"/>
+      <use href="#pied" transform="translate(39.1 23.9) rotate(180)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(38 35.3) rotate(-142.2)"/>
+    <use href="#tibia-av" transform="translate(42.1 30) rotate(154.2)"/>
+    <use href="#pied-av" transform="translate(39.1 23.9) rotate(180)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(26 39.2) rotate(107.9)"/>
+      <use href="#tibia" transform="translate(19.8 37.3) rotate(169.3)"/>
+      <use href="#pied" transform="translate(18.6 30.6) rotate(166)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(26 39.2) rotate(107.9)"/>
+    <use href="#tibia-av" transform="translate(19.8 37.3) rotate(169.3)"/>
+    <use href="#pied-av" transform="translate(18.6 30.6) rotate(166)"/>
+    <use href="#ronces" transform="translate(32.1 44.6) rotate(166)"/>
+    <use href="#machoire" transform="translate(21.2 45.8) rotate(150)"/>
+    <use href="#langue" transform="translate(17.6 48.6) rotate(20)"/>
+    <use href="#tete" transform="translate(25.1 45.1) rotate(140)"/>
+    <use href="#yeux-ko" transform="translate(25.1 45.1) rotate(140)"/>
+    <use href="#oreille" transform="translate(27.4 48.3) rotate(134)"/>
+  </g>
+  <g id="mort-5" transform="translate(256 128)">
+    <use href="#ombre"/>
+    <use href="#queue" transform="translate(39.7 43) rotate(164)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(35.4 40.5) rotate(-147.4)"/>
+      <use href="#tibia" transform="translate(39.1 34.7) rotate(159.6)"/>
+      <use href="#pied" transform="translate(36.7 28.4) rotate(194)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(35.4 40.5) rotate(-147.4)"/>
+    <use href="#tibia-ar" transform="translate(39.1 34.7) rotate(159.6)"/>
+    <use href="#pied-ar" transform="translate(36.7 28.4) rotate(194)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(22.8 38.9) rotate(154.2)"/>
+      <use href="#tibia" transform="translate(20 33.1) rotate(-155.8)"/>
+      <use href="#pied" transform="translate(22.7 26.9) rotate(178)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(22.8 38.9) rotate(154.2)"/>
+    <use href="#tibia-ar" transform="translate(20 33.1) rotate(-155.8)"/>
+    <use href="#pied-ar" transform="translate(22.7 26.9) rotate(178)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#croupe" transform="translate(31.2 41.7) rotate(174)"/>
+      <use href="#poitrail" transform="translate(31.2 41.7) rotate(188)"/>
+    </g>
+    <use href="#croupe-av" transform="translate(31.2 41.7) rotate(174)"/>
+    <use href="#poitrail-av" transform="translate(31.2 41.7) rotate(188)"/>
+    <use href="#reflet-dos" transform="translate(31.2 41.7) rotate(181)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(37.5 40.2) rotate(-119.4)"/>
+      <use href="#tibia" transform="translate(43.3 36.9) rotate(-174.1)"/>
+      <use href="#pied" transform="translate(44 30.2) rotate(204)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(37.5 40.2) rotate(-119.4)"/>
+    <use href="#tibia-av" transform="translate(43.3 36.9) rotate(-174.1)"/>
+    <use href="#pied-av" transform="translate(44 30.2) rotate(204)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(24.8 39.1) rotate(123.7)"/>
+      <use href="#tibia" transform="translate(19.4 35.6) rotate(172.4)"/>
+      <use href="#pied" transform="translate(18.6 29) rotate(168)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(24.8 39.1) rotate(123.7)"/>
+    <use href="#tibia-av" transform="translate(19.4 35.6) rotate(172.4)"/>
+    <use href="#pied-av" transform="translate(18.6 29) rotate(168)"/>
+    <use href="#ronces" transform="translate(28.5 46.4) rotate(188)"/>
+    <use href="#machoire" transform="translate(18.2 42.8) rotate(186)"/>
+    <use href="#langue" transform="translate(13.5 43.2) rotate(10)"/>
+    <use href="#tete" transform="translate(21.8 44.3) rotate(172)"/>
+    <use href="#yeux-ko" transform="translate(21.8 44.3) rotate(172)"/>
+    <use href="#oreille" transform="translate(22 48.2) rotate(166)"/>
+    <use href="#nuage" transform="translate(16.9 56.3) scale(1.50 1.50)"/>
+    <use href="#nuage" transform="translate(43.8 56.3) scale(1.50 1.50)"/>
+  </g>
+  <g id="mort-6" transform="translate(320 128)">
+    <use href="#ombre"/>
+    <use href="#queue" transform="translate(39.7 45.3) rotate(202)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(35.4 42.6) rotate(-128)"/>
+      <use href="#tibia" transform="translate(40.7 38.4) rotate(140.6)"/>
+      <use href="#pied" transform="translate(36.5 33.2) rotate(236)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(35.4 42.6) rotate(-128)"/>
+    <use href="#tibia-ar" transform="translate(40.7 38.4) rotate(140.6)"/>
+    <use href="#pied-ar" transform="translate(36.5 33.2) rotate(236)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(22.6 41.5) rotate(-217.2)"/>
+      <use href="#tibia" transform="translate(18.7 36.3) rotate(-127.3)"/>
+      <use href="#pied" transform="translate(24 32.3) rotate(244)"/>
+    </g>
+    <use href="#cuisse-ar" transform="translate(22.6 41.5) rotate(-217.2)"/>
+    <use href="#tibia-ar" transform="translate(18.7 36.3) rotate(-127.3)"/>
+    <use href="#pied-ar" transform="translate(24 32.3) rotate(244)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#croupe" transform="translate(31.2 43.7) rotate(176)"/>
+      <use href="#poitrail" transform="translate(31.2 43.7) rotate(184)"/>
+    </g>
+    <use href="#croupe-av" transform="translate(31.2 43.7) rotate(176)"/>
+    <use href="#poitrail-av" transform="translate(31.2 43.7) rotate(184)"/>
+    <use href="#reflet-dos" transform="translate(31.2 43.7) rotate(180)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(37.5 42.5) rotate(207)"/>
+      <use href="#tibia" transform="translate(40.5 36.4) rotate(126)"/>
+      <use href="#pied" transform="translate(35.1 32.5) rotate(226)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(37.5 42.5) rotate(207)"/>
+    <use href="#tibia-av" transform="translate(40.5 36.4) rotate(126)"/>
+    <use href="#pied-av" transform="translate(35.1 32.5) rotate(226)"/>
+    <g fill="#2b1f1a" stroke="#2b1f1a" stroke-width="4" stroke-linejoin="round">
+      <use href="#cuisse" transform="translate(24.6 41.6) rotate(131.3)"/>
+      <use href="#tibia" transform="translate(19.7 37.4) rotate(-153.6)"/>
+      <use href="#pied" transform="translate(22.8 31.4) rotate(234)"/>
+    </g>
+    <use href="#cuisse-av" transform="translate(24.6 41.6) rotate(131.3)"/>
+    <use href="#tibia-av" transform="translate(19.7 37.4) rotate(-153.6)"/>
+    <use href="#pied-av" transform="translate(22.8 31.4) rotate(234)"/>
+    <use href="#ronces" transform="translate(28.8 48.6) rotate(184)"/>
+    <use href="#machoire" transform="translate(18.1 46.3) rotate(166)"/>
+    <use href="#langue" transform="translate(13.7 47.9) rotate(12)"/>
+    <use href="#tete" transform="translate(22 46.9) rotate(158)"/>
+    <use href="#yeux-ko" transform="translate(22 46.9) rotate(158)"/>
+    <use href="#oreille" transform="translate(23.2 50.7) rotate(152)"/>
   </g>
 </svg>

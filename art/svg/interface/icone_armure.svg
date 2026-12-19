@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Icône de l'armure : écu de fer bordé, à bosse centrale</title>
+  <!-- Idée : écu de fer nu, large bord et grosse bosse ronde, sans blason : sert autant aux monstres
+       qu'aux gardes, donc sans couleur de camp. -->
+  <defs>
+    <path id="ecu" d="M6,9 Q16,9 24,4 Q32,9 42,9 L42,23 Q41,37 24,44.5 Q7,37 6,23 Z"/>
+    <path id="fond" d="M11,13.5 Q18,13 24,9.5 Q30,13 37,13.5 L37,23 Q36,33.5 24,39 Q12,33.5 11,23 Z"/>
+    <clipPath id="c-ecu"><use href="#ecu"/></clipPath>
+    <clipPath id="c-fond"><use href="#fond"/></clipPath>
+  </defs>
+  <!-- bord -->
+  <use href="#ecu" fill="#c2baad"/>
+  <g clip-path="url(#c-ecu)"><path d="M24,0 L46,0 L46,48 L14,48 L14,38 L24,42 Z" fill="#958d82"/></g>
+  <use href="#ecu" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- fond : moitié éclairée, moitié dans l'ombre -->
+  <use href="#fond" fill="#958d82"/>
+  <g clip-path="url(#c-fond)"><rect x="24" y="5" width="16" height="38" fill="#6b655e"/></g>
+  <use href="#fond" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+  <!-- bosse -->
+  <circle cx="24" cy="23" r="6.5" fill="#c2baad" stroke="#2b1f1a" stroke-width="2"/>
+  <path d="M28.3,23.5 A4.4,4.4 0 0 1 24,27.4" fill="none" stroke="#958d82" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="22" cy="21" r="1.7" fill="#f6f1e4"/>
+</svg>

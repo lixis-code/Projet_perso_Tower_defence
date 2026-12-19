@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Bouton de partie : vendre une tour, étiquette de parchemin à ficelle marquée d'une pièce d'or</title>
+  <!-- ===== Anneau commun aux boutons du menu ===== -->
+  <defs>
+    <circle id="anneau-bord" cx="48" cy="48" r="44"/>
+    <circle id="disque" cx="48" cy="48" r="34"/>
+    <clipPath id="c-anneau"><use href="#anneau-bord"/></clipPath>
+    <clipPath id="c-disque"><use href="#disque"/></clipPath>
+  </defs>
+
+  <!-- Anneau de fer : ombre propre (bas-droit) puis base décalée vers le haut-gauche -->
+  <g>
+    <use href="#anneau-bord" fill="#46423e"/>
+    <g clip-path="url(#c-anneau)">
+      <circle cx="46.5" cy="46.5" r="43.5" fill="#6b655e"/>
+    </g>
+    <!-- lumière haut-gauche et éclat -->
+    <path d="M10.4,57.5 A39,39 0 0 1 38.5,10.2" fill="none" stroke="#958d82" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17.5,26.5 A38,38 0 0 1 27,16.5" fill="none" stroke="#c2baad" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22.5" cy="20.5" r="1.4" fill="#f6f1e4"/>
+    <!-- contour extérieur -->
+    <use href="#anneau-bord" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+  </g>
+
+  <!-- Rivets -->
+  <g fill="#c2baad" stroke="#2b1f1a" stroke-width="1">
+    <circle cx="84.96" cy="63.31" r="2"/>
+    <circle cx="63.31" cy="84.96" r="2"/>
+    <circle cx="32.69" cy="84.96" r="2"/>
+    <circle cx="11.04" cy="63.31" r="2"/>
+    <circle cx="11.04" cy="32.69" r="2"/>
+    <circle cx="32.69" cy="11.04" r="2"/>
+    <circle cx="63.31" cy="11.04" r="2"/>
+    <circle cx="84.96" cy="32.69" r="2"/>
+  </g>
+
+  <!-- Liseré d'or entre l'anneau et la cuvette -->
+  <g fill="none">
+    <circle cx="48" cy="48" r="36.2" stroke="#2b1f1a" stroke-width="1"/>
+    <circle cx="48" cy="48" r="35" stroke="#c98a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Cuvette sombre : ombre du rebord en haut à gauche (creux), fond fer-2 -->
+  <g>
+    <use href="#disque" fill="#2e2b29"/>
+    <g clip-path="url(#c-disque)">
+      <circle cx="50.5" cy="50.5" r="33" fill="#46423e"/>
+    </g>
+    <use href="#disque" fill="none" stroke="#2b1f1a" stroke-width="1.5"/>
+  </g>
+  <!-- ===== Fin de l'anneau commun ===== -->
+
+  <!-- Idée : étiquette de marchand en parchemin, pendue à sa ficelle, portant la pièce au soleil du
+       royaume ; ni lettre ni symbole monétaire. -->
+  <defs>
+    <path id="etiquette" d="M39,27 L57,27 Q59,27 60.5,29 L67,38 Q68,39.5 68,41 L68,72 Q68,75 65,75 L31,75 Q28,75 28,72 L28,41 Q28,39.5 29,38 L35.5,29 Q37,27 39,27 Z"/>
+    <clipPath id="c-etiquette"><use href="#etiquette"/></clipPath>
+  </defs>
+  <g transform="rotate(14 48 48) translate(0 -1.5)">
+    <use href="#etiquette" fill="#ecd7a6"/>
+    <g clip-path="url(#c-etiquette)">
+      <path d="M62,24 L72,24 L72,80 L24,80 L24,70 L62,70 Z" fill="#cfae78"/>
+      <path d="M30,70 L30,41 L38,29.5 L50,29.5" fill="none" stroke="#f6f1e4" stroke-width="2.5"/>
+    </g>
+    <use href="#etiquette" fill="none" stroke="#2b1f1a" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- oeillet et ficelle -->
+    <circle cx="48" cy="34" r="3.2" fill="#46423e" stroke="#2b1f1a" stroke-width="1.5"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M48,34 Q42,25 47,19.5 Q53,16 55,21" stroke="#2b1f1a" stroke-width="5"/>
+      <path d="M48,34 Q42,25 47,19.5 Q53,16 55,21" stroke="#d9a25f" stroke-width="2.4"/>
+    </g>
+  </g>
+  <!-- Pièce au soleil, droite : tranche puis face -->
+  <g stroke="#2b1f1a" stroke-width="2">
+    <circle cx="47" cy="57" r="13.5" fill="#c98a1c"/>
+    <circle cx="45" cy="54.8" r="13.5" fill="#f2c037"/>
+  </g>
+  <path d="M34.8,56 A10.7,10.7 0 0 1 43,44.6" fill="none" stroke="#ffe58a" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon transform="translate(22.5 32.8)" fill="#ffe58a" stroke="#8c5a14" stroke-width="1.2" stroke-linejoin="round" points="22.5,13 24.2,17.9 28.9,15.6 26.6,20.3 31.5,22 26.6,23.7 28.9,28.4 24.2,26.1 22.5,31 20.8,26.1 16.1,28.4 18.4,23.7 13.5,22 18.4,20.3 16.1,15.6 20.8,17.9"/>
+</svg>

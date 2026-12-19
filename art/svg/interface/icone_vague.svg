@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Icône de vague : petit crâne de monstre à cornes rouges</title>
+  <!-- Idée : crâne large et court de créature des hordes, cornes rouges écartées et deux crocs du bas ;
+       cornes au rouge du camp ennemi, regard vide et rond au ton léger. -->
+  <defs>
+    <path id="corne" d="M15,21 Q3,19 3,5 Q9,11.5 20,12 Z"/>
+    <path id="crane" d="M24,10 Q38,10 38,24 Q38,31 32.5,33.5 L32,41 Q24,44.5 16,41 L15.5,33.5 Q10,31 10,24 Q10,10 24,10 Z"/>
+    <clipPath id="c-crane"><use href="#crane"/></clipPath>
+  </defs>
+  <!-- Cornes -->
+  <g stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round">
+    <use href="#corne" fill="#d9443a"/>
+    <use href="#corne" fill="#a8262a" transform="translate(48 0) scale(-1 1)"/>
+  </g>
+  <path d="M5.8,11 Q8.5,14.5 13,15" fill="none" stroke="#f2806a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Crâne -->
+  <use href="#crane" fill="#d9d0b8"/>
+  <g clip-path="url(#c-crane)">
+    <use href="#crane" fill="#f5efdc" transform="translate(-3 -2.5)"/>
+  </g>
+  <use href="#crane" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Orbites, nez, dents -->
+  <g fill="#2b1f1a">
+    <ellipse cx="17.8" cy="25" rx="4" ry="4.6" transform="rotate(-18 17.8 25)"/>
+    <ellipse cx="30.2" cy="25" rx="4" ry="4.6" transform="rotate(18 30.2 25)"/>
+    <path d="M24,29 L26,33 L22,33 Z"/>
+  </g>
+  <path d="M21,36.5 L21,42 M27,36.5 L27,42" fill="none" stroke="#2b1f1a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

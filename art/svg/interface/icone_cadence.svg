@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Icône de la cadence : sablier de bois au sable d'or</title>
+  <!-- Idée : sablier ventru à deux plateaux de bois, sable d'or qui s'écoule ; sans montants, pour
+       garder une silhouette nette en petit. -->
+  <defs>
+    <path id="verre" d="M12,10 L36,10 Q36,19 27.5,24 Q36,29 36,38 L12,38 Q12,29 20.5,24 Q12,19 12,10 Z"/>
+    <clipPath id="c-verre"><use href="#verre"/></clipPath>
+  </defs>
+  <use href="#verre" fill="#b2e6f0"/>
+  <g clip-path="url(#c-verre)">
+    <path d="M10,16 L38,16 L38,20 L25.5,25 L25.5,30 Q34,32 38,39 L10,39 Q14,32 22.5,30 L22.5,25 L10,20 Z" fill="#f2c037"/>
+    <path d="M28,16 L38,16 L38,22 L26,25 Z M27,30.5 Q34,32 38,39 L29,39 Z" fill="#c98a1c"/>
+    <path d="M15,11 Q15,17 19.5,20.5" fill="none" stroke="#f6f1e4" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <use href="#verre" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#2b1f1a" stroke-width="2">
+    <rect x="7" y="4" width="34" height="7.5" rx="3" fill="#b5783f"/>
+    <rect x="7" y="36.5" width="34" height="7.5" rx="3" fill="#b5783f"/>
+  </g>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M10.5,6.7 L26,6.7 M10.5,39.2 L26,39.2" stroke="#d9a25f"/>
+    <path d="M28,9 L37.5,9 M28,41.5 L37.5,41.5" stroke="#8a5530"/>
+  </g>
+</svg>

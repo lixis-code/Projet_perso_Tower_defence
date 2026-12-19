@@ -28,6 +28,8 @@ public final class Palette {
     public static final Color TEXT_MUTED = Color.valueOf("c2baad");
     /** Titres : or. */
     public static final Color TITLE = Color.valueOf("f2c037");
+    /** Prix trop élevé : rouge. */
+    public static final Color REFUSED = Color.valueOf("ff6b5e");
     /** Contour des lettres, même encre que le contour des images. */
     public static final Color INK = Color.valueOf("2b1f1a");
 }

@@ -1,0 +1,205 @@
+{
+  "tour_archer": {
+    "name": "Tour d'archer",
+    "description": "Tire vite sur tout, même en l'air. Faible contre l'armure.",
+    "damageType": "physique",
+    "hitsFlying": true,
+    "projectileSpeed": 430,
+    "arc": 14,
+    "launch": { "x": 12, "y": 10 },
+    "levels": [
+      {
+        "cost": 70,
+        "attackSpeed": 1.0,
+        "range": 150,
+        "crew": [{"x": 32, "y": 46}],
+        "damage": 9,
+        "penetration": 0
+      },
+      {
+        "cost": 90,
+        "attackSpeed": 1.1,
+        "range": 165,
+        "crew": [{"x": 20, "y": 40}, {"x": 39, "y": 40}],
+        "damage": 10,
+        "penetration": 5
+      },
+      {
+        "cost": 140,
+        "attackSpeed": 1.2,
+        "range": 180,
+        "crew": [{"x": 16, "y": 33}, {"x": 48, "y": 33}, {"x": 32, "y": 35}],
+        "damage": 12,
+        "penetration": 10
+      }
+    ]
+  },
+  "mortier": {
+    "name": "Mortier",
+    "description": "Lent, mais touche tout un groupe au sol. Ne vise pas les volants.",
+    "damageType": "physique",
+    "hitsFlying": false,
+    "projectileSpeed": 240,
+    "arc": 90,
+    "launch": { "x": 0, "y": 0 },
+    "levels": [
+      {
+        "cost": 120,
+        "attackSpeed": 0.35,
+        "range": 170,
+        "crew": [{"x": 32.5, "y": 44}],
+        "damage": 28,
+        "penetration": 10,
+        "splash": 45
+      },
+      {
+        "cost": 160,
+        "attackSpeed": 0.38,
+        "range": 185,
+        "crew": [{"x": 31.7, "y": 36}],
+        "damage": 48,
+        "penetration": 15,
+        "splash": 52
+      },
+      {
+        "cost": 240,
+        "attackSpeed": 0.42,
+        "range": 200,
+        "crew": [{"x": 31.9, "y": 30}],
+        "damage": 75,
+        "penetration": 20,
+        "splash": 60
+      }
+    ]
+  },
+  "tour_mage_noir": {
+    "name": "Tour de mage noir",
+    "description": "Gros dégâts magiques sur une cible : l'armure ne protège pas.",
+    "damageType": "magique",
+    "hitsFlying": true,
+    "projectileSpeed": 330,
+    "arc": 0,
+    "launch": { "x": 12, "y": 8 },
+    "levels": [
+      {
+        "cost": 100,
+        "attackSpeed": 0.7,
+        "range": 145,
+        "crew": [{"x": 32, "y": 50}],
+        "damage": 26,
+        "penetration": 0
+      },
+      {
+        "cost": 140,
+        "attackSpeed": 0.75,
+        "range": 160,
+        "crew": [{"x": 32, "y": 44}],
+        "damage": 46,
+        "penetration": 10
+      },
+      {
+        "cost": 210,
+        "attackSpeed": 0.8,
+        "range": 175,
+        "crew": [{"x": 32, "y": 37}],
+        "damage": 75,
+        "penetration": 20
+      }
+    ]
+  },
+  "tour_mage_blanc": {
+    "name": "Tour de mage blanc",
+    "description": "Ralentit la cible et affaiblit ses protections. Peu de dégâts.",
+    "damageType": "magique",
+    "hitsFlying": true,
+    "projectileSpeed": 330,
+    "arc": 0,
+    "launch": { "x": 14, "y": 17 },
+    "levels": [
+      {
+        "cost": 90,
+        "attackSpeed": 0.8,
+        "range": 145,
+        "crew": [{"x": 32, "y": 50}],
+        "damage": 6,
+        "penetration": 0,
+        "weakness": { "slow": 30, "armor": 10, "resistance": 10, "duration": 2 }
+      },
+      {
+        "cost": 120,
+        "attackSpeed": 0.9,
+        "range": 160,
+        "crew": [{"x": 32, "y": 44}],
+        "damage": 11,
+        "penetration": 0,
+        "weakness": { "slow": 40, "armor": 20, "resistance": 20, "duration": 2.5 }
+      },
+      {
+        "cost": 180,
+        "attackSpeed": 1.0,
+        "range": 175,
+        "crew": [{"x": 32, "y": 38}],
+        "damage": 18,
+        "penetration": 0,
+        "weakness": { "slow": 50, "armor": 30, "resistance": 30, "duration": 3 }
+      }
+    ]
+  },
+  "poste_garde": {
+    "name": "Poste de garde",
+    "description": "Déploie des gardes qui bloquent les monstres au sol.",
+    "levels": [
+      {
+        "cost": 80,
+        "attackSpeed": 0.085,
+        "range": 130,
+        "crew": [],
+        "guard": {
+          "count": 3,
+          "damage": 6,
+          "health": 70,
+          "regeneration": 6,
+          "armor": 10,
+          "attackSpeed": 0.9,
+          "moveSpeed": 62,
+          "penetration": 0,
+          "aggroRadius": 75
+        }
+      },
+      {
+        "cost": 110,
+        "attackSpeed": 0.1,
+        "range": 140,
+        "crew": [],
+        "guard": {
+          "count": 3,
+          "damage": 11,
+          "health": 120,
+          "regeneration": 10,
+          "armor": 25,
+          "attackSpeed": 1.0,
+          "moveSpeed": 66,
+          "penetration": 10,
+          "aggroRadius": 80
+        }
+      },
+      {
+        "cost": 170,
+        "attackSpeed": 0.125,
+        "range": 150,
+        "crew": [],
+        "guard": {
+          "count": 3,
+          "damage": 18,
+          "health": 200,
+          "regeneration": 16,
+          "armor": 40,
+          "attackSpeed": 1.1,
+          "moveSpeed": 70,
+          "penetration": 20,
+          "aggroRadius": 85
+        }
+      }
+    ]
+  }
+}

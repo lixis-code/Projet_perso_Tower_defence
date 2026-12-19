@@ -6,8 +6,8 @@
 # action, 2 actions, soit un fichier de 288x96. Voir « Animations » dans art/STYLE.md.
 
 tours        64x96  32x32  64x96*6x1
-monstres     32x32  48x48  64x64  128x128  48x48*6x2  64x64*6x2  96x96*6x2
-unites       48x48*6x2
+monstres     32x32  48x48  64x64  128x128  48x48*6x3  64x64*6x3  96x96*6x3
+unites       48x48*6x2  48x48*6x3
 heros        64x64  128x128
 cartes       64x64  128x128  192x128  1280x720
 projectiles  16x16  32x32  32x32*6x1
