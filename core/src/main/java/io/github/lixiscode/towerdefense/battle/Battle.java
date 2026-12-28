@@ -13,7 +13,8 @@ import java.util.Random;
  * Partie en cours dans un niveau : toutes les règles du jeu, sans affichage.
  * <p>
  * Le temps avance par pas fixes, pour que le résultat ne dépende pas de la vitesse de la machine. Le
- * joueur agit par {@link #build}, {@link #upgrade}, {@link #sell}, {@link #rally} et {@link #launchWave}.
+ * joueur agit par {@link #build}, {@link #upgrade}, {@link #sell}, {@link #rally}, {@link #launchWave},
+ * {@link #sendHero}, {@link #useSkill} et {@link #useUltimate}.
  */
 public final class Battle {
     /** Durée d'un pas, en secondes. */
@@ -43,12 +44,16 @@ public final class Battle {
     private final List<Monster> monsters = new ArrayList<>();
     /** Gardes présents, corps compris. */
     private final List<Guard> guards = new ArrayList<>();
+    /** Héros du joueur, ou {@code null}. */
+    private Hero hero;
     /** Projectiles en vol. */
     private final List<Projectile> projectiles = new ArrayList<>();
     /** Comportement des monstres. */
     private final MonsterTurn monsterTurn = new MonsterTurn(this);
-    /** Comportement des gardes. */
-    private final GuardTurn guardTurn = new GuardTurn(this);
+    /** Combat des gardes et du héros. */
+    private final DefenderTurn defenderTurn = new DefenderTurn(this);
+    /** Comportement du héros. */
+    private final HeroTurn heroTurn = new HeroTurn(this, defenderTurn);
     /** Comportement des tours. */
     private final TowerTurn towerTurn = new TowerTurn(this);
     /** Position de travail, réutilisée pour ne rien créer à chaque pas. */
@@ -97,15 +102,17 @@ public final class Battle {
         }
     }
 
-    /** Joue un pas : apparitions, tours, gardes, monstres, projectiles, puis ménage. */
+    /** Joue un pas : apparitions, tours, gardes, héros, monstres, projectiles, puis ménage. */
     private void step() {
         schedule.update(STEP, this::spawn);
         for (Tower tower : towers) {
             if (tower != null) towerTurn.update(tower, STEP);
         }
         for (Guard guard : guards) {
-            if (guard.isAlive()) guardTurn.update(guard, STEP);
+            guard.updateProtection(STEP);
+            if (guard.isAlive()) defenderTurn.update(guard, STEP, true);
         }
+        if (hero != null) heroTurn.update(hero, STEP);
         for (Monster monster : monsters) {
             if (monster.isAlive() && !monster.gone) monsterTurn.update(monster, STEP);
         }
@@ -208,18 +215,108 @@ public final class Battle {
     }
 
     /**
-     * Blesse un monstre et paie sa mort, une seule fois. Sans effet s'il est déjà mort ou sorti.
+     * Blesse un monstre en tenant compte de ses protections.
      *
      * @param monster     monstre touché
      * @param type        nature des dégâts
      * @param damage      dégâts avant protection
      * @param penetration points de protection ignorés
+     * @return les points de vie perdus
      */
-    void hit(Monster monster, DamageType type, float damage, float penetration) {
-        if (monster.gone) return;
-        if (!monster.hurt(DamageRule.reduce(damage, monster.protection(type), penetration))) return;
-        monster.releaseOpponents();
-        gold += monster.stats().reward();
+    float hit(Monster monster, DamageType type, float damage, float penetration) {
+        return wound(monster, DamageRule.reduce(damage, monster.protection(type), penetration, monster.durability()));
+    }
+
+    /**
+     * Retire des points de vie à un monstre et paie sa mort, une seule fois. Sans effet s'il est déjà mort ou sorti.
+     *
+     * @param monster monstre touché
+     * @param amount  dégâts bruts, ou déjà réduits par les protections
+     * @return les points de vie perdus
+     */
+    float wound(Monster monster, float amount) {
+        if (monster.gone) return 0f;
+        float before = monster.health();
+        if (monster.hurt(amount)) {
+            monster.releaseOpponents();
+            gold += monster.stats().reward();
+        }
+        return before - monster.health();
+    }
+
+    /**
+     * Annonce l'impact de la compétence du héros.
+     *
+     * @param x      abscisse
+     * @param y      ordonnée
+     * @param radius rayon touché
+     */
+    void reportHeroStrike(float x, float y, float radius) {
+        listener.heroStruck(x, y, radius);
+    }
+
+    /**
+     * Fait entrer le héros du joueur, à son point de départ. Un seul héros par partie.
+     *
+     * @param type héros choisi
+     * @throws IllegalStateException si un héros est déjà en jeu
+     */
+    public void summon(HeroType type) {
+        if (hero != null) throw new IllegalStateException("Un héros est déjà en jeu");
+        hero = new Hero(catalog.heroes().get(type), map.heroStart().x(), map.heroStart().y());
+        listener.heroArrived(hero);
+    }
+
+    /**
+     * Envoie le héros quelque part. Un point hors du chemin est ramené dessus.
+     *
+     * @param x abscisse voulue
+     * @param y ordonnée voulue
+     * @return faux s'il n'y a pas de héros en vie ou si la partie est finie
+     */
+    public boolean sendHero(float x, float y) {
+        if (isOver() || hero == null || !hero.isAlive()) return false;
+        toPath(x, y);
+        hero.sendTo(scratch.x, scratch.y);
+        return true;
+    }
+
+    /**
+     * Indique si un ennemi est à portée de la compétence du héros.
+     *
+     * @return vrai s'il y en a un
+     */
+    public boolean hasSkillTarget() {
+        return hero != null && heroTurn.toughestInReach(hero) != null;
+    }
+
+    /**
+     * Utilise la compétence du héros.
+     *
+     * @return faux, sans rien changer, si elle n'est pas prête ou si aucun ennemi n'est à portée
+     */
+    public boolean useSkill() {
+        return !isOver() && hero != null && heroTurn.startSkill(hero);
+    }
+
+    /**
+     * Utilise la capacité ultime du héros.
+     *
+     * @return faux, sans rien changer, si elle n'est pas chargée
+     */
+    public boolean useUltimate() {
+        return !isOver() && hero != null && heroTurn.startUltimate(hero);
+    }
+
+    /**
+     * Place {@link #scratch} sur un point du chemin : le point voulu s'il y est, sinon le plus proche.
+     *
+     * @param x abscisse voulue
+     * @param y ordonnée voulue
+     */
+    private void toPath(float x, float y) {
+        route.nearest(x, y, scratch);
+        if (scratch.dst2(x, y) <= PATH_HALF_WIDTH * PATH_HALF_WIDTH) scratch.set(x, y);
     }
 
     /**
@@ -284,8 +381,7 @@ public final class Battle {
     public boolean rally(int spot, float x, float y) {
         Tower post = towers[spot];
         if (post == null || post.stats().guard() == null) return false;
-        route.nearest(x, y, scratch);
-        if (scratch.dst2(x, y) <= PATH_HALF_WIDTH * PATH_HALF_WIDTH) scratch.set(x, y);
+        toPath(x, y);
         float range = post.stats().range();
         if (scratch.dst2(post.position().x(), post.position().y()) > range * range) return false;
         post.rally.set(scratch);
@@ -428,6 +524,15 @@ public final class Battle {
      */
     public List<Monster> monsters() {
         return Collections.unmodifiableList(monsters);
+    }
+
+    /**
+     * Donne le héros du joueur.
+     *
+     * @return le héros, mort ou vif, ou {@code null} si aucun n'a été choisi
+     */
+    public Hero hero() {
+        return hero;
     }
 
     /**

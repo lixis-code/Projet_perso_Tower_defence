@@ -6,7 +6,9 @@ import com.badlogic.gdx.Input;
 import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import io.github.lixiscode.towerdefense.log.GameLog;
+import io.github.lixiscode.towerdefense.model.HeroChoice;
 import io.github.lixiscode.towerdefense.model.Wallet;
+import io.github.lixiscode.towerdefense.screens.HeroHallScreen;
 import io.github.lixiscode.towerdefense.screens.LevelScreen;
 import io.github.lixiscode.towerdefense.screens.MainMenuScreen;
 import io.github.lixiscode.towerdefense.screens.PlaceholderScreen;
@@ -24,6 +26,8 @@ public class Main extends Game {
     private Skin skin;
     /** Argent du joueur. */
     private Wallet wallet;
+    /** Héros choisi par le joueur. */
+    private final HeroChoice heroChoice = new HeroChoice();
 
     /** Démarre le jeu : journal, gestion des plantages, style, puis menu principal. */
     @Override
@@ -66,6 +70,20 @@ public class Main extends Game {
      */
     public Wallet getWallet() {
         return wallet;
+    }
+
+    /**
+     * Donne le héros choisi par le joueur.
+     *
+     * @return le choix, vide au démarrage
+     */
+    public HeroChoice getHeroChoice() {
+        return heroChoice;
+    }
+
+    /** Ouvre le hall des héros. */
+    public void showHeroHall() {
+        changeScreen(() -> new HeroHallScreen(this));
     }
 
     /** Ouvre le menu principal. */

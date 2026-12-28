@@ -105,12 +105,7 @@ public final class LevelImages implements Disposable {
      * @return le carré
      */
     public TextureRegion pixel() {
-        if (pixel == null) {
-            Pixmap pixmap = new Pixmap(4, 4, Pixmap.Format.RGBA8888);
-            pixmap.setColor(Color.WHITE);
-            pixmap.fill();
-            pixel = new TextureRegion(TextureLoader.fromPixmap(owner, pixmap), 1, 1, 2, 2);
-        }
+        if (pixel == null) pixel = UiSkin.pixel(owner);
         return pixel;
     }
 

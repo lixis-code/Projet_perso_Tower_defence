@@ -6,7 +6,7 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import io.github.lixiscode.towerdefense.ui.LevelImages;
 import io.github.lixiscode.towerdefense.ui.Sprite;
 
-/** Explosion d'un boulet, jouée une fois à la taille de la zone touchée. */
+/** Explosion d'un boulet ou impact d'un héros, joué une fois à la taille de la zone touchée. */
 final class ExplosionView extends Actor {
     /** Durée de l'animation, en secondes. */
     private static final float DURATION = 0.5f;
@@ -21,13 +21,14 @@ final class ExplosionView extends Actor {
     /**
      * Affiche une explosion.
      *
+     * @param path   planche à jouer, chemin sous {@code textures/}
      * @param x      abscisse du centre
      * @param y      ordonnée du centre
      * @param radius rayon touché
      * @param images images du niveau
      */
-    ExplosionView(float x, float y, float radius, LevelImages images) {
-        sheet = images.sheet("effets/explosion_mortier_anim", Frames.COUNT, 1);
+    ExplosionView(String path, float x, float y, float radius, LevelImages images) {
+        sheet = images.sheet(path, Frames.COUNT, 1);
         setPosition(x, y);
         setScale(radius / DRAWN_RADIUS);
     }

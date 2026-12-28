@@ -5,20 +5,51 @@ import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
-import io.github.lixiscode.towerdefense.battle.Attack;
-import io.github.lixiscode.towerdefense.battle.GuardStats;
-import io.github.lixiscode.towerdefense.battle.TowerStats;
-import io.github.lixiscode.towerdefense.battle.Weakness;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
+import com.badlogic.gdx.utils.Align;
+import com.badlogic.gdx.utils.Scaling;
+import io.github.lixiscode.towerdefense.ui.Stat;
+import io.github.lixiscode.towerdefense.ui.StatLine;
 import io.github.lixiscode.towerdefense.ui.UiSkin;
-import java.util.Locale;
+import java.util.List;
+import java.util.function.Supplier;
 
-/** Barre du bas qui décrit la tour ou l'action choisie. Cachée quand rien n'est choisi. */
+/**
+ * Barre du bas : l'image de la sélection à gauche, son nom et ses statistiques à droite. Les
+ * statistiques sont relues à chaque image. Cachée quand rien n'est choisi.
+ */
 public final class InfoBar extends Table {
-    /** Côté des icônes de statistiques. */
-    private static final float ICON_SIZE = 24f;
+    /** Hauteur de la barre, et côté de la case de l'image. */
+    private static final float HEIGHT = 104f;
+    /** Largeur de la case du nom et des statistiques. */
+    private static final float TEXT_WIDTH = 630f;
+    /** Côté de l'image. */
+    private static final float PICTURE_SIZE = 76f;
+    /** Durée d'affichage d'un message passager, en secondes. */
+    private static final float FLASH_TIME = 2f;
 
-    /** Style de l'interface. */
-    private final Skin skin;
+    /** Image de la sélection. */
+    private final Image picture = new Image();
+    /** Nom de la sélection. */
+    private final Label name;
+    /** Statistiques de la sélection. */
+    private final StatLine line;
+    /** Phrase affichée à la place des statistiques. */
+    private final Label sentence;
+    /** Contenu choisi, ou {@code null}. */
+    private Content current;
+    /** Secondes restantes du message passager. */
+    private float flashLeft;
+
+    /**
+     * Ce que la barre affiche.
+     *
+     * @param picture  image
+     * @param name     nom
+     * @param stats    donne les statistiques du moment
+     * @param sentence phrase affichée à leur place, ou texte vide
+     */
+    private record Content(Drawable picture, String name, Supplier<List<Stat>> stats, String sentence) {}
 
     /**
      * Crée la barre, cachée.
@@ -26,111 +57,125 @@ public final class InfoBar extends Table {
      * @param skin style de l'interface
      */
     public InfoBar(Skin skin) {
-        this.skin = skin;
-        setBackground(skin.getDrawable(UiSkin.DRAWABLE_PANEL));
+        name = new Label("", skin, UiSkin.TEXT_AMOUNT);
+        sentence = new Label("", skin, UiSkin.TEXT_MUTED);
+        line = new StatLine(skin, Align.center);
+        picture.setScaling(Scaling.fit);
+        Table frame = cell(skin);
+        frame.add(picture).size(PICTURE_SIZE);
+        Table words = cell(skin);
+        words.add(name).expandX().row();
+        words.stack(line, centered(sentence)).grow();
+        add(frame).size(HEIGHT);
+        add(words).size(TEXT_WIDTH, HEIGHT);
         setTouchable(Touchable.disabled);
         setVisible(false);
     }
 
-    /** Cache la barre. */
+    /**
+     * Crée une case en fer.
+     *
+     * @param skin style de l'interface
+     * @return la case, vide
+     */
+    private static Table cell(Skin skin) {
+        Table cell = new Table();
+        cell.setBackground(skin.getDrawable(UiSkin.DRAWABLE_PLAQUE));
+        return cell;
+    }
+
+    /**
+     * Centre un texte dans la place disponible.
+     *
+     * @param label texte
+     * @return une table qui le contient
+     */
+    private static Table centered(Label label) {
+        Table table = new Table();
+        table.add(label);
+        return table;
+    }
+
+    /** Vide et cache la barre. */
     public void clearInfo() {
+        flashLeft = 0f;
+        current = null;
         setVisible(false);
     }
 
     /**
-     * Affiche un titre et une phrase.
+     * Affiche une sélection et ses statistiques, tenues à jour.
      *
-     * @param title titre
-     * @param text  phrase d'explication
+     * @param picture image
+     * @param name    nom
+     * @param stats   donne les statistiques du moment
      */
-    public void show(String title, String text) {
-        clearChildren();
-        add(new Label(title, skin, UiSkin.TEXT_AMOUNT)).padRight(18f);
-        add(new Label(text, skin, UiSkin.TEXT_MUTED));
+    public void show(Drawable picture, String name, Supplier<List<Stat>> stats) {
+        choose(new Content(picture, name, stats, ""));
+    }
+
+    /**
+     * Affiche une phrase d'explication.
+     *
+     * @param picture image de l'action
+     * @param title   titre
+     * @param text    phrase
+     */
+    public void show(Drawable picture, String title, String text) {
+        choose(new Content(picture, title, List::of, text));
+    }
+
+    /**
+     * Affiche une phrase qui laisse ensuite la place à la sélection.
+     *
+     * @param picture image de l'action
+     * @param title   titre
+     * @param text    phrase
+     */
+    public void flash(Drawable picture, String title, String text) {
+        display(new Content(picture, title, List::of, text));
+        flashLeft = FLASH_TIME;
+    }
+
+    /**
+     * Change la sélection affichée.
+     *
+     * @param content nouveau contenu
+     */
+    private void choose(Content content) {
+        current = content;
+        flashLeft = 0f;
+        display(content);
+    }
+
+    /**
+     * Écrit un contenu dans la barre.
+     *
+     * @param content contenu
+     */
+    private void display(Content content) {
+        picture.setDrawable(content.picture());
+        name.setText(content.name());
+        sentence.setText(content.sentence());
+        line.show(content.stats().get());
         setVisible(true);
     }
 
     /**
-     * Affiche une tour : titre, phrase, puis statistiques.
+     * Relit les statistiques, ou fait passer le temps du message passager.
      *
-     * @param title titre
-     * @param text  rôle de la tour
-     * @param stats statistiques du niveau décrit
+     * @param delta temps écoulé, en secondes
      */
-    public void show(String title, String text, TowerStats stats) {
-        show(title, text);
-        row();
-        Table line = new Table();
-        if (stats.attack() != null) addAttack(line, stats);
-        else addGuards(line, stats);
-        add(line).colspan(2).left().padTop(4f);
-    }
-
-    /**
-     * Écrit les statistiques d'une tour qui tire.
-     *
-     * @param line  ligne à remplir
-     * @param stats statistiques
-     */
-    private void addAttack(Table line, TowerStats stats) {
-        Attack attack = stats.attack();
-        int shots = stats.crew().size();
-        addStat(line, UiSkin.ICON_DAMAGE, (shots > 1 ? shots + " x " : "") + number(attack.damage()) + " " + attack.type().id());
-        if (attack.penetration() > 0) addStat(line, UiSkin.ICON_ARMOR, "perce " + number(attack.penetration()));
-        addStat(line, UiSkin.ICON_RATE, number(stats.attackSpeed()) + " / s");
-        addStat(line, UiSkin.ICON_RANGE, number(stats.range()));
-        Weakness weakness = attack.weakness();
-        if (weakness == null) return;
-        addText(line, "ralentit de " + number(weakness.slow()) + " %, protections -" + number(weakness.armor())
-            + " pendant " + number(weakness.duration()) + " s");
-    }
-
-    /**
-     * Écrit les statistiques d'un poste de garde.
-     *
-     * @param line  ligne à remplir
-     * @param stats statistiques
-     */
-    private void addGuards(Table line, TowerStats stats) {
-        GuardStats guard = stats.guard();
-        addText(line, guard.count() + " gardes");
-        addStat(line, UiSkin.ICON_LIVES, number(guard.health()));
-        addStat(line, UiSkin.ICON_DAMAGE, number(guard.damage()));
-        addStat(line, UiSkin.ICON_ARMOR, number(guard.armor()) + " %");
-        addStat(line, UiSkin.ICON_RATE, "retour en " + number(1f / stats.attackSpeed()) + " s");
-        addStat(line, UiSkin.ICON_RANGE, number(stats.range()));
-    }
-
-    /**
-     * Ajoute une icône et sa valeur.
-     *
-     * @param line ligne à remplir
-     * @param icon nom de l'icône dans le skin
-     * @param text valeur
-     */
-    private void addStat(Table line, String icon, String text) {
-        line.add(new Image(skin.getDrawable(icon))).size(ICON_SIZE).padRight(5f);
-        addText(line, text);
-    }
-
-    /**
-     * Ajoute un texte à la ligne de statistiques.
-     *
-     * @param line ligne à remplir
-     * @param text texte
-     */
-    private void addText(Table line, String text) {
-        line.add(new Label(text, skin, UiSkin.TEXT_DEFAULT)).padRight(18f);
-    }
-
-    /**
-     * Écrit un nombre court : « 12 », « 1,2 », ou « 0,35 » en dessous de 1.
-     *
-     * @param value nombre
-     * @return le texte
-     */
-    private static String number(float value) {
-        if (Math.abs(value - Math.round(value)) < 0.05f) return String.valueOf(Math.round(value));
-        return String.format(Locale.FRANCE, value < 1 ? "%.2f" : "%.1f", value);
+    @Override
+    public void act(float delta) {
+        super.act(delta);
+        if (flashLeft > 0) {
+            flashLeft -= delta;
+            if (flashLeft > 0) return;
+            if (current == null) clearInfo();
+            else display(current);
+        } else if (current != null) {
+            line.show(current.stats().get());
+        }
     }
 }

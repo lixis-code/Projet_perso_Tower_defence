@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Garen, chevalier porte-soleil : portrait</title>
+  <desc>Même colosse que garen_anim : cheveux blonds rejetés en arrière, barbe carrée, plates sombres garnies d’or, col de fourrure écrue, cape bleue et épée à garde solaire.</desc>
+
+  <defs>
+    <!-- Cape bleue ourlée d’or, gonflée derrière les épaules -->
+    <clipPath id="clip-cape"><path d="M50,64 Q36,70 24,64 Q12,60 5,68 Q9,80 4,94 Q2,108 5,121 L118,121 Q121,98 108,84 Q92,72 74,72 Z" transform="translate(0.93 2.67) scale(0.985 0.970)"/></clipPath>
+    <g id="cape">
+      <path d="M50,64 Q36,70 24,64 Q12,60 5,68 Q9,80 4,94 Q2,108 5,121 L118,121 Q121,98 108,84 Q92,72 74,72 Z" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cape)">
+        <path d="M30,66 Q15,72 17,86 Q10,104 14,122 L22,122 Q22,98 30,78 Z M104,80 Q112,98 110,122 L122,122 L122,80 Z" fill="#1f3f7a"/>
+        <path d="M9.6,70 Q13,82 8.4,94 Q6,104 7.4,116" fill="none" stroke="#9cc0f2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Plastron de plates sombres -->
+    <clipPath id="clip-torse"><path d="M32,86 Q64,78 94,86 Q99,104 92,121 Q64,125 34,121 Q28,104 32,86 Z" transform="translate(1.61 3.89) scale(0.975 0.962)"/></clipPath>
+    <g id="torse">
+      <path d="M32,86 Q64,78 94,86 Q99,104 92,121 Q64,125 34,121 Q28,104 32,86 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-torse)">
+        <path d="M74,80 Q82,102 74,125 L100,125 L100,80 Z" fill="#46423e"/>
+        <path d="M44,100 Q42,110 45,119 L49,119 Q47,110 49,99 Z" fill="#c2baad"/>
+        <path d="M64,117 L64,124 M36,117 Q64,123 92,117" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <polygon points="78.5,108 72.3,110.6 74.8,116.8 68.6,114.3 66,120.5 63.4,114.3 57.2,116.8 59.7,110.6 53.5,108 59.7,105.4 57.2,99.2 63.4,101.7 66,95.5 68.6,101.7 74.8,99.2 72.3,105.4" fill="#f2c037" stroke="#2b1f1a" stroke-width="1.6" stroke-linejoin="round"/>
+      <circle cx="66" cy="108" r="5" fill="#ffe58a" stroke="#c98a1c" stroke-width="1.2"/>
+    </g>
+    <!-- Épaulière du côté opposé -->
+    <clipPath id="clip-epauliere-loin"><path d="M82,104 Q80,84 95,82 Q111,84 111,106 Q98,114 82,104 Z" transform="translate(5.55 5.51) scale(0.942 0.944)"/></clipPath>
+    <g id="epauliere-loin">
+      <path d="M82,104 Q80,84 95,82 Q111,84 111,106 Q98,114 82,104 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-epauliere-loin)">
+        <path d="M98,80 Q106,94 100,114 L114,114 L114,80 Z" fill="#46423e"/>
+        <path d="M87,94 Q88,87 95,86 L95,89 Q91,90 90,95 Z" fill="#c2baad"/>
+        <path d="M82,97 Q97,105 111,97" fill="none" stroke="#2b1f1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M81,103 Q98,112 112,104" fill="none" stroke="#8c5a14" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M81,103 Q98,112 112,104" fill="none" stroke="#f2c037" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Large épaulière au soleil, à deux lames -->
+    <clipPath id="clip-epauliere-pres"><path d="M7,111 Q3,80 29,77 Q54,80 52,112 Q30,124 7,111 Z" transform="translate(1.01 3.85) scale(0.965 0.962)"/></clipPath>
+    <g id="epauliere-pres">
+      <path d="M7,111 Q3,80 29,77 Q54,80 52,112 Q30,124 7,111 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-epauliere-pres)">
+        <path d="M38,74 Q48,94 42,120 L56,120 L56,74 Z" fill="#46423e"/>
+        <path d="M11,98 Q12,84 25,81 L25,84.6 Q16,88 15,99 Z" fill="#c2baad"/>
+        <path d="M6,102 Q30,113 53,103" fill="none" stroke="#2b1f1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M5,109 Q30,121 54,110" fill="none" stroke="#8c5a14" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M5,109 Q30,121 54,110" fill="none" stroke="#f2c037" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <polygon points="35,97 30.5,98.9 32.4,103.4 27.9,101.5 26,106 24.1,101.5 19.6,103.4 21.5,98.9 17,97 21.5,95.1 19.6,90.6 24.1,92.5 26,88 27.9,92.5 32.4,90.6 30.5,95.1" fill="#f2c037" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round"/>
+      <circle cx="26" cy="97" r="3.2" fill="#ffe58a"/>
+    </g>
+    <!-- Col de fourrure écrue en mèches -->
+    <clipPath id="clip-fourrure"><path d="M20,86 L17,79 L24,78 L23,71 L31,72 L33,65 L42,68 L88,66 L92,71 L99,71 L99,77 L106,80 L101,86 L103,91 L94,90 L92,97 L85,92 L80,100 L74,93 L67,101 L60,94 L53,101 L48,93 L40,98 L37,91 L30,91.6 L27,87 Z" transform="translate(1.24 4.15) scale(0.980 0.950)"/></clipPath>
+    <g id="fourrure">
+      <path d="M20,86 L17,79 L24,78 L23,71 L31,72 L33,65 L42,68 L88,66 L92,71 L99,71 L99,77 L106,80 L101,86 L103,91 L94,90 L92,97 L85,92 L80,100 L74,93 L67,101 L60,94 L53,101 L48,93 L40,98 L37,91 L30,91.6 L27,87 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-fourrure)">
+        <path d="M18,88 L27,84 L33,88 L39,85 L47,89 L54,87 L62,91 L70,87 L77,90 L84,86 L91,88 L104,80 L106,100 L20,104 Z" fill="#d9d0b8"/>
+        <path d="M28,77 L31,82 M36,73 L38,80 M44,78 L46,84 M55,83 L57,88 M72,83 L70,88 M84,78 L82,84 M93,75 L90,81" fill="none" stroke="#a89f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Cou -->
+    <clipPath id="clip-cou"><path d="M50,62 L78,62 L77,82 Q64,88 52,82 Z" transform="translate(4.11 5.19) scale(0.936 0.931)"/></clipPath>
+    <g id="cou">
+      <path d="M50,62 L78,62 L77,82 Q64,88 52,82 Z" fill="#d69a72" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cou)">
+        <path d="M50,70 Q64,82 78,70 L78,62 L50,62 Z" fill="#9c6449"/>
+      </g>
+    </g>
+    <!-- Cheveux noués sur la nuque -->
+    <clipPath id="clip-nattes"><path d="M46,38 Q32,42 33,56 Q27,60 26,68 Q34,70 39,66 Q46,64 50,58 Z" transform="translate(2.85 3.04) scale(0.925 0.944)"/></clipPath>
+    <g id="nattes">
+      <path d="M46,38 Q32,42 33,56 Q27,60 26,68 Q34,70 39,66 Q46,64 50,58 Z" fill="#e0c48a" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-nattes)">
+        <path d="M50,42 Q40,50 40,58 Q36,66 26,69 L40,72 L54,60 Z" fill="#c4a46b"/>
+        <path d="M42,44 Q37,50 37,57 M35,60 Q32,63 30,66" fill="none" stroke="#9b7a4a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M33,54 L41,57 L39,61.4 L31,58 Z" fill="#f2c037" stroke="#2b1f1a" stroke-width="1.4" stroke-linejoin="round"/>
+    </g>
+    <!-- Visage de trois quarts -->
+    <clipPath id="clip-visage"><path d="M45,42 Q45,20 63,20 Q82,20 82,41 L82.6,52 L81,66 Q78,77 66,78 Q53,77 48,64 Z" transform="translate(3.05 1.52) scale(0.952 0.969)"/></clipPath>
+    <g id="visage">
+      <path d="M45,42 Q45,20 63,20 Q82,20 82,41 L82.6,52 L81,66 Q78,77 66,78 Q53,77 48,64 Z" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-visage)">
+        <path d="M46,28 L83,28 L83,37 Q66,33 52,42 L50,56 L45,56 Z" fill="#d69a72"/>
+        <path d="M53,53 Q58,58 64,56 L60,61 L52,60 Z" fill="#d69a72"/>
+        <path d="M46,50 L52,53 Q53,61 59,60.6 Q65,56.6 70,58.4 Q75,56.6 79,60 Q82,58 84,54 L84,80 L46,80 Z" fill="#b5783f"/>
+        <path d="M46,62 Q54,72 66,72.6 Q77,72 84,62 L84,80 L46,80 Z" fill="#8a5530"/>
+        <path d="M54,63 L56,68 M59,67 L60.6,72 M75,68 L74,73 M79,64 L78,69 M66,74 L66,77" fill="none" stroke="#5a3420" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M58,59.6 Q61,58 64,58.6" fill="none" stroke="#d9a25f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M56,46.6 Q60,42.6 65.4,46.4 Q61,50 56,46.6 Z" fill="#f6f1e4"/>
+      <path d="M73,46.4 Q77,42.8 80.4,46.2 Q77.4,49.6 73,46.4 Z" fill="#f6f1e4"/>
+      <circle cx="61.6" cy="46.4" r="2.4" fill="#2f5fb3"/>
+      <circle cx="77.6" cy="46.2" r="2.2" fill="#2f5fb3"/>
+      <circle cx="61.8" cy="46.4" r="1.2" fill="#2b1f1a"/>
+      <circle cx="77.8" cy="46.2" r="1.1" fill="#2b1f1a"/>
+      <path d="M55.4,46.4 Q60,42 66,46 M72.6,46 Q77,42.2 81,45.6" fill="none" stroke="#2b1f1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M53,41.4 Q58,37 67.4,42.4 L66.8,45 Q59,41.6 53.6,43.6 Z" fill="#8a5530" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M71.6,42.4 Q78,37.4 82.4,40.6 L82,42.8 Q77,41.6 72.4,45 Z" fill="#8a5530" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M69.6,45 Q73.4,50 74.4,53.6 Q73,56.4 68.4,55 Q70.6,51 69.6,45 Z" fill="#d69a72"/>
+      <path d="M70.8,46 Q74,50.6 74.8,53.4 Q73.4,56.2 68.6,55.2" fill="none" stroke="#9c6449" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M63.6,64.4 Q70,62.8 76,64.2" fill="none" stroke="#2b1f1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M67,67.4 Q70,68.2 73,67.4" fill="none" stroke="#5a3420" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- Oreille -->
+    <clipPath id="clip-oreille"><path d="M45,45 Q39.6,44 40.6,50 Q41.6,57 47.4,57 Z" transform="translate(10.04 6.99) scale(0.769 0.862)"/></clipPath>
+    <g id="oreille">
+      <path d="M45,45 Q39.6,44 40.6,50 Q41.6,57 47.4,57 Z" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-oreille)">
+        <path d="M44.6,48 Q42.6,49 44.6,53" fill="none" stroke="#9c6449" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Chevelure blonde rejetée en arrière -->
+    <clipPath id="clip-cheveux"><path d="M46,47 L42,45 Q36,46 34,50 Q32,40 35,31 Q38,13 56,9.6 L61,4.4 L66,8.4 L75,4.8 L76,9.6 L87,10.6 L83.6,16.4 Q88,25 84,36 Q82,30 77,27.6 L72,32 L69,27.2 Q62,27.4 57,31 Q51,36 51,46 L49,52 Z" transform="translate(1.93 1.07) scale(0.968 0.962)"/></clipPath>
+    <g id="cheveux">
+      <path d="M46,47 L42,45 Q36,46 34,50 Q32,40 35,31 Q38,13 56,9.6 L61,4.4 L66,8.4 L75,4.8 L76,9.6 L87,10.6 L83.6,16.4 Q88,25 84,36 Q82,30 77,27.6 L72,32 L69,27.2 Q62,27.4 57,31 Q51,36 51,46 L49,52 Z" fill="#e0c48a" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cheveux)">
+        <path d="M33,50 Q36,40 42,40 Q44,27 56,23 Q70,17 86,24 L87,38 L76,28.6 L60,29.6 L50,40 L48,54 Z" fill="#c4a46b"/>
+        <path d="M38.6,33 Q41,19 54,14.4 M59,12.4 Q64,10.4 69,12" fill="none" stroke="#f2e0b0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M41,40 Q43,26 56,20.4 Q63,18.6 70,22 M66,13 Q74,14.6 78,20 M47,42 Q49,31 59,26" fill="none" stroke="#9b7a4a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Grande épée dressée : lame claire, gorge bleue, garde au soleil -->
+    <g id="epee">
+      <path d="M0,20 L0,34" fill="none" stroke="#2b1f1a" stroke-width="9" stroke-linecap="round"/>
+      <path d="M0,16 L0,36" fill="none" stroke="#8a5530" stroke-width="5.4"/>
+      <circle cx="0" cy="37" r="4.6" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+      <path d="M-7.6,8 L-9.6,-61 L0,-75 L9.6,-61 L7.6,8 Z" fill="#c2baad" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-6.8,7 L-8.6,-60.6 L0,-73 L0,7 Z" fill="#f6f1e4"/>
+      <path d="M8.6,-60.6 L6.8,7 L4,7 L5.4,-61.6 L0,-69 L0,-73 Z" fill="#958d82"/>
+      <path d="M-1.8,6 L-1.8,-52 L0,-57 L1.8,-52 L1.8,6 Z" fill="#5b8ee0"/>
+      <path d="M-4,12 L-15,10 L-20,2 L-11,4 L0,6 L11,4 L20,2 L15,10 L4,12 Z" fill="#f2c037" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M1,11 L14.4,9 L17.6,4 L10,7.4 L1,8.6 Z" fill="#c98a1c"/>
+      <polygon points="11,8 5.5,10.3 7.8,15.8 2.3,13.5 0,19 -2.3,13.5 -7.8,15.8 -5.5,10.3 -11,8 -5.5,5.7 -7.8,0.2 -2.3,2.5 0,-3 2.3,2.5 7.8,0.2 5.5,5.7" fill="#f2c037" stroke="#2b1f1a" stroke-width="1.6" stroke-linejoin="round"/>
+      <circle cx="0" cy="8" r="4.4" fill="#ffe58a" stroke="#c98a1c" stroke-width="1.2"/>
+    </g>
+    <!-- Gantelet fermé sur la poignée -->
+    <clipPath id="clip-gantelet"><path d="M-9,-6 Q-9,-9 -5,-9 L6,-8.4 Q9.4,-8 9.4,-4 L9,6 Q8.6,9.6 4,9.4 L-6,9 Q-9.6,8 -9,4 Z" transform="translate(-0.01 0.03) scale(0.905 0.903)"/></clipPath>
+    <g id="gantelet">
+      <path d="M-9,-6 Q-9,-9 -5,-9 L6,-8.4 Q9.4,-8 9.4,-4 L9,6 Q8.6,9.6 4,9.4 L-6,9 Q-9.6,8 -9,4 Z" fill="#958d82" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-gantelet)">
+        <path d="M2,-10 L12,-10 L12,12 L-9,12 L-9,6 L2,6 Z" fill="#6b655e"/>
+        <path d="M-7,-7 L0,-7 L0,-5 L-7,-5 Z" fill="#f6f1e4"/>
+        <path d="M-9,-3 L6,-2.6 M-9,1.6 L6,2 M-9,6 L6,6" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Canon d’avant-bras bordé d’or -->
+    <clipPath id="clip-manchette"><path d="M-15,-6 L6,-8 L7,8 L-13,8 Q-17,2 -15,-6 Z" transform="translate(-0.38 0.00) scale(0.925 0.887)"/></clipPath>
+    <g id="manchette">
+      <path d="M-15,-6 L6,-8 L7,8 L-13,8 Q-17,2 -15,-6 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-manchette)">
+        <path d="M-18,2 L8,2 L8,10 L-18,10 Z" fill="#46423e"/>
+        <path d="M1,-10 L9,-10 L9,10 L1,10 Z" fill="#f2c037"/>
+        <path d="M-12,-4.6 L-2,-5.6 L-2,-3 L-12,-2 Z" fill="#c2baad"/>
+      </g>
+    </g>
+  </defs>
+
+  <g>
+    <use href="#cape"/>
+    <use href="#torse"/>
+    <use href="#epauliere-loin"/>
+    <use href="#epauliere-pres"/>
+    <use href="#nattes"/>
+    <use href="#cou"/>
+    <use href="#fourrure"/>
+    <use href="#visage"/>
+    <use href="#oreille"/>
+    <use href="#cheveux"/>
+    <use href="#epee" transform="translate(105 82) rotate(5)"/>
+    <use href="#manchette" transform="translate(87 108) rotate(-4)"/>
+    <use href="#gantelet" transform="translate(103.4 107) rotate(5)"/>
+  </g>
+</svg>

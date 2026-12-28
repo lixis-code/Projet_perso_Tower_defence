@@ -11,12 +11,13 @@ import java.util.List;
  * @param pathWidth  largeur du chemin, en unités de jeu
  * @param path       points du trajet, de l'entrée à la sortie des ennemis
  * @param towerSpots centres des emplacements de tours
+ * @param heroStart  endroit où le héros apparaît et revient
  * @param flagSize   côté des bannières d'entrée et de sortie, en unités de jeu
  * @param flags      bannières au bord du chemin
  * @param decor      arbres, buissons et rochers
  */
 public record LevelMap(String name, LevelRules rules, String background, float pathWidth, List<Point> path,
-                       List<Point> towerSpots, float flagSize, List<Placement> flags, List<Placement> decor) {
+                       List<Point> towerSpots, Point heroStart, float flagSize, List<Placement> flags, List<Placement> decor) {
     /** Largeur de toute carte, en unités de jeu. */
     public static final float WIDTH = 1280f;
     /** Hauteur de toute carte, en unités de jeu. */

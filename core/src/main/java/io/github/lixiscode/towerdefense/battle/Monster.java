@@ -1,9 +1,10 @@
 package io.github.lixiscode.towerdefense.battle;
 
+import com.badlogic.gdx.math.Vector2;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Monstre en jeu : avance sur le trajet et se bat contre les gardes qui l'arrêtent. */
+/** Monstre en jeu : avance sur le trajet et se bat contre les défenseurs qui l'arrêtent. */
 public final class Monster extends Fighter {
     /** Statistiques de son type. */
     private final MonsterStats stats;
@@ -11,8 +12,8 @@ public final class Monster extends Fighter {
     final float lane;
     /** Distance parcourue sur le trajet. */
     float distance;
-    /** Gardes qui l'ont pris pour cible ; un monstre peut en affronter plusieurs. */
-    final List<Guard> opponents = new ArrayList<>();
+    /** Gardes et héros qui l'ont pris pour cible ; un monstre peut en affronter plusieurs. */
+    final List<Defender> opponents = new ArrayList<>();
     /** Affaiblissement en cours, ou {@code null}. */
     private Weakness weakness;
     /** Secondes d'affaiblissement restantes. */
@@ -58,7 +59,7 @@ public final class Monster extends Fighter {
      * @param type type de dégât
      * @return les points de protection, éventuellement négatifs
      */
-    float protection(DamageType type) {
+    public float protection(DamageType type) {
         boolean physical = type == DamageType.PHYSICAL;
         float base = physical ? stats.armor() : stats.resistance();
         if (weakness == null) return base;
@@ -70,13 +71,24 @@ public final class Monster extends Fighter {
      *
      * @return la vitesse, en unités par seconde
      */
-    float speed() {
+    public float speed() {
         return weakness == null ? stats.moveSpeed() : stats.moveSpeed() * (1f - weakness.slow() / 100f);
     }
 
-    /** Libère les gardes qui le visaient, à sa mort ou à sa fuite. */
+    /** Libère les défenseurs qui le visaient, à sa mort ou à sa fuite. */
     void releaseOpponents() {
-        for (Guard guard : new ArrayList<>(opponents)) guard.engage(null);
+        for (Defender defender : new ArrayList<>(opponents)) defender.engage(null);
+    }
+
+    /**
+     * Indique si le monstre peut être touché autour d'un point.
+     *
+     * @param center centre
+     * @param radius rayon
+     * @return vrai s'il est en vie, sur la carte et dans le rayon
+     */
+    boolean isWithin(Vector2 center, float radius) {
+        return isAlive() && !gone && center.dst2(position) <= radius * radius;
     }
 
     /**
@@ -97,9 +109,32 @@ public final class Monster extends Fighter {
         return weakness != null;
     }
 
+    /**
+     * Donne l'affaiblissement en cours.
+     *
+     * @return l'affaiblissement, ou {@code null}
+     */
+    public Weakness weakness() {
+        return weakness;
+    }
+
+    /**
+     * Donne la durée restante de l'affaiblissement.
+     *
+     * @return les secondes, sans objet si le monstre n'est pas affaibli
+     */
+    public float weaknessLeft() {
+        return weaknessLeft;
+    }
+
     @Override
     public float maxHealth() {
         return stats.health();
+    }
+
+    @Override
+    public float durability() {
+        return stats.durability();
     }
 
     @Override

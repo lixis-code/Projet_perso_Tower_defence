@@ -1,0 +1,1055 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="480" viewBox="0 0 576 480">
+  <title>Garen, chevalier porte-soleil : marche, attaque, mort, compétence et ultime</title>
+  <desc>Idée : colosse blond en plates sombres, tête nue, col de fourrure écrue, cape bleue ourlée d’or et grande épée dont la garde est un soleil à huit rayons. Cases de 96x96, pieds en (48, 86). La première image de la ligne 2 est la pose de repos.</desc>
+
+  <defs>
+    <!-- Cape tombante : origine au bassin -->
+    <clipPath id="clip-cape-repos"><path d="M-9,-17 L6,-17 L5,8 Q-1,11 -7,9 Q-13,12 -20,8 Q-19,-6 -9,-17 Z" transform="translate(-0.48 -0.16) scale(0.931 0.938)"/></clipPath>
+    <g id="cape-repos">
+      <path d="M-9,-17 L6,-17 L5,8 Q-1,11 -7,9 Q-13,12 -20,8 Q-19,-6 -9,-17 Z" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cape-repos)">
+        <path d="M-6,-14 Q-10,0 -9,12 L-3,12 Q-4,0 -2,-14 Z M-13,-8 Q-17,2 -16,12 L-13,12 Q-13,2 -11,-8 Z" fill="#1f3f7a"/>
+        <path d="M6,8 Q-1,11 -7,9 Q-13,12 -21,8" fill="none" stroke="#f2c037" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-12,-11 Q-17,-3 -17.6,5" fill="none" stroke="#9cc0f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Cape poussée par le vent -->
+    <clipPath id="clip-cape-vent"><path d="M-9,-17 L6,-16 L2,5 Q-6,4 -12,8 Q-18,4 -26,7 Q-23,-8 -9,-17 Z" transform="translate(-0.56 -0.32) scale(0.944 0.928)"/></clipPath>
+    <g id="cape-vent">
+      <path d="M-9,-17 L6,-16 L2,5 Q-6,4 -12,8 Q-18,4 -26,7 Q-23,-8 -9,-17 Z" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cape-vent)">
+        <path d="M-5,-14 Q-13,-2 -14,10 L-6,9 Q-6,-2 -1,-14 Z M-14,-8 Q-20,-1 -21,8 L-18,8 Q-17,-1 -11,-9 Z" fill="#1f3f7a"/>
+        <path d="M3,5 Q-6,4 -12,8 Q-18,4 -27,7" fill="none" stroke="#f2c037" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-13,-12 Q-20,-6 -22.6,3" fill="none" stroke="#9cc0f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Cape soulevée, pans vers le haut -->
+    <clipPath id="clip-cape-envol"><path d="M-6,-17 L6,-16 L3,-1 Q-6,2 -13,-1 Q-17,-5 -25,-5 Q-25,-14 -28,-20 Q-16,-22 -6,-17 Z" transform="translate(-0.58 -0.75) scale(0.947 0.925)"/></clipPath>
+    <g id="cape-envol">
+      <path d="M-6,-17 L6,-16 L3,-1 Q-6,2 -13,-1 Q-17,-5 -25,-5 Q-25,-14 -28,-20 Q-16,-22 -6,-17 Z" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cape-envol)">
+        <path d="M-4,-14 Q-14,-12 -24,-4 L-12,1 Q-8,-6 0,-10 Z" fill="#1f3f7a"/>
+        <path d="M4,-1 Q-6,2 -13,-1 Q-17,-5 -25,-5 Q-25,-14 -29,-21" fill="none" stroke="#f2c037" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-8,-17 Q-16,-20 -23,-18" fill="none" stroke="#9cc0f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Cape en corolle pour le tournoiement -->
+    <clipPath id="clip-cape-tour"><path d="M-9,-17 L9,-17 Q17,-8 24,0 Q17,2 13,6 Q6,4 0,8 Q-6,4 -13,6 Q-17,2 -24,0 Q-17,-8 -9,-17 Z" transform="translate(0.00 -0.32) scale(0.963 0.928)"/></clipPath>
+    <g id="cape-tour">
+      <path d="M-9,-17 L9,-17 Q17,-8 24,0 Q17,2 13,6 Q6,4 0,8 Q-6,4 -13,6 Q-17,2 -24,0 Q-17,-8 -9,-17 Z" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cape-tour)">
+        <path d="M4,-17 Q12,-6 14,8 L25,2 Q16,-8 9,-17 Z M-2,-14 Q-5,-2 -5,9 L1,9 Q1,-2 1,-14 Z M-7,-14 Q-13,-4 -16,6 L-12,6 Q-9,-4 -5,-14 Z" fill="#1f3f7a"/>
+        <path d="M25,0 Q17,2 13,6 Q6,4 0,8 Q-6,4 -13,6 Q-17,2 -25,0" fill="none" stroke="#f2c037" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-10,-13 Q-15,-6 -20,-1.6" fill="none" stroke="#9cc0f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Cuisse : origine à la hanche, vers la droite -->
+    <g id="cuisse">
+      <path d="M-2,-3.6 L6,-3.2 Q8,0 6,3.2 L-2,3.6 Q-4,0 -2,-3.6 Z" fill="#46423e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <!-- Jambière : origine au genou, vers la droite -->
+    <clipPath id="clip-jambiere"><path d="M-1,-3.4 L6,-3.6 L6,3.6 L-1,3.4 Q-3,0 -1,-3.4 Z" transform="translate(0.30 0.00) scale(0.800 0.750)"/></clipPath>
+    <g id="jambiere">
+      <path d="M-1,-3.4 L6,-3.6 L6,3.6 L-1,3.4 Q-3,0 -1,-3.4 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-jambiere)">
+        <path d="M0,.4 L6,.4 L6,2.4 L0,2.4 Z" fill="#c2baad"/>
+      </g>
+    </g>
+    <!-- Soleret : origine sous la semelle -->
+    <clipPath id="clip-botte"><path d="M-4.4,-5.4 L2.6,-5.4 L3.4,-3.8 Q7.6,-3.2 7.6,0 L-4.4,0 Z" transform="translate(0.24 -0.90) scale(0.850 0.667)"/></clipPath>
+    <g id="botte">
+      <path d="M-4.4,-5.4 L2.6,-5.4 L3.4,-3.8 Q7.6,-3.2 7.6,0 L-4.4,0 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-botte)">
+        <path d="M-5,-6 L3.4,-6 L3.4,-3 L-5,-3 Z" fill="#f2c037"/>
+      </g>
+    </g>
+    <circle id="genou" cx="0" cy="0" r="2.6" fill="#f2c037" stroke="#2b1f1a" stroke-width="1"/>
+    <!-- Plastron sombre au soleil et tassettes : origine au bassin -->
+    <clipPath id="clip-torse"><path d="M-9.6,-17 Q0,-20 9.6,-16.6 Q11.4,-9 7.6,-4 L9.6,3.4 Q0,6 -9.6,3.4 L-8,-4 Q-11.6,-9 -9.6,-17 Z" transform="translate(-0.01 -0.48) scale(0.922 0.931)"/></clipPath>
+    <g id="torse">
+      <path d="M-9.6,-17 Q0,-20 9.6,-16.6 Q11.4,-9 7.6,-4 L9.6,3.4 Q0,6 -9.6,3.4 L-8,-4 Q-11.6,-9 -9.6,-17 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-torse)">
+        <path d="M5,-19 Q8.6,-10 4.6,-3 L6,7 L12,7 L12,-19 Z" fill="#46423e"/>
+        <path d="M-9.4,-14 L-4,-14 Q-7,-10 -6.4,-6 L-9,-6 Z" fill="#c2baad"/>
+        <path d="M-12,-4.6 L12,-4.6 L12,-1.6 L-12,-1.6 Z" fill="#f2c037"/>
+      </g>
+      <polygon points="7.2,-10 4.4,-8.8 5.6,-6 2.8,-7.2 1.6,-4.4 0.4,-7.2 -2.4,-6 -1.2,-8.8 -4,-10 -1.2,-11.2 -2.4,-14 0.4,-12.8 1.6,-15.6 2.8,-12.8 5.6,-14 4.4,-11.2" fill="#f2c037" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <circle cx="1.6" cy="-10" r="2.4" fill="#ffe58a"/>
+    </g>
+    <!-- Pan de tabard bleu -->
+    <clipPath id="clip-tabard"><path d="M-4,-2 L5,-2 L6,8 L1,10.4 L-4.6,8 Z" transform="translate(0.12 0.61) scale(0.830 0.855)"/></clipPath>
+    <g id="tabard">
+      <path d="M-4,-2 L5,-2 L6,8 L1,10.4 L-4.6,8 Z" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-tabard)">
+        <path d="M2,-3 L7,-3 L7,12 L2,12 Z" fill="#1f3f7a"/>
+        <path d="M-5.6,7.4 L1,9.8 L7,7.4" fill="none" stroke="#f2c037" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Bras : origine à l’épaule, vers la droite -->
+    <g id="bras">
+      <path d="M-1,-3 L8,-3 L8,3 L-1,3 Q-3,0 -1,-3 Z" fill="#46423e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <!-- Canon d’avant-bras : origine au coude -->
+    <clipPath id="clip-avant-bras"><path d="M-1,-3 L7,-3.6 L7,3.6 L-1,3 Q-3,0 -1,-3 Z" transform="translate(0.36 0.00) scale(0.820 0.750)"/></clipPath>
+    <g id="avant-bras">
+      <path d="M-1,-3 L7,-3.6 L7,3.6 L-1,3 Q-3,0 -1,-3 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-avant-bras)">
+        <path d="M4.4,-5 L8,-5 L8,5 L4.4,5 Z" fill="#f2c037"/>
+      </g>
+    </g>
+    <g id="main">
+      <circle cx="0" cy="0" r="3.2" fill="#958d82" stroke="#2b1f1a" stroke-width="1.6"/>
+    </g>
+    <!-- Épaulière à deux lames bordées d’or -->
+    <clipPath id="clip-epauliere"><path d="M-8,3 Q-9.4,-6.4 -0.4,-7.4 Q8.6,-6.8 8,3 Q0,7.4 -8,3 Z" transform="translate(-0.04 0.00) scale(0.900 0.878)"/></clipPath>
+    <g id="epauliere">
+      <path d="M-8,3 Q-9.4,-6.4 -0.4,-7.4 Q8.6,-6.8 8,3 Q0,7.4 -8,3 Z" fill="#6b655e" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-epauliere)">
+        <path d="M2,-8 Q6,-3 4,7 L10,7 L10,-8 Z" fill="#46423e"/>
+        <path d="M-6.4,-1 Q-6,-5.4 -1.4,-5.8 L-1.4,-3.8 Q-4.4,-3.4 -4.6,-0.6 Z" fill="#c2baad"/>
+        <path d="M-9,2 Q0,6.4 9,2" fill="none" stroke="#f2c037" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <polygon points="4.4,-1.8 2.3,-1 3.2,1 1.2,0.1 0.4,2.2 -0.4,0.1 -2.4,1 -1.5,-1 -3.6,-1.8 -1.5,-2.6 -2.4,-4.6 -0.4,-3.7 0.4,-5.8 1.2,-3.7 3.2,-4.6 2.3,-2.6" fill="#f2c037"/>
+    </g>
+    <!-- Col de fourrure écrue : origine au bassin -->
+    <clipPath id="clip-fourrure"><path d="M-13,-15 L-13.6,-18.6 L-10.6,-19.4 L-9,-23 L-5,-22 L0,-24 L5,-22 L9,-22.6 L10.4,-19.4 L13,-18 L12,-14.6 L8.6,-15 L6.4,-12 L3.4,-14 L0.6,-11.6 L-2.4,-14 L-5.4,-11.4 L-8,-14 L-10.6,-12 Z" transform="translate(-0.02 -2.53) scale(0.932 0.857)"/></clipPath>
+    <g id="fourrure">
+      <path d="M-13,-15 L-13.6,-18.6 L-10.6,-19.4 L-9,-23 L-5,-22 L0,-24 L5,-22 L9,-22.6 L10.4,-19.4 L13,-18 L12,-14.6 L8.6,-15 L6.4,-12 L3.4,-14 L0.6,-11.6 L-2.4,-14 L-5.4,-11.4 L-8,-14 L-10.6,-12 Z" fill="#f5efdc" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-fourrure)">
+        <path d="M-14,-14.4 L-9,-16.6 L-5,-14.4 L0,-15.4 L5,-15 L9,-17.4 L14,-17 L13,-10 L-14,-10 Z" fill="#d9d0b8"/>
+        <path d="M-9,-19 L-7.6,-17 M-3.6,-18 L-3,-15.6 M7.6,-18.4 L7,-16.4" fill="none" stroke="#a89f88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Cheveux blonds rejetés en arrière et noués sur la nuque -->
+    <clipPath id="clip-cheveux"><path d="M-3.2,-11 L-3.6,-7.6 L-6,-8.4 L-7,-6 L-9,-6.6 L-10.6,-1.6 L-13.4,-3.4 Q-14,-7.6 -9.8,-10 Q-11,-19.6 -1,-21.6 L1.4,-24.4 L3.4,-21.8 L8,-24 L8,-20.8 L12.4,-20 Q11.6,-16 10,-12 L7,-15.4 L5,-13.4 L2.4,-15.4 Q-2,-14.8 -3.2,-11 Z" transform="translate(-0.05 -0.91) scale(0.939 0.930)"/></clipPath>
+    <g id="cheveux">
+      <path d="M-3.2,-11 L-3.6,-7.6 L-6,-8.4 L-7,-6 L-9,-6.6 L-10.6,-1.6 L-13.4,-3.4 Q-14,-7.6 -9.8,-10 Q-11,-19.6 -1,-21.6 L1.4,-24.4 L3.4,-21.8 L8,-24 L8,-20.8 L12.4,-20 Q11.6,-16 10,-12 L7,-15.4 L5,-13.4 L2.4,-15.4 Q-2,-14.8 -3.2,-11 Z" fill="#e0c48a" stroke="#2b1f1a" stroke-width="1.8" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cheveux)">
+        <path d="M-14,0 L-14,-4 Q-10,-6 -7,-9 Q-4,-16.6 11,-16.4 L11,-11 L-1,-13 L-3,-2 Z" fill="#c4a46b"/>
+        <path d="M-8.6,-13.4 Q-6.4,-18.4 -1,-19.4" fill="none" stroke="#f2e0b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M1,-15.6 Q-4,-16.4 -6.4,-10.4 M6,-17 Q1,-19.6 -4,-17" fill="none" stroke="#9b7a4a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Tête découverte, mâchoire et barbe carrées : origine au cou -->
+    <clipPath id="clip-tete"><path d="M-7,-9 Q-7.4,-17.6 1,-17.8 Q9.4,-17.6 9.4,-9.6 L9.4,-3 Q8.6,1.6 3,1.8 Q-3.6,1.6 -6,-3 Z" transform="translate(0.11 -0.73) scale(0.893 0.908)"/></clipPath>
+    <g id="tete">
+      <path d="M-7,-9 Q-7.4,-17.6 1,-17.8 Q9.4,-17.6 9.4,-9.6 L9.4,-3 Q8.6,1.6 3,1.8 Q-3.6,1.6 -6,-3 Z" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-tete)">
+        <path d="M-6.6,-7.4 L-3,-6.4 Q-2.4,-3.8 0.4,-4.4 Q3.6,-6.2 5,-5 Q7,-6 10.4,-4.6 L10.4,4 L-6.6,4 Z" fill="#b5783f"/>
+        <path d="M-6.6,-1.6 Q0,2 10.4,-1 L10.4,4 L-6.6,4 Z" fill="#8a5530"/>
+      </g>
+      <path d="M2.4,-9.4 L2.4,-8.4 M7.8,-9.4 L7.8,-8.4" fill="none" stroke="#2b1f1a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0,-12.2 L3.8,-11 M9.6,-12.2 L7,-11 M3.8,-2.4 L7,-2.6" fill="none" stroke="#5a3420" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4.6,-9 L7.4,-6.4 L4.4,-5.8 Z" fill="#d69a72"/>
+      <use href="#cheveux"/>
+    </g>
+    <!-- Même tête, yeux fermés par le coup -->
+    <clipPath id="clip-tete-ko"><path d="M-7,-9 Q-7.4,-17.6 1,-17.8 Q9.4,-17.6 9.4,-9.6 L9.4,-3 Q8.6,1.6 3,1.8 Q-3.6,1.6 -6,-3 Z" transform="translate(0.11 -0.73) scale(0.893 0.908)"/></clipPath>
+    <g id="tete-ko">
+      <path d="M-7,-9 Q-7.4,-17.6 1,-17.8 Q9.4,-17.6 9.4,-9.6 L9.4,-3 Q8.6,1.6 3,1.8 Q-3.6,1.6 -6,-3 Z" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-tete-ko)">
+        <path d="M-6.6,-7.4 L-3,-6.4 Q-2.4,-3.8 0.4,-4.4 Q3.6,-6.2 5,-5 Q7,-6 10.4,-4.6 L10.4,4 L-6.6,4 Z" fill="#b5783f"/>
+        <path d="M-6.6,-1.6 Q0,2 10.4,-1 L10.4,4 L-6.6,4 Z" fill="#8a5530"/>
+      </g>
+      <path d="M1,-10 L3.8,-8 M3.8,-10 L1,-8 M6.6,-10 L9,-8 M9,-10 L6.6,-8 M4,-2 L7,-2" fill="none" stroke="#2b1f1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4.6,-9 L7.4,-6.4 L4.4,-5.8 Z" fill="#d69a72"/>
+      <use href="#cheveux"/>
+    </g>
+    <!-- Tête vue de face, pour le tournoiement -->
+    <clipPath id="clip-tete-face"><path d="M-8,-9 Q-8.4,-17.8 0,-17.8 Q8.4,-17.8 8,-9 L7.6,-3 Q6,1.8 0,1.8 Q-6,1.8 -7.6,-3 Z" transform="translate(0.00 -0.73) scale(0.893 0.908)"/></clipPath>
+    <g id="tete-face">
+      <path d="M-8,-9 Q-8.4,-17.8 0,-17.8 Q8.4,-17.8 8,-9 L7.6,-3 Q6,1.8 0,1.8 Q-6,1.8 -7.6,-3 Z" fill="#f2c7a2" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-tete-face)">
+        <path d="M-9,-8 L-5,-6 Q-3,-5.4 0,-6 Q3,-5.4 5,-6 L9,-8 L9,4 L-9,4 Z" fill="#b5783f"/>
+        <path d="M-9,-2 Q0,2 9,-2 L9,4 L-9,4 Z" fill="#8a5530"/>
+      </g>
+      <path d="M-3,-9.4 L-3,-8.4 M3,-9.4 L3,-8.4" fill="none" stroke="#2b1f1a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-5.4,-12.2 L-1.6,-11 M5.4,-12.2 L1.6,-11 M-1.8,-2.6 L1.8,-2.6" fill="none" stroke="#5a3420" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- Cheveux de face -->
+    <clipPath id="clip-cheveux-face"><path d="M-6.8,-9.4 L-9,-8.6 Q-11,-18 -5,-20.4 L-4,-23.4 L-0.6,-21.4 L3,-24 L4.4,-20.8 L8,-20.6 Q11,-16 9,-8.6 L6.8,-9.4 L6.6,-12 L4,-15.6 L1.4,-13 L-1,-15.4 Q-6,-14.8 -6.6,-12 Z" transform="translate(0.00 -1.69) scale(0.927 0.896)"/></clipPath>
+    <g id="cheveux-face">
+      <path d="M-6.8,-9.4 L-9,-8.6 Q-11,-18 -5,-20.4 L-4,-23.4 L-0.6,-21.4 L3,-24 L4.4,-20.8 L8,-20.6 Q11,-16 9,-8.6 L6.8,-9.4 L6.6,-12 L4,-15.6 L1.4,-13 L-1,-15.4 Q-6,-14.8 -6.6,-12 Z" fill="#e0c48a" stroke="#2b1f1a" stroke-width="1.8" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-cheveux-face)">
+        <path d="M-2,-16 Q8,-18 8,-4 L12,-4 L12,-20 Z" fill="#c4a46b"/>
+        <path d="M-6.6,-14 Q-5,-18 0,-18.8" fill="none" stroke="#9b7a4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- Tête vue de dos, catogan noué d’or -->
+    <clipPath id="clip-tete-dos"><path d="M-8.6,-2 Q-11,-20.6 0,-21.6 Q11,-20.6 8.6,-2 Q0,2 -8.6,-2 Z" transform="translate(0.00 -0.75) scale(0.918 0.924)"/></clipPath>
+    <g id="tete-dos">
+      <path d="M-8.6,-2 Q-11,-20.6 0,-21.6 Q11,-20.6 8.6,-2 Q0,2 -8.6,-2 Z" fill="#e0c48a" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-tete-dos)">
+        <path d="M2,-22 Q7,-10 2,2 L12,2 L12,-22 Z" fill="#c4a46b"/>
+        <path d="M-6,-8 Q-6,-16 -1,-18.6 M-2,-7 Q-2,-12 0,-15 M5,-8 Q5,-14 3,-17" fill="none" stroke="#9b7a4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M-2.4,-6 L2.4,-6 L3,2 L0,5 L-3,2 Z" fill="#c4a46b" stroke="#2b1f1a" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M-3,-7 L3,-7 L3,-4.6 L-3,-4.6 Z" fill="#f2c037" stroke="#2b1f1a" stroke-width="1"/>
+    </g>
+    <!-- Grande épée à garde solaire : origine à la main, lame vers la droite -->
+    <clipPath id="clip-epee"><path d="M6,-3.8 L27,-5.2 L34.4,0 L27,5.2 L6,3.8 Z" transform="translate(1.28 0.00) scale(0.937 0.827)"/></clipPath>
+    <g id="epee">
+      <path d="M6,-3.8 L27,-5.2 L34.4,0 L27,5.2 L6,3.8 Z" fill="#c2baad" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-epee)">
+        <path d="M5,-6 L34,-6 L34,0 L5,0 Z" fill="#f6f1e4"/>
+        <path d="M8,-.9 L24,-.9 L26,0 L24,.9 L8,.9 Z" fill="#5b8ee0"/>
+      </g>
+      <path d="M-8,0 L5,0" fill="none" stroke="#2b1f1a" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M-7,0 L5,0" fill="none" stroke="#8a5530" stroke-width="2.6"/>
+      <path d="M-10.4,0 Q-10.4,-2.4 -8,-2.4 Q-5.6,-2.4 -5.6,0 Q-5.6,2.4 -8,2.4 Q-10.4,2.4 -10.4,0 Z M4.4,-1.6 L4,-6 L7,-8.6 L7.6,-5 L6.8,0 L7.6,5 L7,8.6 L4,6 L4.4,1.6 Z" fill="#c98a1c" stroke="#2b1f1a" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="11,0 8.5,1.1 9.5,3.5 7.1,2.5 6,5 4.9,2.5 2.5,3.5 3.5,1.1 1,0 3.5,-1.1 2.5,-3.5 4.9,-2.5 6,-5 7.1,-2.5 9.5,-3.5 8.5,-1.1" fill="#f2c037" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <circle cx="6" cy="0" r="2.1" fill="#ffe58a"/>
+    </g>
+    <!-- Même épée, pointe enfoncée dans le sol -->
+    <clipPath id="clip-epee-plantee"><path d="M6,-3.8 L25,-5 L23.6,-1.4 L25.4,0.6 L24,2 L25,5 L6,3.8 Z" transform="translate(1.46 0.00) scale(0.907 0.820)"/></clipPath>
+    <g id="epee-plantee">
+      <path d="M6,-3.8 L25,-5 L23.6,-1.4 L25.4,0.6 L24,2 L25,5 L6,3.8 Z" fill="#c2baad" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+      <g clip-path="url(#clip-epee-plantee)">
+        <path d="M5,-6 L25,-6 L25,0 L5,0 Z" fill="#f6f1e4"/>
+        <path d="M8,-.9 L40,-.9 L40,.9 L8,.9 Z" fill="#5b8ee0"/>
+      </g>
+      <path d="M-8,0 L5,0" fill="none" stroke="#2b1f1a" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M-7,0 L5,0" fill="none" stroke="#8a5530" stroke-width="2.6"/>
+      <path d="M-10.4,0 Q-10.4,-2.4 -8,-2.4 Q-5.6,-2.4 -5.6,0 Q-5.6,2.4 -8,2.4 Q-10.4,2.4 -10.4,0 Z M4.4,-1.6 L4,-6 L7,-8.6 L7.6,-5 L6.8,0 L7.6,5 L7,8.6 L4,6 L4.4,1.6 Z" fill="#c98a1c" stroke="#2b1f1a" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="11,0 8.5,1.1 9.5,3.5 7.1,2.5 6,5 4.9,2.5 2.5,3.5 3.5,1.1 1,0 3.5,-1.1 2.5,-3.5 4.9,-2.5 6,-5 7.1,-2.5 9.5,-3.5 8.5,-1.1" fill="#f2c037" stroke="#2b1f1a" stroke-width="1" stroke-linejoin="round"/>
+      <circle cx="6" cy="0" r="2.1" fill="#ffe58a"/>
+    </g>
+    <!-- Éclat du coup : étoile de lumière -->
+    <g id="eclat">
+      <polygon points="9,0 3.3,1.4 6.4,6.4 1.4,3.3 0,9 -1.4,3.3 -6.4,6.4 -3.3,1.4 -9,0 -3.3,-1.4 -6.4,-6.4 -1.4,-3.3 0,-9 1.4,-3.3 6.4,-6.4 3.3,-1.4" fill="#f2c037"/>
+      <polygon points="5.2,2.1 1.7,1.7 2.2,5.2 0,2.4 -2.1,5.2 -1.7,1.7 -5.2,2.2 -2.4,0 -5.2,-2.1 -1.7,-1.7 -2.2,-5.2 0,-2.4 2.1,-5.2 1.7,-1.7 5.2,-2.2 2.4,0" fill="#f6f1e4"/>
+    </g>
+    <!-- Gerbe de lumière au point d’impact au sol -->
+    <g id="gerbe">
+      <path d="M-15,2 L-10,-3 L-13,-9 L-6,-6 L-5,-15 L0,-7 L5,-16 L6,-6 L13,-10 L10,-3 L15,2 Q0,6 -15,2 Z" fill="#f2c037"/>
+      <path d="M-9,2 L-6,-2 L-4,-8 L0,-3 L4,-9 L6,-2 L9,2 Q0,4 -9,2 Z" fill="#f6f1e4"/>
+    </g>
+    <!-- Fissures du sol -->
+    <path id="fissures" d="M-13,1 L-7,0 L-3,2 L3,0 L8,2 L13,1 M-3,2 L-6,4 M3,0 L6,-2" fill="none" stroke="#2b1f1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bouffée de poussière -->
+    <g id="poussiere" stroke="#c4a46b" stroke-width="1">
+      <circle cx="0" cy="-3" r="3.6" fill="#f2e0b0"/>
+      <circle cx="4.6" cy="-1.8" r="2.4" fill="#e0c48a"/>
+    </g>
+  </defs>
+
+  <g>
+
+    <!-- ===== Ligne 1 : marche, épée sur l’épaule ===== -->
+    <!-- Marche 1 -->
+    <g transform="translate(48 86)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(0 -13) rotate(4)"/>
+      <use href="#cuisse" transform="translate(3.9 -11.7) rotate(114)"/>
+      <use href="#jambiere" transform="translate(1.5 -6.2) rotate(156.8)"/>
+      <use href="#botte" transform="translate(-5 0) rotate(14)"/>
+      <use href="#genou" transform="translate(1.5 -6.2)"/>
+      <use href="#cuisse" transform="translate(-4.1 -12.3) rotate(37)"/>
+      <use href="#jambiere" transform="translate(0.7 -8.7) rotate(47)"/>
+      <use href="#botte" transform="translate(6 0) rotate(-12)"/>
+      <use href="#genou" transform="translate(0.7 -8.7)"/>
+      <use href="#tabard" transform="translate(0 -13) rotate(1.6)"/>
+      <use href="#torse" transform="translate(0 -13) rotate(4)"/>
+      <use href="#bras" transform="translate(10.7 -25.9) rotate(99.2)"/>
+      <use href="#epauliere" transform="translate(10.7 -25.9) rotate(4) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(9.6 -19) rotate(108.7)"/>
+      <use href="#bras" transform="translate(-9 -27.1) rotate(47.6)"/>
+      <use href="#epauliere" transform="translate(-9 -27.1) rotate(4) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -13) rotate(4)"/>
+      <use href="#epee" transform="translate(4 -15) rotate(-138) scale(1 -1)"/>
+      <use href="#tete" transform="translate(1.8 -30.3) rotate(2)"/>
+      <use href="#main" transform="translate(7.3 -12.1)"/>
+      <use href="#avant-bras" transform="translate(-4.3 -21.9) rotate(39.6)"/>
+      <use href="#main" transform="translate(4 -15)"/>
+    </g>
+    <!-- Marche 2 -->
+    <g transform="translate(144 86)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(0 -14) rotate(10)"/>
+      <use href="#cuisse" transform="translate(3.9 -12.7) rotate(73.9)"/>
+      <use href="#jambiere" transform="translate(5.6 -7) rotate(-173.4)"/>
+      <use href="#botte" transform="translate(-2 -4) rotate(24)"/>
+      <use href="#genou" transform="translate(5.6 -7)"/>
+      <use href="#cuisse" transform="translate(-4.1 -13.3) rotate(33.2)"/>
+      <use href="#jambiere" transform="translate(1 -10) rotate(89.6)"/>
+      <use href="#botte" transform="translate(1 0)"/>
+      <use href="#genou" transform="translate(1 -10)"/>
+      <use href="#tabard" transform="translate(0 -14) rotate(1.6)"/>
+      <use href="#torse" transform="translate(0 -14) rotate(4)"/>
+      <use href="#bras" transform="translate(10.7 -26.9) rotate(98.9)"/>
+      <use href="#epauliere" transform="translate(10.7 -26.9) rotate(4) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(9.6 -20) rotate(108)"/>
+      <use href="#bras" transform="translate(-9 -28.1) rotate(49)"/>
+      <use href="#epauliere" transform="translate(-9 -28.1) rotate(4) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -14) rotate(4)"/>
+      <use href="#epee" transform="translate(4 -15.4) rotate(-136) scale(1 -1)"/>
+      <use href="#tete" transform="translate(1.8 -31.3)"/>
+      <use href="#main" transform="translate(7.2 -12.3)"/>
+      <use href="#avant-bras" transform="translate(-4.4 -22.8) rotate(41.1)"/>
+      <use href="#main" transform="translate(4 -15.4)"/>
+    </g>
+    <!-- Marche 3 -->
+    <g transform="translate(240 86)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(0 -14.6) rotate(12)"/>
+      <use href="#cuisse" transform="translate(3.9 -13.3) rotate(10.5)"/>
+      <use href="#jambiere" transform="translate(9.8 -12.2) rotate(134.9)"/>
+      <use href="#botte" transform="translate(6 -4) rotate(-6)"/>
+      <use href="#genou" transform="translate(9.8 -12.2)"/>
+      <use href="#cuisse" transform="translate(-4.1 -13.9) rotate(55.1)"/>
+      <use href="#jambiere" transform="translate(-0.6 -9) rotate(124.2)"/>
+      <use href="#botte" transform="translate(-4 0)"/>
+      <use href="#genou" transform="translate(-0.6 -9)"/>
+      <use href="#tabard" transform="translate(0 -14.6) rotate(1.6)"/>
+      <use href="#torse" transform="translate(0 -14.6) rotate(4)"/>
+      <use href="#bras" transform="translate(10.7 -27.5) rotate(98.9)"/>
+      <use href="#epauliere" transform="translate(10.7 -27.5) rotate(4) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(9.6 -20.6) rotate(107.7)"/>
+      <use href="#bras" transform="translate(-9 -28.7) rotate(49.9)"/>
+      <use href="#epauliere" transform="translate(-9 -28.7) rotate(4) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -14.6) rotate(4)"/>
+      <use href="#epee" transform="translate(4 -15.6) rotate(-134) scale(1 -1)"/>
+      <use href="#tete" transform="translate(1.8 -31.9) rotate(2)"/>
+      <use href="#main" transform="translate(7.1 -12.4)"/>
+      <use href="#avant-bras" transform="translate(-4.5 -23.3) rotate(42.1)"/>
+      <use href="#main" transform="translate(4 -15.6)"/>
+    </g>
+    <!-- Marche 4 -->
+    <g transform="translate(336 86)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(0 -13) rotate(4)"/>
+      <use href="#cuisse" transform="translate(3.9 -11.7) rotate(17.7)"/>
+      <use href="#jambiere" transform="translate(9.6 -9.9) rotate(94.5)"/>
+      <use href="#botte" transform="translate(10 0) rotate(-12)"/>
+      <use href="#genou" transform="translate(9.6 -9.9)"/>
+      <use href="#cuisse" transform="translate(-4.1 -12.3) rotate(76.1)"/>
+      <use href="#jambiere" transform="translate(-2.6 -6.5) rotate(154.6)"/>
+      <use href="#botte" transform="translate(-9 0) rotate(14)"/>
+      <use href="#genou" transform="translate(-2.6 -6.5)"/>
+      <use href="#tabard" transform="translate(0 -13) rotate(1.6)"/>
+      <use href="#torse" transform="translate(0 -13) rotate(4)"/>
+      <use href="#bras" transform="translate(10.7 -25.9) rotate(99.2)"/>
+      <use href="#epauliere" transform="translate(10.7 -25.9) rotate(4) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(9.6 -19) rotate(108.7)"/>
+      <use href="#bras" transform="translate(-9 -27.1) rotate(47.6)"/>
+      <use href="#epauliere" transform="translate(-9 -27.1) rotate(4) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -13) rotate(4)"/>
+      <use href="#epee" transform="translate(4 -15) rotate(-138) scale(1 -1)"/>
+      <use href="#tete" transform="translate(1.8 -30.3) rotate(2)"/>
+      <use href="#main" transform="translate(7.3 -12.1)"/>
+      <use href="#avant-bras" transform="translate(-4.3 -21.9) rotate(39.6)"/>
+      <use href="#main" transform="translate(4 -15)"/>
+    </g>
+    <!-- Marche 5 -->
+    <g transform="translate(432 86)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(0 -14) rotate(10)"/>
+      <use href="#cuisse" transform="translate(3.9 -12.7) rotate(40)"/>
+      <use href="#jambiere" transform="translate(8.5 -8.9) rotate(125.8)"/>
+      <use href="#botte" transform="translate(5 0)"/>
+      <use href="#genou" transform="translate(8.5 -8.9)"/>
+      <use href="#cuisse" transform="translate(-4.1 -13.3) rotate(31.2)"/>
+      <use href="#jambiere" transform="translate(1.1 -10.2) rotate(155.2)"/>
+      <use href="#botte" transform="translate(-6 -4) rotate(24)"/>
+      <use href="#genou" transform="translate(1.1 -10.2)"/>
+      <use href="#tabard" transform="translate(0 -14) rotate(1.6)"/>
+      <use href="#torse" transform="translate(0 -14) rotate(4)"/>
+      <use href="#bras" transform="translate(10.7 -26.9) rotate(98.9)"/>
+      <use href="#epauliere" transform="translate(10.7 -26.9) rotate(4) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(9.6 -20) rotate(108)"/>
+      <use href="#bras" transform="translate(-9 -28.1) rotate(49)"/>
+      <use href="#epauliere" transform="translate(-9 -28.1) rotate(4) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -14) rotate(4)"/>
+      <use href="#epee" transform="translate(4 -15.4) rotate(-136) scale(1 -1)"/>
+      <use href="#tete" transform="translate(1.8 -31.3)"/>
+      <use href="#main" transform="translate(7.2 -12.3)"/>
+      <use href="#avant-bras" transform="translate(-4.4 -22.8) rotate(41.1)"/>
+      <use href="#main" transform="translate(4 -15.4)"/>
+    </g>
+    <!-- Marche 6 -->
+    <g transform="translate(528 86)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(0 -14.6) rotate(12)"/>
+      <use href="#cuisse" transform="translate(3.9 -13.3) rotate(80.2)"/>
+      <use href="#jambiere" transform="translate(4.9 -7.4) rotate(145.4)"/>
+      <use href="#botte" transform="translate(0 0)"/>
+      <use href="#genou" transform="translate(4.9 -7.4)"/>
+      <use href="#cuisse" transform="translate(-4.1 -13.9) rotate(-0.8)"/>
+      <use href="#jambiere" transform="translate(1.9 -14) rotate(93.4)"/>
+      <use href="#botte" transform="translate(2 -4) rotate(-6)"/>
+      <use href="#genou" transform="translate(1.9 -14)"/>
+      <use href="#tabard" transform="translate(0 -14.6) rotate(1.6)"/>
+      <use href="#torse" transform="translate(0 -14.6) rotate(4)"/>
+      <use href="#bras" transform="translate(10.7 -27.5) rotate(98.9)"/>
+      <use href="#epauliere" transform="translate(10.7 -27.5) rotate(4) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(9.6 -20.6) rotate(107.7)"/>
+      <use href="#bras" transform="translate(-9 -28.7) rotate(49.9)"/>
+      <use href="#epauliere" transform="translate(-9 -28.7) rotate(4) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -14.6) rotate(4)"/>
+      <use href="#epee" transform="translate(4 -15.6) rotate(-134) scale(1 -1)"/>
+      <use href="#tete" transform="translate(1.8 -31.9) rotate(2)"/>
+      <use href="#main" transform="translate(7.1 -12.4)"/>
+      <use href="#avant-bras" transform="translate(-4.5 -23.3) rotate(42.1)"/>
+      <use href="#main" transform="translate(4 -15.6)"/>
+    </g>
+
+    <!-- ===== Ligne 2 : attaque, grand coup de taille ===== -->
+    <!-- Attaque 1 : repos, campé -->
+    <g transform="translate(48 182)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(0 -14) rotate(-2)"/>
+      <use href="#cuisse" transform="translate(4 -13.1) rotate(32.7)"/>
+      <use href="#jambiere" transform="translate(9.1 -9.9) rotate(100.4)"/>
+      <use href="#botte" transform="translate(8 0)"/>
+      <use href="#genou" transform="translate(9.1 -9.9)"/>
+      <use href="#cuisse" transform="translate(-4 -12.9) rotate(87.8)"/>
+      <use href="#jambiere" transform="translate(-3.7 -6.9) rotate(151.5)"/>
+      <use href="#botte" transform="translate(-9 0)"/>
+      <use href="#genou" transform="translate(-3.7 -6.9)"/>
+      <use href="#tabard" transform="translate(0 -14) rotate(-0.8)"/>
+      <use href="#torse" transform="translate(0 -14) rotate(-2)"/>
+      <use href="#bras" transform="translate(9.3 -27.9) rotate(82.4)"/>
+      <use href="#epauliere" transform="translate(9.3 -27.9) rotate(-2) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(10.3 -21) rotate(92)"/>
+      <use href="#bras" transform="translate(-10.5 -27) rotate(44.2)"/>
+      <use href="#epauliere" transform="translate(-10.5 -27) rotate(-2) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -14) rotate(-2)"/>
+      <use href="#epee" transform="translate(3 -16) rotate(-136) scale(1 -1)"/>
+      <use href="#tete" transform="translate(0 -31.4) rotate(-1)"/>
+      <use href="#main" transform="translate(10 -14)"/>
+      <use href="#avant-bras" transform="translate(-5.4 -22.2) rotate(36.1)"/>
+      <use href="#main" transform="translate(3 -16)"/>
+    </g>
+    <!-- Attaque 2 : recul, l’épée part en arrière -->
+    <g transform="translate(144 182)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(-3 -12) rotate(-10)"/>
+      <use href="#cuisse" transform="translate(1.1 -11.7) rotate(17.7)"/>
+      <use href="#jambiere" transform="translate(6.8 -9.9) rotate(78.7)"/>
+      <use href="#botte" transform="translate(8 0)"/>
+      <use href="#genou" transform="translate(6.8 -9.9)"/>
+      <use href="#cuisse" transform="translate(-6.8 -10.3) rotate(73.2)"/>
+      <use href="#jambiere" transform="translate(-5 -4.6) rotate(174.5)"/>
+      <use href="#botte" transform="translate(-11 0)"/>
+      <use href="#genou" transform="translate(-5 -4.6)"/>
+      <use href="#tabard" transform="translate(-3 -12) rotate(-4)"/>
+      <use href="#torse" transform="translate(-3 -12) rotate(-10)"/>
+      <use href="#bras" transform="translate(4.3 -27.1) rotate(91.4)"/>
+      <use href="#epauliere" transform="translate(4.3 -27.1) rotate(-10) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(4.1 -20.1) rotate(-176.7)"/>
+      <use href="#bras" transform="translate(-15.2 -23.5) rotate(63.7)"/>
+      <use href="#epauliere" transform="translate(-15.2 -23.5) rotate(-10) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-3 -12) rotate(-10)"/>
+      <use href="#epee" transform="translate(-7 -22) rotate(-160) scale(1 -1)"/>
+      <use href="#tete" transform="translate(-5.4 -29.2) rotate(1)"/>
+      <use href="#main" transform="translate(-2.9 -20.5)"/>
+      <use href="#avant-bras" transform="translate(-12.1 -17.2) rotate(-43.5)"/>
+      <use href="#main" transform="translate(-7 -22)"/>
+    </g>
+    <!-- Attaque 3 : élan au-dessus de l’épaule -->
+    <g transform="translate(240 182)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(-1 -14) rotate(-8)"/>
+      <use href="#cuisse" transform="translate(3.1 -13.6) rotate(-2.3)"/>
+      <use href="#jambiere" transform="translate(9.1 -13.8) rotate(81)"/>
+      <use href="#botte" transform="translate(11 -4) rotate(-14)"/>
+      <use href="#genou" transform="translate(9.1 -13.8)"/>
+      <use href="#cuisse" transform="translate(-4.8 -12.5) rotate(87.2)"/>
+      <use href="#jambiere" transform="translate(-4.5 -6.5) rotate(155.8)"/>
+      <use href="#botte" transform="translate(-10 0)"/>
+      <use href="#genou" transform="translate(-4.5 -6.5)"/>
+      <use href="#tabard" transform="translate(-1 -14) rotate(-3.2)"/>
+      <use href="#torse" transform="translate(-1 -14) rotate(-8)"/>
+      <use href="#bras" transform="translate(6.8 -28.8) rotate(-171.3)"/>
+      <use href="#epauliere" transform="translate(6.8 -28.8) rotate(-8) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(-0.1 -29.9) rotate(-162.1)"/>
+      <use href="#bras" transform="translate(-12.8 -25.9) rotate(-30.6)"/>
+      <use href="#epauliere" transform="translate(-12.8 -25.9) rotate(-8) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-1 -14) rotate(-8)"/>
+      <use href="#epee" transform="translate(-11 -35) rotate(-142) scale(1 -1)"/>
+      <use href="#tete" transform="translate(-2.8 -31.3)"/>
+      <use href="#main" transform="translate(-7.5 -32.3)"/>
+      <use href="#avant-bras" transform="translate(-6.7 -29.4) rotate(-127.5)"/>
+      <use href="#main" transform="translate(-11 -35)"/>
+    </g>
+    <!-- Attaque 4 : le coup porte -->
+    <g transform="translate(336 182)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-envol" transform="translate(1 -11) rotate(2)"/>
+      <use href="#cuisse" transform="translate(4.6 -8.9) rotate(-8.4)"/>
+      <use href="#jambiere" transform="translate(10.5 -9.8) rotate(75.6)"/>
+      <use href="#botte" transform="translate(12 0)"/>
+      <use href="#genou" transform="translate(10.5 -9.8)"/>
+      <use href="#cuisse" transform="translate(-3.1 -11.1) rotate(114)"/>
+      <use href="#jambiere" transform="translate(-5.6 -5.7) rotate(163.4)"/>
+      <use href="#botte" transform="translate(-12 0) rotate(10)"/>
+      <use href="#genou" transform="translate(-5.6 -5.7)"/>
+      <use href="#tabard" transform="translate(1 -11) rotate(6.4)"/>
+      <use href="#torse" transform="translate(1 -11) rotate(16)"/>
+      <polygon points="-15.2,-45.2 -7.8,-47 0.2,-47.9 8.3,-47.9 16.2,-46.9 23.7,-45.1 30.4,-42.4 36,-39 40.4,-35 43.4,-30.6 44.9,-26 44.7,-21.2 43,-16.6 26.6,-19.7 29,-22.3 30.6,-25.3 31,-28.5 30.2,-31.9 28.2,-35.3 24.8,-38.5 20.2,-41.4 14.5,-43.7 7.8,-45.4 0.5,-46.2 -7.3,-46.2 -15.2,-45.2" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="18,-46.6 22.7,-45.4 27.1,-43.8 31.2,-42 34.8,-39.9 37.9,-37.5 40.5,-34.9 42.6,-32.1 44,-29.3 44.8,-26.3 45,-23.3 44.5,-20.3 43.4,-17.4 35.5,-18.7 37.1,-21 38.2,-23.4 38.7,-26 38.7,-28.6 38.1,-31.2 36.9,-33.8 35.1,-36.4 32.7,-38.8 29.8,-41.1 26.4,-43.2 22.4,-45 18,-46.6" fill="#f6f1e4" opacity="0.95"/>
+      <use href="#bras" transform="translate(14.2 -21.4) rotate(-110)"/>
+      <use href="#epauliere" transform="translate(14.2 -21.4) rotate(16) scale(.9)"/>
+      <use href="#bras" transform="translate(-4.9 -26.6) rotate(23.3)"/>
+      <use href="#epauliere" transform="translate(-4.9 -26.6) rotate(16) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(1 -11) rotate(16)"/>
+      <use href="#tete" transform="translate(6.4 -27.6) rotate(2)"/>
+      <use href="#epee" transform="translate(12 -21) rotate(16)"/>
+      <use href="#avant-bras" transform="translate(11.8 -28) rotate(124.9)"/>
+      <use href="#main" transform="translate(7.8 -22.2)"/>
+      <use href="#avant-bras" transform="translate(1.5 -23.9) rotate(15.3)"/>
+      <use href="#main" transform="translate(12 -21)"/>
+    </g>
+    <!-- Attaque 5 : suite du geste -->
+    <g transform="translate(432 182)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(1 -11) rotate(14)"/>
+      <use href="#cuisse" transform="translate(4.6 -9.1) rotate(-8.8)"/>
+      <use href="#jambiere" transform="translate(10.6 -10) rotate(85.9)"/>
+      <use href="#botte" transform="translate(11 0)"/>
+      <use href="#genou" transform="translate(10.6 -10)"/>
+      <use href="#cuisse" transform="translate(-3.1 -11) rotate(115)"/>
+      <use href="#jambiere" transform="translate(-5.7 -5.6) rotate(164.5)"/>
+      <use href="#botte" transform="translate(-12 0) rotate(8)"/>
+      <use href="#genou" transform="translate(-5.7 -5.6)"/>
+      <use href="#tabard" transform="translate(1 -11) rotate(5.6)"/>
+      <use href="#torse" transform="translate(1 -11) rotate(14)"/>
+      <polygon points="14.6,-45.2 20,-44.1 25,-42.6 29.7,-40.7 33.8,-38.5 37.4,-35.9 40.4,-33.1 42.6,-30 44.2,-26.9 44.9,-23.6 44.9,-20.3 44.1,-17 42.5,-13.8 36.4,-15.1 38.2,-17.7 39.4,-20.5 40,-23.4 39.9,-26.3 39,-29.3 37.5,-32.2 35.2,-35 32.2,-37.6 28.6,-40 24.5,-42.1 19.8,-43.8 14.6,-45.2" fill="#9cc0f2" opacity="0.75"/>
+      <use href="#bras" transform="translate(13.8 -21.8) rotate(114.7)"/>
+      <use href="#epauliere" transform="translate(13.8 -21.8) rotate(14) scale(.9)"/>
+      <use href="#bras" transform="translate(-5.5 -26.4) rotate(49.8)"/>
+      <use href="#epauliere" transform="translate(-5.5 -26.4) rotate(14) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(1 -11) rotate(14)"/>
+      <use href="#tete" transform="translate(5.8 -27.7) rotate(3)"/>
+      <use href="#epee" transform="translate(8 -13) rotate(22)"/>
+      <use href="#avant-bras" transform="translate(10.9 -15.5) rotate(173.3)"/>
+      <use href="#main" transform="translate(3.9 -14.6)"/>
+      <use href="#avant-bras" transform="translate(-0.9 -21.1) rotate(42.1)"/>
+      <use href="#main" transform="translate(8 -13)"/>
+    </g>
+    <!-- Attaque 6 : retour à la garde -->
+    <g transform="translate(528 182)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(0 -13.4) rotate(6)"/>
+      <use href="#cuisse" transform="translate(3.9 -12.2) rotate(23.3)"/>
+      <use href="#jambiere" transform="translate(9.5 -9.8) rotate(104)"/>
+      <use href="#botte" transform="translate(8 0)"/>
+      <use href="#genou" transform="translate(9.5 -9.8)"/>
+      <use href="#cuisse" transform="translate(-4 -12.6) rotate(95.4)"/>
+      <use href="#jambiere" transform="translate(-4.6 -6.6) rotate(153.9)"/>
+      <use href="#botte" transform="translate(-10 0)"/>
+      <use href="#genou" transform="translate(-4.6 -6.6)"/>
+      <use href="#tabard" transform="translate(0 -13.4) rotate(1.2)"/>
+      <use href="#torse" transform="translate(0 -13.4) rotate(3)"/>
+      <use href="#bras" transform="translate(10.5 -26.5) rotate(57.1)"/>
+      <use href="#epauliere" transform="translate(10.5 -26.5) rotate(3) scale(.9)"/>
+      <use href="#bras" transform="translate(-9.3 -27.3) rotate(26.2)"/>
+      <use href="#epauliere" transform="translate(-9.3 -27.3) rotate(3) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -13.4) rotate(3)"/>
+      <use href="#tete" transform="translate(1.5 -30.7) rotate(1.5)"/>
+      <use href="#epee" transform="translate(12 -19) rotate(-62)"/>
+      <use href="#avant-bras" transform="translate(14.3 -20.6) rotate(128.6)"/>
+      <use href="#main" transform="translate(9.9 -15.1)"/>
+      <use href="#avant-bras" transform="translate(-3 -24.2) rotate(19.2)"/>
+      <use href="#main" transform="translate(12 -19)"/>
+    </g>
+
+    <!-- ===== Ligne 3 : mort, l’épée reste plantée ===== -->
+    <!-- Mort 1 : coup reçu -->
+    <g transform="translate(48 278)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(-3 -13) rotate(-16)"/>
+      <use href="#cuisse" transform="translate(1.1 -13.1) rotate(12.5)"/>
+      <use href="#jambiere" transform="translate(7 -11.8) rotate(90.8)"/>
+      <use href="#botte" transform="translate(8 -2) rotate(-16)"/>
+      <use href="#genou" transform="translate(7 -11.8)"/>
+      <use href="#cuisse" transform="translate(-6.6 -10.9) rotate(57.1)"/>
+      <use href="#jambiere" transform="translate(-3.3 -5.9) rotate(161.5)"/>
+      <use href="#botte" transform="translate(-9 0)"/>
+      <use href="#genou" transform="translate(-3.3 -5.9)"/>
+      <use href="#tabard" transform="translate(-3 -13) rotate(-6.4)"/>
+      <use href="#torse" transform="translate(-3 -13) rotate(-16)"/>
+      <use href="#bras" transform="translate(2.7 -28.8) rotate(66.6)"/>
+      <use href="#epauliere" transform="translate(2.7 -28.8) rotate(-16) scale(.9)"/>
+      <use href="#bras" transform="translate(-16.3 -23.1) rotate(15.8)"/>
+      <use href="#epauliere" transform="translate(-16.3 -23.1) rotate(-16) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-3 -13) rotate(-16)"/>
+      <use href="#tete-ko" transform="translate(-7.2 -29.9) rotate(-14)"/>
+      <use href="#epee" transform="translate(5 -19) rotate(-30)"/>
+      <use href="#avant-bras" transform="translate(5.5 -22.4) rotate(127.5)"/>
+      <use href="#main" transform="translate(1.2 -16.8)"/>
+      <use href="#avant-bras" transform="translate(-9.6 -21.2) rotate(8.7)"/>
+      <use href="#main" transform="translate(5 -19)"/>
+      <use href="#eclat" transform="translate(13 -33)"/>
+    </g>
+    <!-- Mort 2 : genou à terre, appuyé sur l’épée -->
+    <g transform="translate(144 278)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(1 -8) rotate(10)"/>
+      <use href="#cuisse" transform="translate(4.8 -6.3) rotate(-32.9)"/>
+      <use href="#jambiere" transform="translate(9.8 -9.6) rotate(68.5)"/>
+      <use href="#botte" transform="translate(12 0)"/>
+      <use href="#genou" transform="translate(9.8 -9.6)"/>
+      <use href="#cuisse" transform="translate(-3.1 -7.7) rotate(59.5)"/>
+      <use href="#jambiere" transform="translate(-0.1 -2.5) rotate(-171.1)"/>
+      <use href="#botte" transform="translate(-8 0) rotate(30)"/>
+      <use href="#genou" transform="translate(-0.1 -2.5)"/>
+      <use href="#tabard" transform="translate(1 -8) rotate(4)"/>
+      <use href="#torse" transform="translate(1 -8) rotate(10)"/>
+      <use href="#epee-plantee" transform="translate(22 -24) rotate(93)"/>
+      <use href="#bras" transform="translate(13 -19.7) rotate(-17.5)"/>
+      <use href="#epauliere" transform="translate(13 -19.7) rotate(10) scale(.9)"/>
+      <use href="#bras" transform="translate(-6.5 -22.9) rotate(2.7)"/>
+      <use href="#epauliere" transform="translate(-6.5 -22.9) rotate(10) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(1 -8) rotate(10)"/>
+      <use href="#tete-ko" transform="translate(4.6 -25) rotate(9)"/>
+      <use href="#avant-bras" transform="translate(19.7 -21.8) rotate(-70.7)"/>
+      <use href="#main" transform="translate(22 -28.4)"/>
+      <use href="#avant-bras" transform="translate(0.5 -22.6) rotate(-3.7)"/>
+      <use href="#main" transform="translate(22 -24)"/>
+    </g>
+    <!-- Mort 3 : il s’affaisse -->
+    <g transform="translate(240 278)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(-3 -7) rotate(30)"/>
+      <use href="#cuisse" transform="translate(0 -4.1) rotate(-53)"/>
+      <use href="#jambiere" transform="translate(3.6 -8.9) rotate(55.2)"/>
+      <use href="#botte" transform="translate(7 0)"/>
+      <use href="#genou" transform="translate(3.6 -8.9)"/>
+      <use href="#cuisse" transform="translate(-7 -8.1) rotate(65.1)"/>
+      <use href="#jambiere" transform="translate(-4.4 -2.7) rotate(-176.4)"/>
+      <use href="#botte" transform="translate(-13 0) rotate(40)"/>
+      <use href="#genou" transform="translate(-4.4 -2.7)"/>
+      <use href="#tabard" transform="translate(-3 -7) rotate(12)"/>
+      <use href="#torse" transform="translate(-3 -7) rotate(30)"/>
+      <use href="#epee-plantee" transform="translate(22 -24) rotate(93)"/>
+      <use href="#bras" transform="translate(12.3 -13.9) rotate(-7.7)"/>
+      <use href="#epauliere" transform="translate(12.3 -13.9) rotate(30) scale(.9)"/>
+      <use href="#bras" transform="translate(-5 -23.6) rotate(18.8)"/>
+      <use href="#epauliere" transform="translate(-5 -23.6) rotate(30) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-3 -7) rotate(30)"/>
+      <use href="#tete-ko" transform="translate(6.2 -21.8) rotate(31)"/>
+      <use href="#avant-bras" transform="translate(19.2 -14.8) rotate(-70.2)"/>
+      <use href="#main" transform="translate(21.6 -21.4)"/>
+      <use href="#avant-bras" transform="translate(1.7 -21.3) rotate(12.3)"/>
+      <use href="#main" transform="translate(21.6 -17)"/>
+    </g>
+    <!-- Mort 4 : chute en avant -->
+    <g transform="translate(336 278)">
+      <ellipse cx="1.5" cy="0.5" rx="22" ry="4.6" fill="#000000" opacity="0.25"/>
+      <use href="#epee-plantee" transform="translate(22 -24) rotate(93)"/>
+      <use href="#cape-envol" transform="translate(-14 -9) rotate(38)"/>
+      <use href="#cuisse" transform="translate(-12.7 -5.1) rotate(81.4)"/>
+      <use href="#jambiere" transform="translate(-11.8 0.9) rotate(-134)"/>
+      <use href="#botte" transform="translate(-18 0) rotate(30)"/>
+      <use href="#genou" transform="translate(-11.8 0.9)"/>
+      <use href="#cuisse" transform="translate(-17 -11.9) rotate(84.6)"/>
+      <use href="#jambiere" transform="translate(-16.4 -5.9) rotate(157.3)"/>
+      <use href="#botte" transform="translate(-25 -1) rotate(50)"/>
+      <use href="#genou" transform="translate(-16.4 -5.9)"/>
+      <use href="#tabard" transform="translate(-14 -9) rotate(23.2)"/>
+      <use href="#torse" transform="translate(-14 -9) rotate(58)"/>
+      <use href="#bras" transform="translate(2.7 -7.9) rotate(4.4)"/>
+      <use href="#epauliere" transform="translate(2.7 -7.9) rotate(58) scale(.9)"/>
+      <use href="#bras" transform="translate(-7.9 -24.6) rotate(50.8)"/>
+      <use href="#epauliere" transform="translate(-7.9 -24.6) rotate(58) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-14 -9) rotate(58)"/>
+      <use href="#tete-ko" transform="translate(1.1 -17.7) rotate(35)"/>
+      <use href="#avant-bras" transform="translate(9.7 -7.4) rotate(-5)"/>
+      <use href="#main" transform="translate(17 -8)"/>
+      <use href="#avant-bras" transform="translate(-3.5 -19.2) rotate(44.4)"/>
+      <use href="#main" transform="translate(12 -4)"/>
+    </g>
+    <!-- Mort 5 : le corps touche le sol, poussière -->
+    <g transform="translate(432 278)">
+      <ellipse cx="-2" cy="0.5" rx="29" ry="4.6" fill="#000000" opacity="0.25"/>
+      <use href="#epee-plantee" transform="translate(22 -24) rotate(93)"/>
+      <use href="#cuisse" transform="translate(-18.6 -7.5) rotate(170)"/>
+      <use href="#jambiere" transform="translate(-24.5 -6.5) rotate(166)"/>
+      <use href="#botte" transform="translate(-34.4 -5.3) rotate(86)"/>
+      <use href="#cuisse" transform="translate(-19.4 -13.4) rotate(176)"/>
+      <use href="#jambiere" transform="translate(-25.4 -13) rotate(178)"/>
+      <use href="#botte" transform="translate(-35.5 -13.2) rotate(90)"/>
+      <use href="#genou" transform="translate(-25.4 -13)"/>
+      <use href="#torse" transform="translate(-18 -10.6) rotate(82)"/>
+      <use href="#bras" transform="translate(-4.2 -5.5) rotate(32)"/>
+      <use href="#avant-bras" transform="translate(1.8 -1.9) rotate(-2)"/>
+      <use href="#main" transform="translate(10.4 -2.5)"/>
+      <use href="#fourrure" transform="translate(-18 -10.6) rotate(82)"/>
+      <use href="#tete-ko" transform="translate(-1 -11.6) rotate(74)"/>
+      <use href="#cape-vent" transform="translate(-18 -10.6) rotate(82)"/>
+      <use href="#epauliere" transform="translate(-6 -18.4) rotate(82)"/>
+      <use href="#poussiere" transform="translate(-34 0)"/>
+      <use href="#poussiere" transform="translate(4 2)"/>
+      <use href="#poussiere" transform="translate(22 1)"/>
+      <use href="#poussiere" transform="translate(-20 2)"/>
+    </g>
+    <!-- Mort 6 : immobile sous sa cape -->
+    <g transform="translate(528 278)">
+      <ellipse cx="-2" cy="0.5" rx="29" ry="4.6" fill="#000000" opacity="0.25"/>
+      <use href="#epee-plantee" transform="translate(22 -24) rotate(93)"/>
+      <use href="#cuisse" transform="translate(-18.8 -6) rotate(175)"/>
+      <use href="#jambiere" transform="translate(-24.8 -5.4) rotate(171)"/>
+      <use href="#botte" transform="translate(-34.8 -5.1) rotate(91)"/>
+      <use href="#cuisse" transform="translate(-19.2 -11.9) rotate(181)"/>
+      <use href="#jambiere" transform="translate(-25.2 -12) rotate(183)"/>
+      <use href="#botte" transform="translate(-35.2 -13.1) rotate(95)"/>
+      <use href="#genou" transform="translate(-25.2 -12)"/>
+      <use href="#torse" transform="translate(-18 -9) rotate(87)"/>
+      <use href="#bras" transform="translate(-4.7 -2.7) rotate(37)"/>
+      <use href="#avant-bras" transform="translate(1 1.4) rotate(3)"/>
+      <use href="#main" transform="translate(9.6 1.6)"/>
+      <use href="#fourrure" transform="translate(-18 -9) rotate(87)"/>
+      <use href="#tete-ko" transform="translate(-1 -8.5) rotate(79)"/>
+      <use href="#cape-repos" transform="translate(-18 -9) rotate(93)"/>
+      <use href="#epauliere" transform="translate(-5.3 -15.7) rotate(87)"/>
+    </g>
+
+    <!-- ===== Ligne 4 : compétence, bond et coup vertical ===== -->
+    <!-- Compétence 1 : accroupi -->
+    <g transform="translate(48 374)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(-3 -8) rotate(16)"/>
+      <use href="#cuisse" transform="translate(0.6 -5.9) rotate(-35.6)"/>
+      <use href="#jambiere" transform="translate(5.4 -9.4) rotate(64.8)"/>
+      <use href="#botte" transform="translate(8 0)"/>
+      <use href="#genou" transform="translate(5.4 -9.4)"/>
+      <use href="#cuisse" transform="translate(-7.1 -8.1) rotate(59.7)"/>
+      <use href="#jambiere" transform="translate(-4.1 -3) rotate(-170)"/>
+      <use href="#botte" transform="translate(-10 0)"/>
+      <use href="#genou" transform="translate(-4.1 -3)"/>
+      <use href="#tabard" transform="translate(-3 -8) rotate(6.4)"/>
+      <use href="#torse" transform="translate(-3 -8) rotate(16)"/>
+      <use href="#bras" transform="translate(10.2 -18.4) rotate(191.9)"/>
+      <use href="#epauliere" transform="translate(10.2 -18.4) rotate(16) scale(.9)"/>
+      <use href="#bras" transform="translate(-8.9 -23.6) rotate(112.9)"/>
+      <use href="#epauliere" transform="translate(-8.9 -23.6) rotate(16) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-3 -8) rotate(16)"/>
+      <use href="#tete" transform="translate(2.4 -24.6) rotate(-2)"/>
+      <use href="#epee" transform="translate(-5 -15) rotate(-168) scale(1 -1)"/>
+      <use href="#avant-bras" transform="translate(3.3 -19.8) rotate(125)"/>
+      <use href="#main" transform="translate(-0.7 -14.1)"/>
+      <use href="#avant-bras" transform="translate(-11.6 -17.2) rotate(18.2)"/>
+      <use href="#main" transform="translate(-5 -15)"/>
+    </g>
+    <!-- Compétence 2 : il jaillit -->
+    <g transform="translate(144 374)">
+      <ellipse cx="1.5" cy="0.5" rx="15" ry="3.1" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(0 -20) rotate(-2)"/>
+      <use href="#cuisse" transform="translate(3.9 -18.6) rotate(23.3)"/>
+      <use href="#jambiere" transform="translate(9.4 -16.2) rotate(132)"/>
+      <use href="#botte" transform="translate(4 -8) rotate(20)"/>
+      <use href="#genou" transform="translate(9.4 -16.2)"/>
+      <use href="#cuisse" transform="translate(-4.1 -19.4) rotate(86)"/>
+      <use href="#jambiere" transform="translate(-3.7 -13.4) rotate(119.9)"/>
+      <use href="#botte" transform="translate(-9 -5) rotate(36)"/>
+      <use href="#genou" transform="translate(-3.7 -13.4)"/>
+      <use href="#tabard" transform="translate(0 -20) rotate(2.4)"/>
+      <use href="#torse" transform="translate(0 -20) rotate(6)"/>
+      <use href="#bras" transform="translate(11.2 -32.5) rotate(-170.9)"/>
+      <use href="#epauliere" transform="translate(11.2 -32.5) rotate(6) scale(.85)"/>
+      <use href="#avant-bras" transform="translate(4.3 -33.6) rotate(-163.1)"/>
+      <use href="#bras" transform="translate(-8.5 -34.4) rotate(-32.3)"/>
+      <use href="#epauliere" transform="translate(-8.5 -34.4) rotate(6) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(0 -20) rotate(6)"/>
+      <use href="#epee" transform="translate(-9 -41) rotate(-116) scale(1 -1)"/>
+      <use href="#tete" transform="translate(2.4 -37.2) rotate(1)"/>
+      <use href="#main" transform="translate(-7.1 -37)"/>
+      <use href="#avant-bras" transform="translate(-2.6 -38.1) rotate(-155.6)"/>
+      <use href="#main" transform="translate(-9 -41)"/>
+      <use href="#poussiere" transform="translate(-14 1)"/>
+      <use href="#poussiere" transform="translate(12 1)"/>
+    </g>
+    <!-- Compétence 3 : au plus haut, lame à la verticale -->
+    <g transform="translate(240 374)">
+      <ellipse cx="1.5" cy="0.5" rx="10" ry="2.1" fill="#000000" opacity="0.25"/>
+      <use href="#cape-envol" transform="translate(-3 -24) rotate(-10)"/>
+      <use href="#cuisse" transform="translate(1.1 -23.3) rotate(-16.4)"/>
+      <use href="#jambiere" transform="translate(6.8 -25) rotate(92.2)"/>
+      <use href="#botte" transform="translate(7 -15) rotate(-6)"/>
+      <use href="#genou" transform="translate(6.8 -25)"/>
+      <use href="#cuisse" transform="translate(-6.9 -22.7) rotate(44.1)"/>
+      <use href="#jambiere" transform="translate(-2.6 -18.5) rotate(165.7)"/>
+      <use href="#botte" transform="translate(-11 -14) rotate(40)"/>
+      <use href="#genou" transform="translate(-2.6 -18.5)"/>
+      <use href="#tabard" transform="translate(-3 -24) rotate(-1.6)"/>
+      <use href="#torse" transform="translate(-3 -24) rotate(-4)"/>
+      <use href="#bras" transform="translate(5.8 -38.3) rotate(-3.9)"/>
+      <use href="#epauliere" transform="translate(5.8 -38.3) rotate(-4) scale(.9)"/>
+      <use href="#bras" transform="translate(-13.9 -36.7) rotate(-23.4)"/>
+      <use href="#epauliere" transform="translate(-13.9 -36.7) rotate(-4) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-3 -24) rotate(-4)"/>
+      <use href="#tete" transform="translate(-3.6 -41.4) rotate(2)"/>
+      <use href="#epee" transform="translate(9 -49) rotate(-90)"/>
+      <use href="#avant-bras" transform="translate(12.8 -38.7) rotate(-123)"/>
+      <use href="#main" transform="translate(9 -44.6)"/>
+      <use href="#avant-bras" transform="translate(-7.5 -39.5) rotate(-30.1)"/>
+      <use href="#main" transform="translate(9 -49)"/>
+    </g>
+    <!-- Compétence 4 : la lame se plante, lumière -->
+    <g transform="translate(336 374)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#gerbe" transform="translate(21 -1) scale(1.35)"/>
+      <use href="#cape-envol" transform="translate(-6 -9) rotate(8)"/>
+      <use href="#cuisse" transform="translate(-2.6 -6.7) rotate(-24)"/>
+      <use href="#jambiere" transform="translate(2.9 -9.1) rotate(58.9)"/>
+      <use href="#botte" transform="translate(6 0)"/>
+      <use href="#genou" transform="translate(2.9 -9.1)"/>
+      <use href="#cuisse" transform="translate(-10.1 -9.4) rotate(68.5)"/>
+      <use href="#jambiere" transform="translate(-7.9 -3.8) rotate(180)"/>
+      <use href="#botte" transform="translate(-15 0) rotate(16)"/>
+      <use href="#genou" transform="translate(-7.9 -3.8)"/>
+      <use href="#tabard" transform="translate(-6 -9) rotate(8)"/>
+      <use href="#torse" transform="translate(-6 -9) rotate(20)"/>
+      <polygon points="-3.2,-55.5 0.9,-56 5,-55.8 9,-55.1 12.9,-53.7 16.6,-51.7 20.1,-49.2 23.2,-46.1 25.9,-42.6 28.1,-38.7 29.9,-34.6 31.1,-30.1 31.8,-25.6 19.9,-24.1 20.4,-27.1 20.6,-30.4 20.3,-33.7 19.5,-37.1 18.2,-40.5 16.4,-43.7 14.2,-46.7 11.5,-49.4 8.3,-51.8 4.8,-53.6 0.9,-54.8 -3.2,-55.5" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="17,-51.4 19,-50 20.9,-48.4 22.7,-46.7 24.3,-44.8 25.8,-42.7 27.2,-40.5 28.4,-38.2 29.4,-35.8 30.3,-33.3 31,-30.8 31.5,-28.2 31.8,-25.6 26.5,-24.9 26.6,-27.2 26.6,-29.5 26.5,-31.8 26.1,-34.2 25.6,-36.5 24.9,-38.9 24,-41.1 23,-43.4 21.7,-45.6 20.3,-47.6 18.7,-49.6 17,-51.4" fill="#f6f1e4" opacity="0.95"/>
+      <use href="#epee-plantee" transform="translate(18 -23) rotate(86)"/>
+      <use href="#bras" transform="translate(7.9 -18.4) rotate(-26.8)"/>
+      <use href="#epauliere" transform="translate(7.9 -18.4) rotate(20) scale(.9)"/>
+      <use href="#bras" transform="translate(-10.8 -25) rotate(8.8)"/>
+      <use href="#epauliere" transform="translate(-10.8 -25) rotate(20) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-6 -9) rotate(20)"/>
+      <use href="#tete" transform="translate(0.5 -25.1) rotate(2)"/>
+      <use href="#avant-bras" transform="translate(14.1 -21.6) rotate(-56.2)"/>
+      <use href="#main" transform="translate(18 -27.4)"/>
+      <use href="#avant-bras" transform="translate(-3.9 -23.9) rotate(2.4)"/>
+      <use href="#main" transform="translate(18 -23)"/>
+      <use href="#fissures" transform="translate(20 1)"/>
+      <use href="#eclat" transform="translate(20 -2) scale(.7)"/>
+    </g>
+    <!-- Compétence 5 : il s’appuie sur la lame -->
+    <g transform="translate(432 374)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-vent" transform="translate(-5 -10) rotate(14)"/>
+      <use href="#cuisse" transform="translate(-1.4 -8.1) rotate(-16.6)"/>
+      <use href="#jambiere" transform="translate(4.4 -9.8) rotate(74.4)"/>
+      <use href="#botte" transform="translate(6 0)"/>
+      <use href="#genou" transform="translate(4.4 -9.8)"/>
+      <use href="#cuisse" transform="translate(-9.1 -10) rotate(72.5)"/>
+      <use href="#jambiere" transform="translate(-7.3 -4.3) rotate(176.8)"/>
+      <use href="#botte" transform="translate(-14 0) rotate(10)"/>
+      <use href="#genou" transform="translate(-7.3 -4.3)"/>
+      <use href="#tabard" transform="translate(-5 -10) rotate(5.6)"/>
+      <use href="#torse" transform="translate(-5 -10) rotate(14)"/>
+      <use href="#epee-plantee" transform="translate(18 -24) rotate(88)"/>
+      <use href="#bras" transform="translate(7.8 -20.8) rotate(-11.8)"/>
+      <use href="#epauliere" transform="translate(7.8 -20.8) rotate(14) scale(.9)"/>
+      <use href="#bras" transform="translate(-11.5 -25.4) rotate(7.6)"/>
+      <use href="#epauliere" transform="translate(-11.5 -25.4) rotate(14) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-5 -10) rotate(14)"/>
+      <use href="#tete" transform="translate(-0.2 -26.7) rotate(3)"/>
+      <use href="#avant-bras" transform="translate(14.7 -22.3) rotate(-61.4)"/>
+      <use href="#main" transform="translate(18 -28.4)"/>
+      <use href="#avant-bras" transform="translate(-4.5 -24.5) rotate(1.3)"/>
+      <use href="#main" transform="translate(18 -24)"/>
+      <use href="#fissures" transform="translate(20 1)"/>
+      <use href="#poussiere" transform="translate(11 1)"/>
+      <use href="#poussiere" transform="translate(27 1)"/>
+      <use href="#poussiere" transform="translate(31 -6) scale(.7)"/>
+    </g>
+    <!-- Compétence 6 : il se relève -->
+    <g transform="translate(528 374)">
+      <ellipse cx="1.5" cy="0.5" rx="17" ry="3.6" fill="#000000" opacity="0.25"/>
+      <use href="#cape-repos" transform="translate(-2 -13) rotate(3)"/>
+      <use href="#cuisse" transform="translate(1.9 -11.8) rotate(17.5)"/>
+      <use href="#jambiere" transform="translate(7.7 -10) rotate(86.8)"/>
+      <use href="#botte" transform="translate(8 0)"/>
+      <use href="#genou" transform="translate(7.7 -10)"/>
+      <use href="#cuisse" transform="translate(-6 -12.2) rotate(75.1)"/>
+      <use href="#jambiere" transform="translate(-4.5 -6.4) rotate(156.3)"/>
+      <use href="#botte" transform="translate(-10 0)"/>
+      <use href="#genou" transform="translate(-4.5 -6.4)"/>
+      <use href="#tabard" transform="translate(-2 -13) rotate(1.2)"/>
+      <use href="#torse" transform="translate(-2 -13) rotate(3)"/>
+      <use href="#bras" transform="translate(8.5 -26.1) rotate(50.4)"/>
+      <use href="#epauliere" transform="translate(8.5 -26.1) rotate(3) scale(.9)"/>
+      <use href="#bras" transform="translate(-11.3 -26.9) rotate(21.1)"/>
+      <use href="#epauliere" transform="translate(-11.3 -26.9) rotate(3) scale(1.08)"/>
+      <use href="#fourrure" transform="translate(-2 -13) rotate(3)"/>
+      <use href="#tete" transform="translate(-0.5 -30.3) rotate(1.5)"/>
+      <use href="#epee" transform="translate(9 -21) rotate(-62)"/>
+      <use href="#avant-bras" transform="translate(13 -20.7) rotate(149.4)"/>
+      <use href="#main" transform="translate(6.9 -17.1)"/>
+      <use href="#avant-bras" transform="translate(-4.8 -24.4) rotate(13.8)"/>
+      <use href="#main" transform="translate(9 -21)"/>
+    </g>
+
+    <!-- ===== Ligne 5 : ultime, un tour complet en boucle ===== -->
+    <!-- Ultime 1 : profil droit -->
+    <g transform="translate(48 470)">
+      <ellipse cx="1.5" cy="0.5" rx="19" ry="4" fill="#000000" opacity="0.25"/>
+      <polygon points="-45,-22 -44.3,-24.7 -42.3,-27.2 -39,-29.6 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -15.4,-36.4 -7.8,-37.1 0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 28.9,-33.7 34.5,-31.8 39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 27,-22 27.4,-23.6 26.8,-25.3 25.4,-27 23.1,-28.6 19.9,-30.1 15.8,-31.3 11.1,-32.4 5.8,-33.1 0,-33.6 -6,-33.7 -12.2,-33.4 -18.2,-32.7 -23.9,-31.7 -29.1,-30.3 -33.5,-28.6 -37.1,-26.6 -39.7,-24.4 -41.1,-22" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="-39,-29.6 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -15.4,-36.4 -7.8,-37.1 0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 28.9,-33.7 34.5,-31.8 39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 34.2,-22 34.4,-24.1 33.5,-26.1 31.5,-28.2 28.4,-30.1 24.3,-31.8 19.3,-33.3 13.4,-34.5 6.9,-35.4 0,-35.8 -7.2,-35.9 -14.4,-35.5 -21.4,-34.6 -28,-33.3 -33.9,-31.7 -39,-29.6" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="7.8,-37.1 15.4,-36.4 22.5,-35.3 28.9,-33.7 34.5,-31.8 39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 40.5,-22 40.4,-24.4 39.1,-26.8 36.5,-29.2 32.7,-31.3 27.8,-33.3 21.9,-34.9 15.2,-36.2 7.8,-37.1" fill="#f6f1e4" opacity="1"/>
+      <use href="#cape-tour" transform="translate(0 -14) rotate(-6)"/>
+      <use href="#cuisse" transform="translate(4 -13) rotate(90)"/>
+      <use href="#jambiere" transform="translate(5 -8) rotate(90)"/>
+      <use href="#botte" transform="translate(7 0)"/>
+      <use href="#cuisse" transform="translate(-4 -13) rotate(90)"/>
+      <use href="#jambiere" transform="translate(-6 -8) rotate(90)"/>
+      <use href="#botte" transform="translate(-8 0)"/>
+      <use href="#genou" transform="translate(5 -8)"/>
+      <use href="#genou" transform="translate(-6 -8)"/>
+      <use href="#tabard" transform="translate(0 -14)"/>
+      <use href="#torse" transform="translate(0 -14)"/>
+      <use href="#bras" transform="translate(9.8 -27.6) rotate(143.8)"/>
+      <use href="#epauliere" transform="translate(9.8 -27.6) scale(.85)"/>
+      <use href="#epee" transform="translate(11 -22) scale(1.00 1)"/>
+      <use href="#avant-bras" transform="translate(4.2 -23.5) rotate(12.1)"/>
+      <use href="#fourrure" transform="translate(0 -14)"/>
+      <use href="#tete" transform="translate(0.6 -31.4)"/>
+      <use href="#bras" transform="translate(-10 -27.4) rotate(21.5)"/>
+      <use href="#epauliere" transform="translate(-10 -27.4)"/>
+      <use href="#avant-bras" transform="translate(-3.5 -24.8) rotate(13.8)"/>
+      <use href="#main" transform="translate(11 -22)"/>
+      <polygon points="-28.9,-10.3 -34.5,-12.2 -39,-14.3 -42.3,-16.8 -44.3,-19.3 -45,-22 -41.1,-22 -41.2,-19.5 -40.1,-17 -37.6,-14.6 -33.9,-12.3 -28.9,-10.3" fill="#9cc0f2" opacity="0.85"/>
+    </g>
+    <!-- Ultime 2 : face, lame vers l’avant droit -->
+    <g transform="translate(144 470)">
+      <ellipse cx="1.5" cy="0.5" rx="19" ry="4" fill="#000000" opacity="0.25"/>
+      <polygon points="-44.3,-24.7 -42.3,-27.2 -39,-29.6 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -15.4,-36.4 -7.8,-37.1 0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 28.9,-33.7 34.5,-31.8 39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 31.7,-22 32,-23.9 31.3,-25.9 29.5,-27.8 26.7,-29.6 22.9,-31.3 18.2,-32.7 12.7,-33.9 6.6,-34.7 0,-35.2 -6.9,-35.2 -13.8,-34.9 -20.5,-34.1 -26.9,-32.9 -32.7,-31.3 -37.6,-29.4 -41.6,-27.1 -44.3,-24.7" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 28.9,-33.7 34.5,-31.8 39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 38.5,-22 38.6,-24.3 37.6,-26.6 35.2,-28.9 31.7,-31 27.1,-33 21.4,-34.6 14.9,-35.9 7.7,-36.8 0,-37.3" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="42.3,-27.2 44.3,-24.7 45,-22 43.9,-22 43.8,-24.6 42.3,-27.2" fill="#f6f1e4" opacity="1"/>
+      <use href="#cape-tour" transform="translate(0 -14) rotate(5)"/>
+      <use href="#cuisse" transform="translate(5 -13) rotate(82)"/>
+      <use href="#jambiere" transform="translate(6 -8) rotate(86)"/>
+      <use href="#botte" transform="translate(7 0)"/>
+      <use href="#cuisse" transform="translate(-5 -13) rotate(98)"/>
+      <use href="#jambiere" transform="translate(-6 -8) rotate(94)"/>
+      <use href="#botte" transform="translate(-7 0) scale(-1 1)"/>
+      <use href="#genou" transform="translate(6 -8)"/>
+      <use href="#genou" transform="translate(-6 -8)"/>
+      <use href="#tabard" transform="translate(0 -14)"/>
+      <use href="#torse" transform="translate(0 -14)"/>
+      <use href="#bras" transform="translate(10 -27.4) rotate(147.3)"/>
+      <use href="#bras" transform="translate(-10 -27.4) rotate(42.1)"/>
+      <use href="#epauliere" transform="translate(10 -27.4)"/>
+      <use href="#epauliere" transform="translate(-10 -27.4)"/>
+      <use href="#fourrure" transform="translate(0 -14)"/>
+      <use href="#tete-face" transform="translate(0 -31.4) rotate(4)"/>
+      <use href="#cheveux-face" transform="translate(0 -31.4) rotate(4)"/>
+      <use href="#avant-bras" transform="translate(4.1 -23.6) rotate(78.5)"/>
+      <use href="#avant-bras" transform="translate(-4.8 -22.7) rotate(34)"/>
+      <polygon points="45,-22 44.3,-19.3 42.3,-16.8 39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 13.5,-14 17.9,-14.8 21.9,-15.8 25.4,-17 28.3,-18.5 30.4,-20.2 31.7,-22" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="45,-22 44.3,-19.3 42.3,-16.8 39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 17.1,-11.9 22.4,-12.9 27.3,-14.2 31.5,-15.8 34.8,-17.7 37.2,-19.8 38.5,-22" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="45,-22 44.3,-19.3 42.3,-16.8 39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 20.3,-10.1 26.4,-11.3 31.9,-12.9 36.5,-14.8 40.2,-17 42.7,-19.4 43.9,-22" fill="#f6f1e4" opacity="1"/>
+      <use href="#epee" transform="translate(5.5 -16.8) rotate(30.5) scale(0.76 1)"/>
+      <use href="#main" transform="translate(5.5 -16.8)"/>
+    </g>
+    <!-- Ultime 3 : face, lame vers l’avant gauche -->
+    <g transform="translate(240 470)">
+      <ellipse cx="1.5" cy="0.5" rx="19" ry="4" fill="#000000" opacity="0.25"/>
+      <polygon points="-15.4,-36.4 -7.8,-37.1 0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 28.9,-33.7 34.5,-31.8 39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 36.4,-22 36.6,-24.2 35.7,-26.4 33.5,-28.6 30.3,-30.6 25.9,-32.5 20.5,-34.1 14.3,-35.4 7.4,-36.3 0,-36.8 -7.7,-36.8 -15.4,-36.4" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 42.8,-22 42.9,-24.6 41.6,-27.1 39,-29.6" fill="#ffe58a" opacity="0.95"/>
+      <use href="#cape-tour" transform="translate(0 -14) rotate(-5)"/>
+      <use href="#cuisse" transform="translate(5 -13) rotate(82)"/>
+      <use href="#jambiere" transform="translate(6 -8) rotate(86)"/>
+      <use href="#botte" transform="translate(7 0)"/>
+      <use href="#cuisse" transform="translate(-5 -13) rotate(98)"/>
+      <use href="#jambiere" transform="translate(-6 -8) rotate(94)"/>
+      <use href="#botte" transform="translate(-7 0) scale(-1 1)"/>
+      <use href="#genou" transform="translate(6 -8)"/>
+      <use href="#genou" transform="translate(-6 -8)"/>
+      <use href="#tabard" transform="translate(0 -14) scale(-1 1)"/>
+      <use href="#torse" transform="translate(0 -14) scale(-1 1)"/>
+      <use href="#bras" transform="translate(-10 -27.4) rotate(32.7)"/>
+      <use href="#bras" transform="translate(10 -27.4) rotate(137.9)"/>
+      <use href="#epauliere" transform="translate(-10 -27.4)"/>
+      <use href="#epauliere" transform="translate(10 -27.4)"/>
+      <use href="#fourrure" transform="translate(0 -14)"/>
+      <use href="#tete-face" transform="translate(0 -31.4) rotate(-4)"/>
+      <use href="#cheveux-face" transform="translate(0 -31.4) rotate(-4)"/>
+      <use href="#avant-bras" transform="translate(-4.1 -23.6) rotate(101.5)"/>
+      <use href="#avant-bras" transform="translate(4.8 -22.7) rotate(146)"/>
+      <polygon points="45,-22 44.3,-19.3 42.3,-16.8 39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 15.4,-7.6 7.8,-6.9 0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -13.5,-14 -9.5,-13.1 -5,-12.4 0,-12 5.2,-11.9 10.6,-12.1 15.8,-12.7 20.9,-13.5 25.5,-14.7 29.5,-16.2 32.7,-18 35.1,-19.9 36.4,-22" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="45,-22 44.3,-19.3 42.3,-16.8 39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 15.4,-7.6 7.8,-6.9 0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -17.1,-11.9 -11.9,-10.8 -6.2,-10.1 0,-9.6 6.4,-9.6 12.9,-9.9 19.3,-10.7 25.2,-11.8 30.6,-13.3 35.2,-15.1 38.9,-17.2 41.5,-19.5 42.8,-22" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="34.5,-12.2 28.9,-10.3 22.5,-8.7 15.4,-7.6 7.8,-6.9 0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -20.2,-10.1 -14,-8.9 -7.2,-8.1 0,-7.7 7.4,-7.7 14.8,-8.2 21.9,-9.1 28.6,-10.4 34.5,-12.2" fill="#f6f1e4" opacity="1"/>
+      <use href="#epee" transform="translate(-5.5 -16.8) rotate(149.5) scale(0.76 -1)"/>
+      <use href="#main" transform="translate(-5.5 -16.8)"/>
+    </g>
+    <!-- Ultime 4 : profil gauche -->
+    <g transform="translate(336 470)">
+      <ellipse cx="1.5" cy="0.5" rx="19" ry="4" fill="#000000" opacity="0.25"/>
+      <polygon points="28.9,-33.7 34.5,-31.8 39,-29.6 42.3,-27.2 44.3,-24.7 45,-22 41.1,-22 41.2,-24.5 40.1,-27 37.6,-29.4 33.9,-31.7 28.9,-33.7" fill="#9cc0f2" opacity="0.85"/>
+      <use href="#cape-tour" transform="translate(0 -14) rotate(6)"/>
+      <use href="#cuisse" transform="translate(-4 -13) rotate(90)"/>
+      <use href="#jambiere" transform="translate(-5 -8) rotate(90)"/>
+      <use href="#botte" transform="translate(-7 0) scale(-1 1)"/>
+      <use href="#cuisse" transform="translate(4 -13) rotate(90)"/>
+      <use href="#jambiere" transform="translate(6 -8) rotate(90)"/>
+      <use href="#botte" transform="translate(8 0) scale(-1 1)"/>
+      <use href="#genou" transform="translate(-5 -8)"/>
+      <use href="#genou" transform="translate(6 -8)"/>
+      <use href="#tabard" transform="translate(0 -14) scale(-1 1)"/>
+      <use href="#torse" transform="translate(0 -14) scale(-1 1)"/>
+      <use href="#bras" transform="translate(-9.8 -27.6) rotate(42.3)"/>
+      <use href="#epauliere" transform="translate(-9.8 -27.6) scale(.85)"/>
+      <use href="#epee" transform="translate(-11 -20) rotate(180) scale(1.00 -1)"/>
+      <use href="#avant-bras" transform="translate(-4.6 -22.9) rotate(155.6)"/>
+      <use href="#fourrure" transform="translate(0 -14) scale(-1 1)"/>
+      <use href="#tete" transform="translate(-0.6 -31.4) scale(-1 1)"/>
+      <use href="#bras" transform="translate(10 -27.4) rotate(152.8)"/>
+      <use href="#epauliere" transform="translate(10 -27.4)"/>
+      <use href="#avant-bras" transform="translate(3.8 -24.2) rotate(160.4)"/>
+      <use href="#main" transform="translate(-11 -20)"/>
+      <polygon points="45,-22 44.3,-19.3 42.3,-16.8 39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 15.4,-7.6 7.8,-6.9 0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -28.9,-10.3 -34.5,-12.2 -39,-14.4 -42.3,-16.8 -44.3,-19.3 -45,-22 -27,-22 -27.4,-20.4 -26.8,-18.7 -25.4,-17 -23.1,-15.4 -19.9,-13.9 -15.8,-12.7 -11.1,-11.6 -5.8,-10.9 0,-10.4 6,-10.3 12.2,-10.6 18.2,-11.3 23.9,-12.3 29.1,-13.7 33.5,-15.4 37.1,-17.4 39.7,-19.6 41.1,-22" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 15.4,-7.6 7.8,-6.9 0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -28.9,-10.3 -34.5,-12.2 -39,-14.4 -42.3,-16.8 -44.3,-19.3 -45,-22 -34.2,-22 -34.4,-19.9 -33.5,-17.9 -31.5,-15.8 -28.4,-13.9 -24.3,-12.2 -19.3,-10.7 -13.4,-9.5 -6.9,-8.6 0,-8.2 7.2,-8.1 14.4,-8.5 21.4,-9.4 28,-10.7 33.9,-12.3 39,-14.4" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="-7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -28.9,-10.3 -34.5,-12.2 -39,-14.4 -42.3,-16.8 -44.3,-19.3 -45,-22 -40.5,-22 -40.4,-19.6 -39.1,-17.2 -36.5,-14.8 -32.7,-12.7 -27.8,-10.7 -21.9,-9.1 -15.2,-7.8 -7.8,-6.9" fill="#f6f1e4" opacity="1"/>
+    </g>
+    <!-- Ultime 5 : dos, lame vers le fond à gauche -->
+    <g transform="translate(432 470)">
+      <ellipse cx="1.5" cy="0.5" rx="19" ry="4" fill="#000000" opacity="0.25"/>
+      <polygon points="-45,-22 -44.3,-24.7 -42.3,-27.2 -39,-29.7 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -13.5,-30 -17.9,-29.2 -21.9,-28.2 -25.4,-27 -28.3,-25.5 -30.4,-23.8 -31.7,-22" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="-45,-22 -44.3,-24.7 -42.3,-27.2 -39,-29.7 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -17.1,-32.1 -22.4,-31.1 -27.3,-29.8 -31.5,-28.2 -34.8,-26.3 -37.2,-24.2 -38.5,-22" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="-45,-22 -44.3,-24.7 -42.3,-27.2 -39,-29.7 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -20.3,-33.9 -26.4,-32.7 -31.9,-31.1 -36.5,-29.2 -40.2,-27 -42.7,-24.6 -43.9,-22" fill="#f6f1e4" opacity="1"/>
+      <use href="#epee" transform="translate(-8.5 -25.2) rotate(-149.5) scale(0.76 -1)"/>
+      <use href="#bras" transform="translate(-10 -27.4) rotate(-23.9)"/>
+      <use href="#avant-bras" transform="translate(-3.6 -30.2) rotate(134.4)"/>
+      <use href="#bras" transform="translate(10 -27.4) rotate(167.9)"/>
+      <use href="#avant-bras" transform="translate(3.2 -25.9) rotate(176.1)"/>
+      <use href="#cuisse" transform="translate(5 -13) rotate(82)"/>
+      <use href="#jambiere" transform="translate(6 -8) rotate(86)"/>
+      <use href="#botte" transform="translate(7 0)"/>
+      <use href="#cuisse" transform="translate(-5 -13) rotate(98)"/>
+      <use href="#jambiere" transform="translate(-6 -8) rotate(94)"/>
+      <use href="#botte" transform="translate(-7 0) scale(-1 1)"/>
+      <use href="#main" transform="translate(-8.5 -25.2)"/>
+      <use href="#torse" transform="translate(0 -14)"/>
+      <use href="#epauliere" transform="translate(-10 -27.4)"/>
+      <use href="#epauliere" transform="translate(10 -27.4)"/>
+      <use href="#cape-tour" transform="translate(0 -14) rotate(-4)"/>
+      <use href="#fourrure" transform="translate(0 -14)"/>
+      <use href="#tete-dos" transform="translate(0 -31.4) rotate(-3)"/>
+      <polygon points="44.3,-19.3 42.3,-16.8 39,-14.4 34.5,-12.2 28.9,-10.3 22.5,-8.7 15.4,-7.6 7.8,-6.9 0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -28.9,-10.3 -34.5,-12.2 -39,-14.4 -42.3,-16.8 -44.3,-19.3 -45,-22 -31.7,-22 -32,-20.1 -31.3,-18.1 -29.5,-16.2 -26.7,-14.4 -22.9,-12.7 -18.2,-11.3 -12.7,-10.1 -6.6,-9.3 0,-8.8 6.9,-8.8 13.8,-9.1 20.5,-9.9 26.9,-11.1 32.7,-12.7 37.6,-14.6 41.6,-16.9 44.3,-19.3" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -28.9,-10.3 -34.5,-12.2 -39,-14.4 -42.3,-16.8 -44.3,-19.3 -45,-22 -38.5,-22 -38.6,-19.7 -37.6,-17.4 -35.2,-15.1 -31.7,-13 -27.1,-11 -21.4,-9.4 -14.9,-8.1 -7.7,-7.2 0,-6.7" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="-42.3,-16.8 -44.3,-19.3 -45,-22 -43.9,-22 -43.8,-19.4 -42.3,-16.8" fill="#f6f1e4" opacity="1"/>
+    </g>
+    <!-- Ultime 6 : dos, lame vers le fond à droite -->
+    <g transform="translate(528 470)">
+      <ellipse cx="1.5" cy="0.5" rx="19" ry="4" fill="#000000" opacity="0.25"/>
+      <polygon points="-45,-22 -44.3,-24.7 -42.3,-27.2 -39,-29.7 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -15.4,-36.4 -7.8,-37.1 0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 13.5,-30 9.5,-30.9 5,-31.6 0,-32 -5.2,-32.1 -10.6,-31.9 -15.8,-31.3 -20.9,-30.5 -25.5,-29.3 -29.5,-27.8 -32.7,-26 -35.1,-24.1 -36.4,-22" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="-45,-22 -44.3,-24.7 -42.3,-27.2 -39,-29.7 -34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -15.4,-36.4 -7.8,-37.1 0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 17.1,-32.1 11.9,-33.2 6.2,-33.9 0,-34.4 -6.4,-34.4 -12.9,-34.1 -19.3,-33.3 -25.2,-32.2 -30.6,-30.7 -35.2,-28.9 -38.9,-26.8 -41.5,-24.5 -42.8,-22" fill="#ffe58a" opacity="0.95"/>
+      <polygon points="-34.5,-31.8 -28.9,-33.7 -22.5,-35.3 -15.4,-36.4 -7.8,-37.1 0,-37.3 7.8,-37.1 15.4,-36.4 22.5,-35.3 20.3,-33.9 14,-35.1 7.2,-35.9 0,-36.3 -7.4,-36.3 -14.8,-35.8 -21.9,-34.9 -28.6,-33.6 -34.5,-31.8" fill="#f6f1e4" opacity="1"/>
+      <use href="#epee" transform="translate(8.5 -25.2) rotate(-30.5) scale(0.76 1)"/>
+      <use href="#bras" transform="translate(10 -27.4) rotate(203.9)"/>
+      <use href="#avant-bras" transform="translate(3.6 -30.2) rotate(45.6)"/>
+      <use href="#bras" transform="translate(-10 -27.4) rotate(12.1)"/>
+      <use href="#avant-bras" transform="translate(-3.2 -25.9) rotate(3.9)"/>
+      <use href="#cuisse" transform="translate(5 -13) rotate(82)"/>
+      <use href="#jambiere" transform="translate(6 -8) rotate(86)"/>
+      <use href="#botte" transform="translate(7 0)"/>
+      <use href="#cuisse" transform="translate(-5 -13) rotate(98)"/>
+      <use href="#jambiere" transform="translate(-6 -8) rotate(94)"/>
+      <use href="#botte" transform="translate(-7 0) scale(-1 1)"/>
+      <use href="#main" transform="translate(8.5 -25.2)"/>
+      <use href="#torse" transform="translate(0 -14)"/>
+      <use href="#epauliere" transform="translate(10 -27.4)"/>
+      <use href="#epauliere" transform="translate(-10 -27.4)"/>
+      <use href="#cape-tour" transform="translate(0 -14) rotate(4)"/>
+      <use href="#fourrure" transform="translate(0 -14)"/>
+      <use href="#tete-dos" transform="translate(0 -31.4) rotate(3)"/>
+      <polygon points="15.4,-7.6 7.8,-6.9 0,-6.7 -7.8,-6.9 -15.4,-7.6 -22.5,-8.7 -28.9,-10.3 -34.5,-12.2 -39,-14.4 -42.3,-16.8 -44.3,-19.3 -45,-22 -36.4,-22 -36.6,-19.8 -35.7,-17.6 -33.5,-15.4 -30.3,-13.4 -25.9,-11.5 -20.5,-9.9 -14.3,-8.6 -7.4,-7.7 0,-7.2 7.7,-7.2 15.4,-7.6" fill="#9cc0f2" opacity="0.85"/>
+      <polygon points="-39,-14.4 -42.3,-16.8 -44.3,-19.3 -45,-22 -42.8,-22 -42.9,-19.4 -41.6,-16.9 -39,-14.4" fill="#ffe58a" opacity="0.95"/>
+    </g>
+  </g>
+</svg>

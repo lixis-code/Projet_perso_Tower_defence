@@ -118,7 +118,7 @@ final class TowerTurn {
             }
             post.respawn[slot] -= delta;
             if (post.respawn[slot] > 0) continue;
-            Guard recruit = new Guard(post.stats().guard(), post.level(), slot);
+            Guard recruit = new Guard(post.stats().guard().unit(), post.level(), slot);
             recruit.position.set(post.position().x(), post.position().y());
             post.guards[slot] = recruit;
             assignHome(post, recruit);

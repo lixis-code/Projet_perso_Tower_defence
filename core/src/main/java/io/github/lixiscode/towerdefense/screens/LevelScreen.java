@@ -5,14 +5,18 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.scenes.scene2d.Touchable;
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.ui.Stack;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
-import com.badlogic.gdx.utils.viewport.FitViewport;
+import com.badlogic.gdx.utils.Align;
 import io.github.lixiscode.towerdefense.Main;
 import io.github.lixiscode.towerdefense.battle.Battle;
 import io.github.lixiscode.towerdefense.battle.Catalog;
 import io.github.lixiscode.towerdefense.hud.BattleHud;
 import io.github.lixiscode.towerdefense.hud.EndPanel;
+import io.github.lixiscode.towerdefense.hud.FighterControls;
+import io.github.lixiscode.towerdefense.hud.HeroBar;
 import io.github.lixiscode.towerdefense.hud.InfoBar;
+import io.github.lixiscode.towerdefense.hud.MapClicks;
 import io.github.lixiscode.towerdefense.hud.TowerControls;
 import io.github.lixiscode.towerdefense.hud.WaveButton;
 import io.github.lixiscode.towerdefense.level.LevelFiles;
@@ -22,6 +26,7 @@ import io.github.lixiscode.towerdefense.ui.Clicks;
 import io.github.lixiscode.towerdefense.ui.LevelImages;
 import io.github.lixiscode.towerdefense.ui.UiSkin;
 import io.github.lixiscode.towerdefense.view.BattleView;
+import io.github.lixiscode.towerdefense.view.MapViewport;
 import io.github.lixiscode.towerdefense.view.StillView;
 import java.util.ArrayList;
 import java.util.List;
@@ -29,8 +34,8 @@ import java.util.List;
 /**
  * Écran d'un niveau : assemble la partie, son affichage et ses commandes.
  * <p>
- * La carte a sa propre scène, toujours visible en entier : si l'écran n'est pas en 16:9, des bandes
- * unies la bordent. Les compteurs et la description restent dans la scène de {@link BaseScreen}, par-dessus.
+ * La carte a sa propre scène, qui remplit toujours la fenêtre : si l'écran n'est pas en 16:9, la carte
+ * dépasse et se déplace en la faisant glisser. Les compteurs et la description restent dans la scène de {@link BaseScreen}, par-dessus.
  */
 public class LevelScreen extends BaseScreen {
     /** Image d'un emplacement de tour libre. */
@@ -52,6 +57,8 @@ public class LevelScreen extends BaseScreen {
     private final Battle battle;
     /** Commandes des tours. */
     private final TowerControls controls;
+    /** Sélection des combattants et déplacement du héros. */
+    private final FighterControls fighterControls;
     /** Image de chaque emplacement, cachée quand une tour l'occupe. */
     private final List<Actor> freeSpots = new ArrayList<>();
     /** Vrai une fois le panneau de fin affiché. */
@@ -82,14 +89,19 @@ public class LevelScreen extends BaseScreen {
         this.number = number;
         this.map = map;
         images = new LevelImages(LevelFiles.loadAnchors());
-        world = new Stage(new FitViewport(LevelMap.WIDTH, LevelMap.HEIGHT), stage.getBatch());
+        MapViewport viewport = new MapViewport(LevelMap.WIDTH, LevelMap.HEIGHT);
+        world = new Stage(viewport, stage.getBatch());
         BattleView view = new BattleView(map, images);
         battle = new Battle(map, catalog, System.nanoTime(), view);
+        if (game.getHeroChoice().selected() != null) battle.summon(game.getHeroChoice().selected());
         InfoBar info = new InfoBar(skin);
         controls = new TowerControls(skin, battle, map, info, view::thumbnail, images.disc());
+        fighterControls = new FighterControls(skin, battle, info, view::portrait, images.disc());
         addGround();
         world.addActor(controls.rangeDisc());
+        world.addActor(fighterControls);
         world.addActor(view);
+        world.addActor(new MapClicks(battle, viewport, controls, fighterControls));
         world.addActor(controls);
         addWaveButton();
         addInterface(info);
@@ -116,7 +128,8 @@ public class LevelScreen extends BaseScreen {
     }
 
     /**
-     * Pose les compteurs en haut à gauche, le retour en haut à droite et la description en bas.
+     * Pose les compteurs en haut à gauche, le retour en haut à droite, la description en bas au centre et, s'il y
+     * a un héros, ses boutons en bas à droite.
      *
      * @param info barre de description
      */
@@ -125,13 +138,31 @@ public class LevelScreen extends BaseScreen {
         root.pad(MARGIN);
         root.add(new BattleHud(skin, battle, map.rules().waves().size())).left().expandX();
         root.add(Clicks.imageButton(skin, UiSkin.STYLE_BACK, "Retour", this::leave)).size(UiSkin.TOP_BUTTON_SIZE).row();
-        root.add(info).colspan(2).expandY().bottom();
+        Stack bottom = new Stack(corner(info, Align.bottom));
+        bottom.setTouchable(Touchable.childrenOnly);
+        if (battle.hero() != null) {
+            bottom.add(corner(new HeroBar(skin, battle, fighterControls, controls, info), Align.bottomRight));
+        }
+        root.add(bottom).colspan(2).grow();
     }
 
-    /** Ferme le menu ouvert, ou revient au menu principal s'il n'y en a pas. */
+    /**
+     * Place un élément contre un bord, sans décaler ce qui partage la même place.
+     *
+     * @param actor élément
+     * @param align bord ou coin, voir {@link Align}
+     * @return une table qui le contient
+     */
+    private static Table corner(Actor actor, int align) {
+        Table table = new Table().align(align);
+        table.add(actor);
+        return table;
+    }
+
+    /** Ferme le menu ouvert, sinon désélectionne le combattant, sinon revient au menu principal. */
     @Override
     protected void onBack() {
-        if (!controls.close()) leave();
+        if (!controls.close() && !fighterControls.deselect()) leave();
     }
 
     /** Revient au menu principal. */
@@ -156,6 +187,7 @@ public class LevelScreen extends BaseScreen {
     private void showResult() {
         ended = true;
         controls.close();
+        fighterControls.deselect();
         createRoot().add(new EndPanel(skin, battle, () -> game.showLevel(number), this::leave));
     }
 
@@ -185,7 +217,7 @@ public class LevelScreen extends BaseScreen {
     @Override
     public void resize(int width, int height) {
         super.resize(width, height);
-        if (width > 0 && height > 0) world.getViewport().update(width, height, true);
+        if (width > 0 && height > 0) world.getViewport().update(width, height, false);
     }
 
     /** Libère la carte et ses images, puis l'interface, qui possède le pinceau partagé. */

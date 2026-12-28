@@ -8,7 +8,7 @@
 tours        64x96  32x32  64x96*6x1
 monstres     32x32  48x48  64x64  128x128  48x48*6x3  64x64*6x3  96x96*6x3
 unites       48x48*6x2  48x48*6x3
-heros        64x64  128x128
+heros        64x64  128x128  96x96*6x5
 cartes       64x64  128x128  192x128  1280x720
 projectiles  16x16  32x32  32x32*6x1
 effets       32x32  64x64  64x64*6x1

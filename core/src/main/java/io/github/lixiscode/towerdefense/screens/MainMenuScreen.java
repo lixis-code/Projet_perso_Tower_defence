@@ -115,12 +115,12 @@ public class MainMenuScreen extends BaseScreen {
     private Table bottomBar() {
         Table bottom = new Table();
         bottom.defaults().minWidth(MENU_COLUMN_WIDTH).bottom();
-        bottom.add(menuButton("bouton_boutique", "Boutique")).padRight(GAP);
-        bottom.add(menuButton("bouton_defis", "Défi"));
+        bottom.add(menuButton("bouton_boutique", "Boutique", () -> game.showPlaceholder("Boutique"))).padRight(GAP);
+        bottom.add(menuButton("bouton_defis", "Défi", () -> game.showPlaceholder("Défi")));
         bottom.add().expandX();
-        bottom.add(menuButton("bouton_ameliorations", "Amélioration")).padRight(GAP);
-        bottom.add(menuButton("bouton_hall_heros", "Hall des héros")).padRight(GAP);
-        bottom.add(menuButton("bouton_encyclopedie", "Encyclopédie"));
+        bottom.add(menuButton("bouton_ameliorations", "Amélioration", () -> game.showPlaceholder("Amélioration"))).padRight(GAP);
+        bottom.add(menuButton("bouton_hall_heros", "Hall des héros", game::showHeroHall)).padRight(GAP);
+        bottom.add(menuButton("bouton_encyclopedie", "Encyclopédie", () -> game.showPlaceholder("Encyclopédie")));
         return bottom;
     }
 
@@ -159,15 +159,16 @@ public class MainMenuScreen extends BaseScreen {
     }
 
     /**
-     * Crée un bouton rond du bas avec son nom écrit dessous ; il ouvre la section du même nom.
+     * Crée un bouton rond du bas avec son nom écrit dessous.
      *
      * @param style nom du style du bouton dans le skin
      * @param title nom de la section, écrit sous le bouton
+     * @param open  ouvre la section
      * @return la colonne bouton et nom
      */
-    private Table menuButton(String style, String title) {
+    private Table menuButton(String style, String title, Runnable open) {
         Table column = new Table();
-        column.add(Clicks.imageButton(skin, style, title, () -> game.showPlaceholder(title))).size(UiSkin.MENU_BUTTON_SIZE).row();
+        column.add(Clicks.imageButton(skin, style, title, open)).size(UiSkin.MENU_BUTTON_SIZE).row();
         column.add(new Label(title, skin, UiSkin.TEXT_CAPTION)).padTop(3f);
         return column;
     }

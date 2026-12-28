@@ -52,7 +52,7 @@ public final class Tower {
         invested += next.cost();
         attack.setSpeed(next.attackSpeed());
         for (Guard guard : guards) {
-            if (guard != null) guard.upgrade(next.guard(), level);
+            if (guard != null) guard.upgrade(next.guard().unit(), level);
         }
     }
 

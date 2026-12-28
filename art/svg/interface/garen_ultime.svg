@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Ultime de Garen : l'épée tournoie entre deux faux de lumière bleue et or</title>
+  <!-- Idée : l'épée barre le cercle en diagonale ; deux lames de vent identiques, à un demi-tour l'une
+       de l'autre, donnent le sens de rotation. Origine au centre (32,32), rayon 27 au plus. -->
+  <defs>
+    <path id="faux" d="M-22.5,13 A26,26 0 0 1 11,-23.6 L1,-13.5 A28,28 0 0 0 -22.5,13 Z"/>
+    <clipPath id="c-faux"><use href="#faux"/></clipPath>
+    <g id="tourbillon">
+      <use href="#faux" fill="#9cc0f2"/>
+      <g clip-path="url(#c-faux)" fill="none">
+        <path d="M1,-13.5 A28,28 0 0 0 -22.5,13" stroke="#f2c037" stroke-width="7"/>
+        <path d="M-22.5,13 A26,26 0 0 1 11,-23.6" stroke="#f6f1e4" stroke-width="5"/>
+      </g>
+      <use href="#faux" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <path id="lame" d="M-5,8 L-5,-19 L0,-26 L5,-19 L5,8 Z"/>
+    <clipPath id="c-lame"><use href="#lame"/></clipPath>
+  </defs>
+  <g transform="translate(32,32)">
+    <use href="#tourbillon"/>
+    <use href="#tourbillon" transform="rotate(180)"/>
+    <!-- épée, pointe en haut à droite -->
+    <g transform="rotate(45)" stroke-linejoin="round">
+      <rect x="-2.8" y="12" width="5.6" height="10" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2"/>
+      <circle cx="0" cy="23" r="3.2" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+      <use href="#lame" fill="#c2baad"/>
+      <g clip-path="url(#c-lame)">
+        <rect x="0" y="-27" width="6" height="36" fill="#958d82"/>
+        <rect x="-5" y="-27" width="3" height="36" fill="#f6f1e4"/>
+      </g>
+      <use href="#lame" fill="none" stroke="#2b1f1a" stroke-width="2"/>
+      <path d="M-11,7 L11,7 L10,12.5 L-10,12.5 Z" fill="#c98a1c" stroke="#2b1f1a" stroke-width="2"/>
+      <path d="M0,3.2 L1.7,5.9 L4.7,5.1 L3.9,8.1 L6.6,9.8 L3.9,11.5 L4.7,14.5 L1.7,13.7 L0,16.4 L-1.7,13.7 L-4.7,14.5 L-3.9,11.5 L-6.6,9.8 L-3.9,8.1 L-4.7,5.1 L-1.7,5.9 Z" fill="#f2c037" stroke="#2b1f1a" stroke-width="1.2"/>
+      <circle cx="0" cy="9.8" r="2.1" fill="#ffe58a"/>
+    </g>
+  </g>
+</svg>

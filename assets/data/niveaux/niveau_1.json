@@ -60,6 +60,7 @@
     { "x": 644, "y": 352 },
     { "x": 458, "y": 438 }
   ],
+  "heroStart": { "x": 1246, "y": 405 },
   "flagSize": 46,
   "flags": [
     { "image": "interface/drapeau_niveau", "x": 604, "y": 62 },

@@ -4,11 +4,12 @@ import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Group;
-import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.Touchable;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
-import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
+import com.badlogic.gdx.scenes.scene2d.utils.TextureRegionDrawable;
 import io.github.lixiscode.towerdefense.battle.Battle;
 import io.github.lixiscode.towerdefense.battle.Tower;
 import io.github.lixiscode.towerdefense.battle.TowerModel;
@@ -19,7 +20,7 @@ import io.github.lixiscode.towerdefense.level.Point;
 import io.github.lixiscode.towerdefense.ui.UiSkin;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.function.Function;
+import java.util.function.BiFunction;
 
 /**
  * Commandes des tours : un clic sur un emplacement ouvre le menu pour construire, ou pour améliorer,
@@ -51,8 +52,8 @@ public final class TowerControls extends Group {
     private final List<Point> spots;
     /** Barre de description. */
     private final InfoBar info;
-    /** Donne l'image réduite d'une tour. */
-    private final Function<TowerType, TextureRegion> thumbnails;
+    /** Donne l'image réduite d'une tour à un niveau. */
+    private final BiFunction<TowerType, Integer, TextureRegion> thumbnails;
     /** Disque de portée, posé sur le sol. */
     private final Image range;
     /** Menu ouvert, ou {@code null}. */
@@ -61,17 +62,17 @@ public final class TowerControls extends Group {
     private int rallyingSpot = -1;
 
     /**
-     * Crée les commandes, qui couvrent toute la carte.
+     * Crée les commandes, sans menu ouvert.
      *
      * @param skin       style de l'interface
      * @param battle     partie à piloter
      * @param map        carte du niveau
      * @param info       barre de description
-     * @param thumbnails donne l'image réduite d'une tour
+     * @param thumbnails donne l'image réduite d'une tour à un niveau
      * @param disc       disque blanc à teinter pour les portées
      */
     public TowerControls(Skin skin, Battle battle, LevelMap map, InfoBar info,
-                         Function<TowerType, TextureRegion> thumbnails, TextureRegion disc) {
+                         BiFunction<TowerType, Integer, TextureRegion> thumbnails, TextureRegion disc) {
         this.skin = skin;
         this.battle = battle;
         this.spots = map.towerSpots();
@@ -81,7 +82,6 @@ public final class TowerControls extends Group {
         range.setColor(RANGE_COLOR);
         range.setTouchable(Touchable.disabled);
         range.setVisible(false);
-        addActor(clickCatcher());
     }
 
     /**
@@ -94,35 +94,37 @@ public final class TowerControls extends Group {
     }
 
     /**
-     * Crée la zone transparente qui reçoit les clics sur la carte.
+     * Poste les gardes si le joueur est en train de les placer.
      *
-     * @return la zone
+     * @param x abscisse du clic
+     * @param y ordonnée du clic
+     * @return vrai si le clic a servi à cela, même refusé
      */
-    private Actor clickCatcher() {
-        Actor catcher = new Actor();
-        catcher.setSize(LevelMap.WIDTH, LevelMap.HEIGHT);
-        catcher.addListener(new ClickListener() {
-            @Override
-            public void clicked(InputEvent event, float x, float y) {
-                clickMap(x, y);
-            }
-        });
-        return catcher;
+    boolean rallyAt(float x, float y) {
+        if (rallyingSpot < 0) return false;
+        if (battle.rally(rallyingSpot, x, y)) close();
+        else info.show(actionPicture(UiSkin.STYLE_RALLY), "Trop loin", "Choisis un point du chemin dans le cercle.");
+        return true;
     }
 
     /**
-     * Traite un clic sur la carte : placer les gardes, ouvrir un emplacement ou fermer le menu.
+     * Indique si un emplacement ou une tour est sous un clic.
+     *
+     * @param x abscisse du clic
+     * @param y ordonnée du clic
+     * @return vrai s'il y en a un
+     */
+    boolean isSpotAt(float x, float y) {
+        return spotAt(x, y) >= 0;
+    }
+
+    /**
+     * Ouvre le menu de l'emplacement cliqué, à la place de celui qui est ouvert.
      *
      * @param x abscisse du clic
      * @param y ordonnée du clic
      */
-    private void clickMap(float x, float y) {
-        if (battle.isOver()) return;
-        if (rallyingSpot >= 0) {
-            if (battle.rally(rallyingSpot, x, y)) close();
-            else info.show("Trop loin", "Choisis un point du chemin dans le cercle.");
-            return;
-        }
+    void openAt(float x, float y) {
         int spot = spotAt(x, y);
         close();
         if (spot >= 0) open(spot);
@@ -161,18 +163,20 @@ public final class TowerControls extends Group {
     }
 
     /**
-     * Ferme le menu, la description et la portée, et abandonne le placement des gardes.
+     * Ferme le menu, la description et la portée, et abandonne le placement des gardes. Sans menu
+     * ouvert, ne touche à rien : la description est alors celle d'un combattant.
      *
      * @return vrai s'il y avait quelque chose à fermer
      */
     public boolean close() {
         boolean open = menu != null || rallyingSpot >= 0;
+        if (!open) return false;
         if (menu != null) menu.remove();
         menu = null;
         rallyingSpot = -1;
         info.clearInfo();
         range.setVisible(false);
-        return open;
+        return true;
     }
 
     /**
@@ -188,7 +192,7 @@ public final class TowerControls extends Group {
             TowerModel model = battle.catalog().towers().get(type);
             int cost = model.levels().get(0).cost();
             float angle = TOP_ANGLE - options.size() * 360f / types.length;
-            options.add(new MenuOption(model.name(), UiSkin.STYLE_ROUND, thumbnails.apply(type), String.valueOf(cost), angle,
+            options.add(new MenuOption(model.name(), UiSkin.STYLE_ROUND, thumbnails.apply(type, 1), String.valueOf(cost), angle,
                 () -> battle.gold() >= cost, () -> describe(spot, model, 1), () -> {
                     battle.build(spot, type);
                     close();
@@ -215,7 +219,7 @@ public final class TowerControls extends Group {
                 }));
         }
         options.add(new MenuOption("Vendre", UiSkin.STYLE_SELL, null, "+" + tower.refund(), -TOP_ANGLE, () -> true,
-            () -> info.show("Vendre", "Rend " + tower.refund() + " pièces d'or."), () -> {
+            () -> info.show(actionPicture(UiSkin.STYLE_SELL), "Vendre", "Rend " + tower.refund() + " pièces d'or."), () -> {
                 battle.sell(spot);
                 close();
             }));
@@ -236,7 +240,7 @@ public final class TowerControls extends Group {
         close();
         rallyingSpot = spot;
         showRange(spot, tower.stats().range());
-        info.show("Ralliement", "Clique sur le chemin pour y poster les gardes.");
+        info.show(actionPicture(UiSkin.STYLE_RALLY), "Ralliement", "Clique sur le chemin pour y poster les gardes.");
     }
 
     /**
@@ -248,8 +252,19 @@ public final class TowerControls extends Group {
      */
     private void describe(int spot, TowerModel model, int level) {
         TowerStats stats = model.levels().get(level - 1);
-        info.show(model.name() + ", niveau " + level, model.description(), stats);
+        info.show(new TextureRegionDrawable(thumbnails.apply(model.type(), level)), model.name() + ", niveau " + level,
+            () -> StatSheet.of(stats));
         showRange(spot, stats.range());
+    }
+
+    /**
+     * Donne l'image d'une action pour la barre de description.
+     *
+     * @param style style du bouton de l'action
+     * @return l'image du bouton
+     */
+    private Drawable actionPicture(String style) {
+        return skin.get(style, Button.ButtonStyle.class).up;
     }
 
     /**

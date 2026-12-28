@@ -6,6 +6,9 @@ import io.github.lixiscode.towerdefense.level.Anchor;
 
 /** Image du jeu, fixe ou découpée en planche d'animation, dessinée par rapport à son point d'ancrage. */
 public final class Sprite {
+    /** Espace gardé sous les pieds dans un portrait. */
+    private static final float PORTRAIT_MARGIN = 3f;
+
     /** Images de la planche, par ligne puis par colonne. */
     private final TextureRegion[][] frames;
     /** Point d'ancrage et taille d'une image. */
@@ -62,6 +65,24 @@ public final class Sprite {
     public void drawRotated(Batch batch, int column, float x, float y, float angle, float scale) {
         batch.draw(frame(0, column), x - anchor.x(), y - anchor.y(), anchor.x(), anchor.y(), anchor.width(), anchor.height(),
             scale, scale, angle);
+    }
+
+    /**
+     * Donne un carré de l'image, centré sur le corps et posé sur les pieds, pour un portrait.
+     *
+     * @param row    ligne
+     * @param column colonne
+     * @param side   côté du carré, réduit s'il dépasse du cadre
+     * @return la partie de l'image
+     */
+    public TextureRegion portrait(int row, int column, float side) {
+        TextureRegion frame = frame(row, column);
+        float scale = frame.getRegionWidth() / anchor.width();
+        float half = Math.min(side / 2f, Math.min(anchor.x(), anchor.width() - anchor.x()));
+        float bottom = Math.max(0f, anchor.y() - PORTRAIT_MARGIN);
+        float top = Math.min(anchor.height(), bottom + half * 2f);
+        return new TextureRegion(frame, Math.round((anchor.x() - half) * scale), Math.round((anchor.height() - top) * scale),
+            Math.round(half * 2f * scale), Math.round((top - bottom) * scale));
     }
 
     /**

@@ -8,7 +8,7 @@ import java.util.Map;
 import java.util.function.BiFunction;
 import java.util.function.Function;
 
-/** Transforme {@code tours.json} et {@code monstres.json} en statistiques contrôlées. */
+/** Transforme {@code tours.json}, {@code monstres.json} et {@code heros.json} en statistiques contrôlées. */
 final class StatsReader {
     /** Pied d'une tour dans son image de 64 x 96, compté depuis le haut : les tireurs sont placés par rapport à lui. */
     private static final Point TOWER_FOOT = new Point(32, 90);
@@ -17,17 +17,19 @@ final class StatsReader {
     private StatsReader() {}
 
     /**
-     * Lit les deux fichiers de statistiques.
+     * Lit les fichiers de statistiques.
      *
      * @param towers   contenu de {@code tours.json}
      * @param monsters contenu de {@code monstres.json}
+     * @param heroes   contenu de {@code heros.json}
      * @return le catalogue
-     * @throws IllegalArgumentException si une tour, un monstre ou une valeur manque ou est incorrecte
+     * @throws IllegalArgumentException si une tour, un monstre, un héros ou une valeur manque ou est incorrecte
      */
-    static Catalog read(String towers, String monsters) {
+    static Catalog read(String towers, String monsters, String heroes) {
         return new Catalog(
             readAll(TowerType.class, TowerType::id, DataNode.parse(towers, "tours.json"), StatsReader::tower),
-            readAll(MonsterType.class, MonsterType::id, DataNode.parse(monsters, "monstres.json"), StatsReader::monster));
+            readAll(MonsterType.class, MonsterType::id, DataNode.parse(monsters, "monstres.json"), StatsReader::monster),
+            readAll(HeroType.class, HeroType::id, DataNode.parse(heroes, "heros.json"), StatsReader::hero));
     }
 
     /**
@@ -112,9 +114,55 @@ final class StatsReader {
     private static GuardStats guard(DataNode node) {
         int count = node.count("count");
         if (count < 1 || count > Tower.MAX_GUARDS) throw node.invalid("count", "de 1 à " + Tower.MAX_GUARDS + " gardes attendus");
-        return new GuardStats(count, node.nonNegative("damage"), node.positive("health"),
-            node.nonNegative("regeneration"), node.percent("armor"), node.positive("attackSpeed"),
-            node.positive("moveSpeed"), node.nonNegative("penetration"), node.positive("aggroRadius"));
+        return new GuardStats(count, defender(node));
+    }
+
+    /**
+     * Lit les statistiques de combat d'un garde ou d'un héros.
+     *
+     * @param node objet qui les contient
+     * @return les statistiques
+     */
+    private static DefenderStats defender(DataNode node) {
+        return new DefenderStats(node.nonNegative("damage"), node.positive("health"), node.nonNegative("regeneration"),
+            node.percent("armor"), node.percent("durability"), node.positive("attackSpeed"), node.positive("moveSpeed"),
+            node.nonNegative("penetration"), node.positive("aggroRadius"));
+    }
+
+    /**
+     * Lit la description d'un héros.
+     *
+     * @param type héros
+     * @param node objet du héros
+     * @return la description
+     */
+    private static HeroStats hero(HeroType type, DataNode node) {
+        return new HeroStats(type, node.text("name"), node.text("title"), node.text("description"), defender(node),
+            node.positive("respawn"), node.positive("radius"), node.positive("height"), node.positive("stride"),
+            skill(node.child("skill")), ultimate(node.child("ultimate")));
+    }
+
+    /**
+     * Lit la compétence d'un héros.
+     *
+     * @param node objet de la compétence
+     * @return la compétence
+     */
+    private static SkillStats skill(DataNode node) {
+        return new SkillStats(node.text("name"), node.text("description"), node.positive("cooldown"),
+            node.nonNegative("damage"), node.positive("range"), node.positive("radius"), node.percent("execute"));
+    }
+
+    /**
+     * Lit la capacité ultime d'un héros.
+     *
+     * @param node objet de la capacité
+     * @return la capacité
+     */
+    private static UltimateStats ultimate(DataNode node) {
+        return new UltimateStats(node.text("name"), node.text("description"), node.positive("charge"),
+            node.positive("duration"), node.nonNegative("damage"), node.nonNegative("penetration"), node.positive("radius"),
+            node.percent("regeneration"), node.percent("durability"), node.nonNegative("durabilityTime"));
     }
 
     /**
@@ -127,7 +175,7 @@ final class StatsReader {
     private static MonsterStats monster(MonsterType type, DataNode node) {
         return new MonsterStats(type, node.text("name"), node.positive("moveSpeed"), node.positive("attackSpeed"),
             node.nonNegative("damage"), node.positive("health"), node.percent("armor"), node.percent("resistance"),
-            node.nonNegative("penetration"), node.flag("flying"),
+            node.percent("durability"), node.nonNegative("penetration"), node.flag("flying"),
             node.optional("healing", heal -> new Healing(heal.positive("amount"), heal.positive("radius"))),
             node.count("reward"), node.count("lives"), node.positive("radius"), node.positive("height"),
             node.positive("stride"));

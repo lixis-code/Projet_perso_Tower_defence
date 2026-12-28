@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Icône de la résistance : écu de mithril bleuté à gemme taillée</title>
+  <!-- Idée : le même écu que l'armure, en métal clair et froid, une gemme en losange à la place de la bosse. -->
+  <defs>
+    <path id="ecu" d="M6,9 Q16,9 24,4 Q32,9 42,9 L42,23 Q41,37 24,44.5 Q7,37 6,23 Z"/>
+    <path id="fond" d="M11,13.5 Q18,13 24,9.5 Q30,13 37,13.5 L37,23 Q36,33.5 24,39 Q12,33.5 11,23 Z"/>
+    <clipPath id="c-ecu"><use href="#ecu"/></clipPath>
+    <clipPath id="c-fond"><use href="#fond"/></clipPath>
+  </defs>
+  <!-- bord -->
+  <use href="#ecu" fill="#eef7fb"/>
+  <g clip-path="url(#c-ecu)"><path d="M24,0 L46,0 L46,48 L14,48 L14,38 L24,42 Z" fill="#c3dce8"/></g>
+  <use href="#ecu" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- fond : moitié éclairée, moitié dans l'ombre -->
+  <use href="#fond" fill="#3f98b8"/>
+  <g clip-path="url(#c-fond)"><rect x="24" y="5" width="16" height="38" fill="#2a6f8f"/></g>
+  <use href="#fond" fill="none" stroke="#2b1f1a" stroke-width="1"/>
+  <!-- gemme -->
+  <g>
+    <path d="M24,14.5 L31.5,23 L24,32 L16.5,23 Z" fill="#b4f1fb" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M24,16.8 L24,29.5 L29.7,23 Z" fill="#4fcbe6"/>
+  </g>
+</svg>

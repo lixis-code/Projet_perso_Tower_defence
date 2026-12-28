@@ -24,6 +24,22 @@ public interface BattleListener {
     void guardDeployed(Guard guard);
 
     /**
+     * Un héros est entré en jeu. Il reste le même objet quand il meurt et revient.
+     *
+     * @param hero héros
+     */
+    void heroArrived(Hero hero);
+
+    /**
+     * Un héros vient de frapper le sol avec sa compétence.
+     *
+     * @param x      abscisse de l'impact
+     * @param y      ordonnée de l'impact
+     * @param radius rayon touché
+     */
+    void heroStruck(float x, float y, float radius);
+
+    /**
      * Un projectile vient de partir.
      *
      * @param projectile nouveau projectile

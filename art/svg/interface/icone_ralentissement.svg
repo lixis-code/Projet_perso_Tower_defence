@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Icône du ralentissement : botte prise dans un bloc de glace</title>
+  <!-- Idée : la botte de la vitesse, figée ; la glace la dépasse de tous côtés et change la silhouette. -->
+  <defs>
+    <path id="botte" d="M17,5 L32,5 L31,21 Q33,26 38.5,27.5 Q44.5,29.5 44.5,37 L17,37 Q15,29 17,21 Z"/>
+    <path id="glace" d="M3,44 L4.5,31 L8,21 L13,26 L17,18 L23,24 L30,19 L35,25 L41,17 L44,29 L45.5,44 Z"/>
+    <clipPath id="c-botte"><use href="#botte"/></clipPath>
+    <clipPath id="c-glace"><use href="#glace"/></clipPath>
+  </defs>
+  <!-- tige de la botte, hors de la glace -->
+  <use href="#botte" fill="#b5783f"/>
+  <g clip-path="url(#c-botte)"><rect x="27" y="4" width="8" height="30" fill="#8a5530"/></g>
+  <use href="#botte" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="14.5" y="4" width="20" height="8" rx="2.5" fill="#d9a25f" stroke="#2b1f1a" stroke-width="2"/>
+  <!-- glace, avec le pied visible à l'intérieur -->
+  <use href="#glace" fill="#b2e6f0"/>
+  <g clip-path="url(#c-glace)">
+    <path d="M41,16 L48,16 L48,46 L6,46 L10,41 L39,41 Z" fill="#6cc3dc"/>
+    <use href="#botte" transform="translate(-1.5,1)" fill="#8a5530" stroke="#2b1f1a" stroke-width="1.6"/>
+    <path d="M8,24 L6.5,37 M17,22 L13,34 M24,35 L30,27" fill="none" stroke="#eef7fb" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <use href="#glace" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+</svg>

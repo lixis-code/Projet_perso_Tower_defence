@@ -18,7 +18,7 @@ class LevelReaderTest {
     /** Plus petite carte valide. */
     private static final String MINIMAL = """
         {"name":"Essai","startGold":100,"lives":5,"waveDelay":3,
-         "waves":[{"groups":[{"monster":"loup","count":2,"interval":1,"delay":0}]}],"background":"fond","pathWidth":10,"flagSize":5,"flags":[],
+         "waves":[{"groups":[{"monster":"loup","count":2,"interval":1,"delay":0}]}],"background":"fond","pathWidth":10,"heroStart":{"x":9,"y":20},"flagSize":5,"flags":[],
          "path":[{"x":0,"y":0},{"x":30,"y":700}],"towerSpots":[{"x":1,"y":2}],
          "decor":[{"image":"arbre","x":3,"y":20}]}""";
 

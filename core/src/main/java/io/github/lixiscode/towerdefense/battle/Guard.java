@@ -1,45 +1,30 @@
 package io.github.lixiscode.towerdefense.battle;
 
-import com.badlogic.gdx.math.Vector2;
-
-/** Garde déployé par un poste : tient sa place, attaque un seul monstre à la fois et se soigne hors combat. */
-public final class Guard extends Fighter {
+/** Garde déployé par un poste ; ses statistiques et son apparence suivent le niveau de celui-ci. */
+public final class Guard extends Defender {
     /** Hauteur du corps. */
     private static final float HEIGHT = 34f;
+    /** Demi-largeur du corps. */
+    private static final float RADIUS = 10f;
     /** Avance par image de marche, voir {@code art/ANCRAGES.md}. */
     private static final float STRIDE = 3f;
-    /** Secondes hors combat avant que les points de vie remontent. */
-    private static final float REST_DELAY = 1f;
 
-    /** Place du garde dans son poste, de 0 au nombre de gardes moins un. */
-    final int slot;
-    /** Endroit où le garde attend. */
-    final Vector2 home = new Vector2();
-    /** Centre de la zone surveillée, commun aux gardes du poste pour qu'ils voient les mêmes monstres. */
-    final Vector2 watch = new Vector2();
     /** Statistiques, qui suivent le niveau du poste. */
-    private GuardStats stats;
+    private DefenderStats stats;
     /** Niveau du poste, pour l'apparence. */
     private int level;
-    /** Monstre visé, ou {@code null}. */
-    private Monster target;
-    /** Vrai si le garde est au contact de sa cible. */
-    boolean inContact;
-    /** Secondes depuis la dernière action de combat. */
-    private float sinceCombat;
 
     /**
      * Crée un garde.
      *
      * @param stats statistiques
      * @param level niveau du poste, à partir de 1
-     * @param slot  place dans le poste
+     * @param slot  place dans le poste, de 0 au nombre de gardes moins un
      */
-    Guard(GuardStats stats, int level, int slot) {
-        super(stats.health(), stats.attackSpeed());
+    Guard(DefenderStats stats, int level, int slot) {
+        super(stats, slot);
         this.stats = stats;
         this.level = level;
-        this.slot = slot;
     }
 
     /**
@@ -48,59 +33,12 @@ public final class Guard extends Fighter {
      * @param next      nouvelles statistiques
      * @param nextLevel nouveau niveau
      */
-    void upgrade(GuardStats next, int nextLevel) {
+    void upgrade(DefenderStats next, int nextLevel) {
         float ratio = healthRatio();
         stats = next;
         level = nextLevel;
         attack.setSpeed(next.attackSpeed());
         setHealthRatio(ratio);
-    }
-
-    /**
-     * Change de cible et tient à jour la liste d'adversaires des monstres concernés.
-     *
-     * @param next nouvelle cible, ou {@code null} pour quitter le combat
-     */
-    void engage(Monster next) {
-        if (target == next) return;
-        if (target != null) target.opponents.remove(this);
-        target = next;
-        inContact = false;
-        if (next != null) next.opponents.add(this);
-    }
-
-    /**
-     * Compte le temps hors combat et soigne le garde après {@value #REST_DELAY} seconde.
-     *
-     * @param delta temps écoulé, en secondes
-     */
-    void rest(float delta) {
-        sinceCombat = inContact ? 0f : sinceCombat + delta;
-        if (sinceCombat >= REST_DELAY) heal(stats.regeneration() * delta);
-    }
-
-    @Override
-    boolean hurt(float amount) {
-        sinceCombat = 0f;
-        return super.hurt(amount);
-    }
-
-    /**
-     * Donne le monstre visé.
-     *
-     * @return la cible, ou {@code null}
-     */
-    public Monster target() {
-        return target;
-    }
-
-    /**
-     * Donne les statistiques actuelles.
-     *
-     * @return les statistiques
-     */
-    public GuardStats stats() {
-        return stats;
     }
 
     /**
@@ -113,8 +51,13 @@ public final class Guard extends Fighter {
     }
 
     @Override
-    public float maxHealth() {
-        return stats.health();
+    public DefenderStats stats() {
+        return stats;
+    }
+
+    @Override
+    float radius() {
+        return RADIUS;
     }
 
     @Override

@@ -11,6 +11,7 @@ package io.github.lixiscode.towerdefense.battle;
  * @param health      points de vie
  * @param armor       armure, en pour cent de dégâts physiques arrêtés
  * @param resistance  résistance, en pour cent de dégâts magiques arrêtés
+ * @param durability  durabilité, en pour cent de tous les dégâts arrêtés, sauf les dégâts bruts
  * @param penetration points d'armure ignorés
  * @param flying      vrai si le monstre vole
  * @param healing     soin lancé aux monstres proches, ou {@code null}
@@ -21,5 +22,5 @@ package io.github.lixiscode.towerdefense.battle;
  * @param stride      avance par image de marche, pour que les pieds ne glissent pas
  */
 public record MonsterStats(MonsterType type, String name, float moveSpeed, float attackSpeed, float damage, float health,
-                           float armor, float resistance, float penetration, boolean flying, Healing healing, int reward,
-                           int lives, float radius, float height, float stride) {}
+                           float armor, float resistance, float durability, float penetration, boolean flying,
+                           Healing healing, int reward, int lives, float radius, float height, float stride) {}

@@ -31,6 +31,7 @@ public final class LevelReader {
             root.positive("pathWidth"),
             root.list("path", 2, LevelReader::point),
             root.list("towerSpots", 1, LevelReader::point),
+            point(root.child("heroStart")),
             root.positive("flagSize"),
             root.list("flags", 0, LevelReader::placement),
             root.list("decor", 0, LevelReader::placement));

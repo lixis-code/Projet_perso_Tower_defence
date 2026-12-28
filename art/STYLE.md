@@ -201,10 +201,15 @@ ligne par action. Le jeu joue les images de gauche à droite.
   `or-*`. Plus simples qu'un héros : ce sont des soldats anonymes.
 
 ### Héros (`heros`)
-- Sprite de jeu en 64x64, avec les mêmes conventions que les monstres : tourné vers la droite,
+- Sprite de jeu avec les mêmes conventions que les monstres : tourné vers la droite,
   pieds en bas, ombre portée. Un héros est plus grand qu'un monstre moyen et a une tête plus
   grosse (environ un tiers de sa hauteur).
-- Fichiers : `<heros>` (repos), `_marche_0`, `_marche_1` et `_attaque`.
+- Fichier de jeu : `<heros>_anim`, planche de cases 96x96, pieds en (48, 86), cinq lignes de 6 images :
+  marche, attaque, mort, compétence (le coup porte à l'image 4) et ultime (en boucle, l'image 6
+  s'enchaîne avec la 1). La première image de l'attaque sert de pose de repos. Le corps mesure environ
+  48 unités sans l'arme ni le panache.
+- Icônes de ses deux pouvoirs, en 64x64 dans `interface`, sans anneau : `<heros>_competence` et
+  `<heros>_ultime`. Le jeu les pose sur un bouton rond.
 - Portrait pour le Hall des héros : `<heros>_portrait` en 128x128. C'est un buste de trois
   quarts tourné vers la droite, plus détaillé, sans fond et sans ombre portée.
 - Chaque héros a une couleur signature tirée de la palette, en plus du bleu allié, et un
@@ -223,9 +228,11 @@ ligne par action. Le jeu joue les images de gauche à droite.
   maisons) en 64x64, 128x128 ou 192x128, avec contour et ombre portée.
 - **Tuiles** 64x64, seulement si le jeu en a besoin. Elles se raccordent sans couture et n'ont
   pas de contour `encre`.
-- **Carte du monde** en 1280x720, sur parchemin (`parchemin-*`). Le relief est dessiné à
-  l'encre : montagnes en chevrons, forêts en bosses, vagues. On peut colorer les régions
-  débloquées.
+- **Carte du monde** en 1280x720, sur parchemin (`parchemin-*`), presque d'une seule teinte brune.
+  Le dessin imite la plume : traits d'`encre` irréguliers et semi-transparents, montagnes à
+  arêtes ouvertes avec hachures côté ombre, forêts en masse festonnée, côte doublée de fins
+  liserés. Le fond est peint par taches et coups de pinceau, les bords s'assombrissent. Garder
+  le centre et les zones de boutons peu chargés. On peut colorer les régions débloquées.
 - **Projectiles** (16x16 ou 32x32), pointant vers la droite et centrés.
 - **Effets** (impact, explosion, gel) : étoiles, nuages ronds, éclats aux couleurs vives de leur
   élément. `opacity` est permis. Pas d'onomatopée écrite, puisque le texte est interdit.

@@ -13,6 +13,7 @@ import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.scenes.scene2d.utils.NinePatchDrawable;
 import com.badlogic.gdx.scenes.scene2d.utils.TextureRegionDrawable;
+import io.github.lixiscode.towerdefense.battle.HeroType;
 
 /**
  * Construit le style de toute l'interface : polices, styles de texte, panneaux et boutons.
@@ -70,14 +71,30 @@ public final class UiSkin {
     public static final String ICON_LIVES = "icone_vie";
     /** Icône des vagues. */
     public static final String ICON_WAVE = "icone_vague";
-    /** Icône des dégâts. */
+    /** Icône des dégâts physiques. */
     public static final String ICON_DAMAGE = "icone_degats";
+    /** Icône des dégâts magiques. */
+    public static final String ICON_MAGIC_DAMAGE = "icone_degats_magiques";
     /** Icône de la cadence. */
     public static final String ICON_RATE = "icone_cadence";
-    /** Icône de la portée. */
-    public static final String ICON_RANGE = "icone_portee";
     /** Icône de l'armure. */
     public static final String ICON_ARMOR = "icone_armure";
+    /** Icône de la résistance magique. */
+    public static final String ICON_RESISTANCE = "icone_resistance";
+    /** Icône de l'armure ignorée ou retirée. */
+    public static final String ICON_BROKEN_ARMOR = "icone_perce_armure";
+    /** Icône de la résistance ignorée ou retirée. */
+    public static final String ICON_BROKEN_RESISTANCE = "icone_perce_resistance";
+    /** Icône de la vitesse de déplacement. */
+    public static final String ICON_SPEED = "icone_vitesse";
+    /** Icône du ralentissement. */
+    public static final String ICON_SLOW = "icone_ralentissement";
+    /** Icône des soins et de la régénération. */
+    public static final String ICON_HEALING = "icone_soin";
+    /** Icône de la durabilité. */
+    public static final String ICON_DURABILITY = "icone_durabilite";
+    /** Carré blanc à teinter, sous forme de région. */
+    public static final String REGION_PIXEL = "pixel";
     /** Style du bouton rond vide, où l'on pose une image. */
     public static final String STYLE_ROUND = "bouton_rond";
     /** Style de l'encoche verte de validation. */
@@ -112,8 +129,9 @@ public final class UiSkin {
     };
     /** Images simples de art/svg/interface, enregistrées sous leur propre nom. */
     private static final String[] IMAGES = {
-        DRAWABLE_STAR, DRAWABLE_STAR_EMPTY, DRAWABLE_MENU_RING, ICON_LIVES, ICON_WAVE, ICON_DAMAGE, ICON_RATE, ICON_RANGE,
-        ICON_ARMOR,
+        DRAWABLE_STAR, DRAWABLE_STAR_EMPTY, DRAWABLE_MENU_RING, ICON_LIVES, ICON_WAVE, ICON_DAMAGE, ICON_MAGIC_DAMAGE,
+        ICON_RATE, ICON_ARMOR, ICON_RESISTANCE, ICON_BROKEN_ARMOR, ICON_BROKEN_RESISTANCE, ICON_SPEED, ICON_SLOW,
+        ICON_HEALING, ICON_DURABILITY,
     };
     /** Teinte d'un bouton-image survolé. */
     private static final Color OVER_TINT = new Color(0.9f, 0.9f, 0.9f, 1f);
@@ -141,8 +159,57 @@ public final class UiSkin {
         for (String id : IMAGES) {
             skin.add(id, image(skin, "interface/" + id), Drawable.class);
         }
+        for (HeroType hero : HeroType.values()) {
+            for (String id : new String[] {portrait(hero), skillIcon(hero), ultimateIcon(hero)}) {
+                skin.add(id, image(skin, id), Drawable.class);
+            }
+        }
+        skin.add(REGION_PIXEL, pixel(skin));
         addOptionalImage(skin, DRAWABLE_MENU_BACKGROUND, "cartes/carte_monde");
         return skin;
+    }
+
+    /**
+     * Donne le nom du portrait d'un héros dans le skin.
+     *
+     * @param hero héros
+     * @return le nom, qui est aussi le chemin de l'image
+     */
+    public static String portrait(HeroType hero) {
+        return "heros/" + hero.id() + "_portrait";
+    }
+
+    /**
+     * Donne le nom de l'icône de compétence d'un héros dans le skin.
+     *
+     * @param hero héros
+     * @return le nom, qui est aussi le chemin de l'image
+     */
+    public static String skillIcon(HeroType hero) {
+        return "interface/" + hero.id() + "_competence";
+    }
+
+    /**
+     * Donne le nom de l'icône de capacité ultime d'un héros dans le skin.
+     *
+     * @param hero héros
+     * @return le nom, qui est aussi le chemin de l'image
+     */
+    public static String ultimateIcon(HeroType hero) {
+        return "interface/" + hero.id() + "_ultime";
+    }
+
+    /**
+     * Crée un carré blanc, à teinter et à étirer.
+     *
+     * @param skin skin qui possédera la texture
+     * @return le carré, sans ses bords pour que l'étirement reste uni
+     */
+    static TextureRegion pixel(Skin skin) {
+        Pixmap pixmap = new Pixmap(4, 4, Pixmap.Format.RGBA8888);
+        pixmap.setColor(Color.WHITE);
+        pixmap.fill();
+        return new TextureRegion(TextureLoader.fromPixmap(skin, pixmap), 1, 1, 2, 2);
     }
 
     /**

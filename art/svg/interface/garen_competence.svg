@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Compétence de Garen : la grande épée s'abat pointe en bas et fend le sol</title>
+  <!-- Idée : l'épée au soleil du royaume tombe droit dans une dalle de terre qui se fend ; deux
+       traînées de chute bleues la suivent. Tout tient dans un cercle de rayon 28 centré en (32,32). -->
+  <defs>
+    <path id="lame" d="M26,20 L38,20 L38,43 L32,52 L26,43 Z"/>
+    <path id="sol" d="M11,47 L18,44 L46,44 L53,47 L48,53 L38,57.5 L26,57.5 L16,53 Z"/>
+    <path id="trainee" d="M14,37 Q13.5,24 19.5,12.5 L21.5,37 L17.8,41.5 Z"/>
+    <clipPath id="c-lame"><use href="#lame"/></clipPath>
+    <clipPath id="c-sol"><use href="#sol"/></clipPath>
+    <clipPath id="c-trainee"><use href="#trainee"/></clipPath>
+    <g id="chute">
+      <use href="#trainee" fill="#5b8ee0"/>
+      <g clip-path="url(#c-trainee)"><path d="M12,42 L12,20 L20,10 L17.8,42 Z" fill="#9cc0f2"/></g>
+      <use href="#trainee" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- traînées de chute, de part et d'autre de la lame -->
+  <use href="#chute"/>
+  <use href="#chute" transform="translate(64,0) scale(-1,1)"/>
+  <!-- dalle de terre fendue -->
+  <use href="#sol" fill="#c4a46b"/>
+  <g clip-path="url(#c-sol)">
+    <path d="M11,47 L18,43 L46,43 L45,46 L20,47 L13,50 Z" fill="#f2e0b0"/>
+    <path d="M54,47 L53,58 L30,58 L42,54 Z" fill="#9b7a4a"/>
+    <path d="M32,45 L24,48.5 L20,47.5 L13,49.5 L20,50.5 L24,52 L29,51 L30,58 L34,58 L35,51 L40,52 L44,50.5 L51,49.5 L44,47.5 L40,48.5 Z" fill="#2b1f1a"/>
+  </g>
+  <use href="#sol" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- éclat bas, au ras du point d'impact -->
+  <path d="M32,53 L24.5,50.5 L17,46.5 L23.5,45 L21.5,38.5 L28,42.5 L36,42.5 L42.5,38.5 L40.5,45 L47,46.5 L39.5,50.5 Z" fill="#ffe58a" stroke="#2b1f1a" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- lame -->
+  <use href="#lame" fill="#c2baad"/>
+  <g clip-path="url(#c-lame)">
+    <rect x="32" y="18" width="8" height="36" fill="#958d82"/>
+    <rect x="25" y="18" width="4" height="36" fill="#f6f1e4"/>
+  </g>
+  <use href="#lame" fill="none" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- poignée et pommeau -->
+  <rect x="29" y="9" width="6" height="9" fill="#2f5fb3" stroke="#2b1f1a" stroke-width="2"/>
+  <circle cx="32" cy="8" r="3" fill="#f2c037" stroke="#2b1f1a" stroke-width="2"/>
+  <!-- garde et soleil à huit rayons -->
+  <path d="M21.5,16.5 L42.5,16.5 L41.5,22 L22.5,22 Z" fill="#c98a1c" stroke="#2b1f1a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M32,12.4 L33.7,15.2 L36.8,14.4 L36,17.5 L38.8,19.2 L36,20.9 L36.8,24 L33.7,23.2 L32,26 L30.3,23.2 L27.2,24 L28,20.9 L25.2,19.2 L28,17.5 L27.2,14.4 L30.3,15.2 Z" fill="#f2c037" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round"/>
+  <circle cx="32" cy="19.2" r="2.2" fill="#ffe58a"/>
+</svg>

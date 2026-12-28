@@ -2,7 +2,7 @@ package io.github.lixiscode.towerdefense.battle;
 
 import com.badlogic.gdx.math.Vector2;
 
-/** Ce que les monstres et les gardes ont en commun : position, points de vie, cadence et état pour l'affichage. */
+/** Ce que les monstres, les gardes et les héros ont en commun : position, points de vie, cadence et état pour l'affichage. */
 public abstract class Fighter {
     /** Secondes pendant lesquelles un corps reste au sol avant de disparaître. */
     public static final float CORPSE_TIME = 1.6f;
@@ -41,6 +41,13 @@ public abstract class Fighter {
      * @return le maximum
      */
     public abstract float maxHealth();
+
+    /**
+     * Donne la durabilité actuelle, qui réduit tous les dégâts sauf les dégâts bruts.
+     *
+     * @return la durabilité, en pour cent
+     */
+    public abstract float durability();
 
     /**
      * Donne la hauteur du corps.
@@ -117,6 +124,15 @@ public abstract class Fighter {
      */
     public boolean isAlive() {
         return health > 0f;
+    }
+
+    /**
+     * Donne les points de vie restants.
+     *
+     * @return les points de vie, 0 pour un mort
+     */
+    public float health() {
+        return health;
     }
 
     /**

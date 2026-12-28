@@ -1,6 +1,6 @@
 package io.github.lixiscode.towerdefense.battle;
 
-/** Comportement d'un monstre à chaque pas : avancer, se battre contre les gardes, soigner les siens. */
+/** Comportement d'un monstre à chaque pas : avancer, se battre contre les défenseurs, soigner les siens. */
 final class MonsterTurn {
     /** Distance, en plus de la demi-largeur du monstre, à laquelle un garde qui arrive l'arrête. */
     private static final float HOLD_DISTANCE = 40f;
@@ -26,7 +26,7 @@ final class MonsterTurn {
     void update(Monster monster, float delta) {
         monster.moving = false;
         monster.updateWeakness(delta);
-        Guard foe = foeInContact(monster);
+        Defender foe = foeInContact(monster);
         boolean heals = monster.stats().healing() != null && hasWoundedNear(monster);
         if (monster.attack.advance(delta, foe != null || heals)) {
             if (heals) healNear(monster);
@@ -55,9 +55,9 @@ final class MonsterTurn {
      * @param monster monstre
      * @return le premier garde au contact, ou {@code null}
      */
-    private static Guard foeInContact(Monster monster) {
-        for (Guard guard : monster.opponents) {
-            if (guard.inContact) return guard;
+    private static Defender foeInContact(Monster monster) {
+        for (Defender defender : monster.opponents) {
+            if (defender.inContact) return defender;
         }
         return null;
     }
@@ -70,8 +70,8 @@ final class MonsterTurn {
      */
     private static boolean isHeld(Monster monster) {
         float hold = HOLD_DISTANCE + monster.stats().radius();
-        for (Guard guard : monster.opponents) {
-            if (guard.inContact || guard.position.dst2(monster.position) <= hold * hold) return true;
+        for (Defender defender : monster.opponents) {
+            if (defender.inContact || defender.position.dst2(monster.position) <= hold * hold) return true;
         }
         return false;
     }
@@ -80,11 +80,11 @@ final class MonsterTurn {
      * Porte un coup à un garde.
      *
      * @param monster monstre qui frappe
-     * @param guard   garde frappé
+     * @param defender garde ou héros frappé
      */
-    private static void strike(Monster monster, Guard guard) {
+    private static void strike(Monster monster, Defender defender) {
         MonsterStats stats = monster.stats();
-        guard.hurt(DamageRule.reduce(stats.damage(), guard.stats().armor(), stats.penetration()));
+        defender.hurt(DamageRule.reduce(stats.damage(), defender.stats().armor(), stats.penetration(), defender.durability()));
     }
 
     /**

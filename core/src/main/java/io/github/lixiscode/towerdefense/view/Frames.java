@@ -11,6 +11,11 @@ final class Frames {
     /** Ligne de la mort. */
     static final int DEATH_ROW = 2;
 
+    /** Ligne de la compétence d'un héros. */
+    static final int SKILL_ROW = 3;
+    /** Ligne de la capacité ultime d'un héros, en boucle. */
+    static final int ULTIMATE_ROW = 4;
+
     /** Classe utilitaire : aucune instance. */
     private Frames() {}
 

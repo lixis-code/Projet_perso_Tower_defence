@@ -5,7 +5,9 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Group;
 import com.badlogic.gdx.scenes.scene2d.Touchable;
 import io.github.lixiscode.towerdefense.battle.BattleListener;
+import io.github.lixiscode.towerdefense.battle.Fighter;
 import io.github.lixiscode.towerdefense.battle.Guard;
+import io.github.lixiscode.towerdefense.battle.Hero;
 import io.github.lixiscode.towerdefense.battle.Monster;
 import io.github.lixiscode.towerdefense.battle.Projectile;
 import io.github.lixiscode.towerdefense.battle.Tower;
@@ -25,6 +27,8 @@ public final class BattleView extends Group implements BattleListener {
 
     /** Images du niveau. */
     private final LevelImages images;
+    /** Traces au sol, sous ce qui tient debout. */
+    private final Group ground = new Group();
     /** Décors, tours et combattants. */
     private final Group standing = new Group();
     /** Projectiles et explosions. */
@@ -39,7 +43,8 @@ public final class BattleView extends Group implements BattleListener {
     public BattleView(LevelMap map, LevelImages images) {
         this.images = images;
         setTouchable(Touchable.disabled);
-        for (Group layer : new Group[] {this, standing, sky}) layer.setTransform(false);
+        for (Group layer : new Group[] {this, ground, standing, sky}) layer.setTransform(false);
+        addActor(ground);
         addActor(standing);
         addActor(sky);
         for (Placement item : map.decor()) {
@@ -62,13 +67,24 @@ public final class BattleView extends Group implements BattleListener {
     }
 
     /**
-     * Donne l'image réduite d'une tour, pour un bouton.
+     * Donne l'image réduite d'une tour, pour un bouton ou la barre de description.
      *
-     * @param type type de tour
-     * @return l'image de la tour au niveau 1
+     * @param type  type de tour
+     * @param level niveau, à partir de 1
+     * @return l'image de la tour
      */
-    public TextureRegion thumbnail(TowerType type) {
-        return images.thumbnail(TowerView.imagePath(type, 1));
+    public TextureRegion thumbnail(TowerType type, int level) {
+        return images.thumbnail(TowerView.imagePath(type, level));
+    }
+
+    /**
+     * Donne l'image d'un combattant, pour la barre de description.
+     *
+     * @param fighter combattant
+     * @return son image au repos
+     */
+    public TextureRegion portrait(Fighter fighter) {
+        return FighterView.portrait(fighter, images);
     }
 
     @Override
@@ -87,12 +103,22 @@ public final class BattleView extends Group implements BattleListener {
     }
 
     @Override
+    public void heroArrived(Hero hero) {
+        standing.addActor(new FighterView(hero, images));
+    }
+
+    @Override
+    public void heroStruck(float x, float y, float radius) {
+        ground.addActor(new ExplosionView("effets/impact_heros_anim", x, y, radius, images));
+    }
+
+    @Override
     public void projectileLaunched(Projectile projectile) {
         sky.addActor(new ProjectileView(projectile, images));
     }
 
     @Override
     public void exploded(float x, float y, float radius) {
-        sky.addActor(new ExplosionView(x, y, radius, images));
+        sky.addActor(new ExplosionView("effets/explosion_mortier_anim", x, y, radius, images));
     }
 }

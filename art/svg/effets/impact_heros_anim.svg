@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="64" viewBox="0 0 384 64">
+  <title>Impact du coup vertical d'un héros : éclat, sol fendu et anneau de poussière, joué une fois</title>
+  <!-- Idée : l'inverse de l'explosion du mortier. Rien ne monte : le sol se fend en étoile et la
+       poussière s'écarte en couronne ouverte, qui laisse voir les fissures. Ni feu ni fumée grise.
+       Chaque case est centrée sur (32,32), origine des dessins de defs. -->
+  <defs>
+    <path id="eclat" d="M0,-24 L3.5,-8 L12,-12 L8.5,-3.5 L25,0 L8.5,3.5 L12,12 L3.5,8 L0,24 L-3.5,8 L-12,12 L-8.5,3.5 L-25,0 L-8.5,-3.5 L-12,-12 L-3.5,-8 Z"/>
+    <!-- fissures : six branches brisées, inégales, qui s'affinent -->
+    <path id="fissures" d="M-2,-4 L-5,-10 L-3,-14 L-6,-21 L0,-14 L-1,-10 L3,-4.5 L9,-8 L11,-13 L17,-15 L13,-10 L12,-6 L5,-1 L12,2 L16,1 L22,5 L15,5 L11,6 L4,3.5 L6,10 L4,14 L8,20 L1,15 L2,10 L-1,4.5 L-7,8 L-8,13 L-15,17 L-11,11 L-10,6 L-4.5,1.5 L-11,-1 L-15,1 L-22,-3 L-15,-3.5 L-11,-5 L-5,-2 Z"/>
+    <!-- couronne de poussière : douze bosses inégales, bande continue dessous -->
+    <g id="bosses">
+      <circle cx="21" cy="-1" r="5"/><circle cx="18" cy="10" r="6"/><circle cx="9" cy="18.5" r="4.6"/>
+      <circle cx="-1" cy="20.5" r="6"/><circle cx="-11" cy="17.5" r="4.8"/><circle cx="-18.5" cy="9.5" r="5.8"/>
+      <circle cx="-21" cy="-1.5" r="4.6"/><circle cx="-17.5" cy="-11.5" r="6"/><circle cx="-9" cy="-18.5" r="4.6"/>
+      <circle cx="1.5" cy="-20.5" r="5.8"/><circle cx="11.5" cy="-17" r="4.6"/><circle cx="18.5" cy="-10" r="5.2"/>
+    </g>
+    <g id="couronne">
+      <use href="#bosses" fill="#9b7a4a" stroke="#9b7a4a" stroke-width="2"/>
+      <circle cx="0" cy="0" r="20" fill="none" stroke="#c4a46b" stroke-width="6"/>
+      <use href="#bosses" fill="#c4a46b"/>
+      <use href="#bosses" transform="translate(-1.1,-1.3) scale(0.98)" fill="#e0c48a" clip-path="url(#c-clair)"/>
+    </g>
+    <!-- faces éclairées : seule la moitié haut-gauche de chaque bosse -->
+    <clipPath id="c-clair">
+      <circle cx="19.6" cy="-2.6" r="3.6"/><circle cx="16.2" cy="8" r="4.4"/><circle cx="7.6" cy="17" r="3.2"/>
+      <circle cx="-2.8" cy="18.6" r="4.4"/><circle cx="-12.4" cy="16" r="3.4"/><circle cx="-20.2" cy="7.6" r="4.2"/>
+      <circle cx="-22.2" cy="-3" r="3.2"/><circle cx="-19" cy="-13.2" r="4.4"/><circle cx="-10.4" cy="-20" r="3.2"/>
+      <circle cx="-0.2" cy="-22.2" r="4.2"/><circle cx="10.2" cy="-18.4" r="3.2"/><circle cx="17" cy="-11.6" r="3.8"/>
+    </clipPath>
+    <g id="bouffee">
+      <path d="M-8,4 A4.5,4.5 0 0 1 -7,-4 A6.5,6.5 0 0 1 4,-5.5 A5,5 0 0 1 8,3.5 A4,4 0 0 1 2,6 A5,5 0 0 1 -8,4 Z" fill="#c4a46b"/>
+      <path d="M-7.6,1.6 A3.4,3.4 0 0 1 -6,-3.4 A5.4,5.4 0 0 1 3,-4.8 A4,4 0 0 1 6,1 Q2,0.6 0,3 Q-4,4.6 -7.6,1.6 Z" fill="#f2e0b0"/>
+    </g>
+    <path id="caillou" d="M-2.8,-1.2 L0.2,-2.8 L3,-0.6 L1.8,2.4 L-1.8,2.2 Z" fill="#d3cec4" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round"/>
+    <path id="motte" d="M-2.6,-1.4 L0.4,-2.6 L2.8,-0.4 L1.6,2.4 L-1.8,2 Z" fill="#9b7a4a" stroke="#2b1f1a" stroke-width="1.2" stroke-linejoin="round"/>
+  </defs>
+
+  <!-- 1 : éclat bleu clair et or au point frappé -->
+  <g id="image-1" transform="translate(32,32)">
+    <circle cx="0" cy="0" r="16" fill="#9cc0f2" opacity="0.55"/>
+    <use href="#eclat" transform="rotate(22) scale(0.85)" fill="#5b8ee0"/>
+    <use href="#eclat" fill="#f2c037"/>
+    <use href="#eclat" transform="scale(0.74)" fill="#ffe58a"/>
+    <use href="#eclat" transform="scale(0.5)" fill="#f6f1e4"/>
+    <circle cx="0" cy="0" r="6" fill="#f6f1e4"/>
+  </g>
+
+  <!-- 2 : le sol se fend, la poussière jaillit au ras du choc -->
+  <g id="image-2" transform="translate(96,32)">
+    <use href="#eclat" transform="rotate(22) scale(1.06)" fill="#9cc0f2"/>
+    <use href="#couronne" transform="scale(0.62)"/>
+    <circle cx="0" cy="0" r="10.5" fill="#ffe58a"/>
+    <use href="#fissures" transform="scale(0.55)" fill="#2b1f1a"/>
+    <use href="#eclat" transform="scale(0.3)" fill="#f6f1e4"/>
+    <use href="#caillou" transform="translate(15,-14)"/>
+    <use href="#motte" transform="translate(-16,-12)"/>
+    <use href="#caillou" transform="translate(-14,15) rotate(60)"/>
+    <use href="#motte" transform="translate(16,14) rotate(40)"/>
+  </g>
+
+  <!-- 3 : la couronne s'ouvre, onde bleue juste derrière elle -->
+  <g id="image-3" transform="translate(160,32)">
+    <circle cx="0" cy="0" r="14" fill="#f2e0b0" opacity="0.7"/>
+    <use href="#couronne" transform="rotate(8) scale(0.86)"/>
+    <circle cx="0" cy="0" r="12.6" fill="none" stroke="#9cc0f2" stroke-width="2.4"/>
+    <use href="#fissures" transform="scale(0.78)" fill="#5a3420"/>
+    <use href="#eclat" transform="scale(0.2)" fill="#ffe58a"/>
+    <use href="#caillou" transform="translate(20,-18) rotate(50)"/>
+    <use href="#motte" transform="translate(-21,-16) rotate(70)"/>
+    <use href="#caillou" transform="translate(-18,20) rotate(130)"/>
+    <use href="#motte" transform="translate(21,18) rotate(100)"/>
+  </g>
+
+  <!-- 4 : rayon maximal, l'anneau s'amincit et se troue -->
+  <g id="image-4" transform="translate(224,32)">
+    <circle cx="0" cy="0" r="19.5" fill="none" stroke="#9cc0f2" stroke-width="2" stroke-dasharray="14 7" opacity="0.8"/>
+    <use href="#fissures" fill="#5a3420"/>
+    <g opacity="0.95">
+      <use href="#bouffee" transform="translate(19,-12) scale(0.85)"/>
+      <use href="#bouffee" transform="translate(2,-22.5) scale(0.8)"/>
+      <use href="#bouffee" transform="translate(-17,-15) scale(0.95)"/>
+      <use href="#bouffee" transform="translate(-22,4) scale(0.7)"/>
+      <use href="#bouffee" transform="translate(-15,18) scale(0.9)"/>
+      <use href="#bouffee" transform="translate(4,23) scale(0.75)"/>
+      <use href="#bouffee" transform="translate(20,12) scale(0.9)"/>
+    </g>
+    <use href="#caillou" transform="translate(25,-22) rotate(110)"/>
+    <use href="#motte" transform="translate(-26,-21) rotate(150)"/>
+    <use href="#caillou" transform="translate(-24,24) rotate(200)"/>
+    <use href="#motte" transform="translate(25,23) rotate(170)"/>
+  </g>
+
+  <!-- 5 : la poussière retombe, les cailloux sont posés -->
+  <g id="image-5" transform="translate(288,32)">
+    <use href="#fissures" transform="scale(0.94)" fill="#5a3420" opacity="0.7"/>
+    <g opacity="0.65">
+      <use href="#bouffee" transform="translate(21,-15) scale(0.65)"/>
+      <use href="#bouffee" transform="translate(-19,-18) scale(0.75)"/>
+      <use href="#bouffee" transform="translate(-20,17) scale(0.65)"/>
+      <use href="#bouffee" transform="translate(20,17) scale(0.7)"/>
+    </g>
+    <use href="#caillou" transform="translate(26,-5) rotate(110) scale(0.8)"/>
+    <use href="#motte" transform="translate(-27,-4) rotate(150) scale(0.8)"/>
+    <use href="#caillou" transform="translate(-5,25) rotate(200) scale(0.8)"/>
+  </g>
+
+  <!-- 6 : trace qui s'efface -->
+  <g id="image-6" transform="translate(352,32)" opacity="0.35">
+    <use href="#fissures" transform="scale(0.8)" fill="#5a3420"/>
+    <use href="#bouffee" transform="translate(21,-19) scale(0.45)"/>
+    <use href="#bouffee" transform="translate(-21,-20) scale(0.5)"/>
+    <use href="#bouffee" transform="translate(-21,19) scale(0.4)"/>
+  </g>
+</svg>

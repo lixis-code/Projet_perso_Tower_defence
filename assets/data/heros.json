@@ -1,0 +1,41 @@
+{
+  "garen": {
+    "name": "Garen",
+    "title": "Chevalier à la grande épée",
+    "description": "Colosse en armure qui tient la ligne au corps à corps et protège les gardes proches.",
+    "damage": 24,
+    "health": 460,
+    "regeneration": 18,
+    "armor": 40,
+    "durability": 0,
+    "attackSpeed": 0.9,
+    "moveSpeed": 85,
+    "penetration": 15,
+    "aggroRadius": 85,
+    "respawn": 20,
+    "radius": 15,
+    "height": 56,
+    "stride": 5,
+    "skill": {
+      "name": "Couperet de l'aube",
+      "description": "Bondit sur l'ennemi le plus solide à portée et abat son épée.",
+      "cooldown": 18,
+      "damage": 150,
+      "range": 120,
+      "radius": 45,
+      "execute": 15
+    },
+    "ultimate": {
+      "name": "Ronde d'acier",
+      "description": "Tourne sur lui-même, épée tendue, et blesse tous les ennemis autour de lui.",
+      "charge": 600,
+      "duration": 4,
+      "damage": 50,
+      "penetration": 15,
+      "radius": 80,
+      "regeneration": 12.5,
+      "durability": 30,
+      "durabilityTime": 10
+    }
+  }
+}
